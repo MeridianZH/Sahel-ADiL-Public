@@ -2,7 +2,7 @@
 
 <a id="top"></a>
 <p align="center">
-  <img src="public/assets/icon-192.png" width="96" alt="Sahel ADiL">
+  <img src="https://github.com/user-attachments/assets/ed7d2eb8-20ed-4d0f-aa68-932d02e1d45e" width="96" alt="Sahel ADiL">
 </p>
 
 <h1 align="center">Sahel ADiL · ساهل</h1>
