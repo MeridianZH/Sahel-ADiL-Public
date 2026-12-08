@@ -241,17 +241,9 @@
 
 ## 🛠️ Technical overview
 
-This is a private beta. It runs on Cloudflare Workers and deploys automatically from this GitHub repository.
+FOR DEVS.
 
-| Folder or file | What it holds |
-| --- | --- |
-| `public/` | The app, the official ADII tariff data, the sign-in page |
-| `src/worker.js` | The server: sign-in with phone/email and access code, AI with daily limits, saved data, 7-day activity log |
-| `wrangler.jsonc` | Cloudflare settings. Every page goes through the sign-in check |
-| `CHANGELOG.md` | Everything added, by date |
-
-**Settings kept in Cloudflare** (Worker → Settings → Variables and Secrets, always saved as *Secrets*):
-`GEMINI_API_KEY`, `ADMINS`, `ADMIN_PASSWORD`, `GEMINI_MODEL`, `AI_DAILY_LIMIT`, `AI_SITE_DAILY_LIMIT`, and optionally `SESSION_SECRET`. Their values are never stored in this repository.
+Request : Zedd@meridianzh.com
 
 <p align="center"><i>📸 Screenshots coming with the final version.</i></p>
 
