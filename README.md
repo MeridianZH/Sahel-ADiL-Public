@@ -20,8 +20,6 @@
 
 <p align="center"><a href="#lang-en">🇬🇧 English</a> · <a href="#lang-ary">🇲🇦 الدارجة المغربية</a> · <a href="#lang-ar">العربية</a> · <a href="#lang-fr">🇫🇷 Français</a> · <a href="#lang-tr">🇹🇷 Türkçe</a> · <a href="#lang-zh">🇨🇳 简体中文</a> · <a href="#lang-zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</a></p>
 
-<p align="center"><a href="#how-it-works"><b>How it works, step by step, with screenshots ↓</b></a></p>
-
 <p align="center"><img src="screenshots/03-cost.png" alt="Sahel ADiL: landed cost of 1,000 cotton T-shirts from China, line by line" width="880"></p>
 <p align="center"><sub>Screenshots use sample data.</sub></p>
 
@@ -49,15 +47,70 @@
 
 <h3>🧭 How it works</h3>
 
-<ol>
-<li><b>Sign in</b> with the access code you received. A short guide sets your language and your company profile.</li>
-<li><b>Describe the product</b> in your own words, or add a photo. Sahel proposes the 10-digit code and asks the question that decides. You press “Use”.</li>
-<li><b>Enter the price, quantity, weight</b>, the country of origin and the shipping mode.</li>
-<li><b>Read the cost per unit</b>, line by line: freight, insurance, import duty, TPI, VAT and port costs, with the documents usually needed.</li>
-<li><b>Add products to a batch</b> and send the quote as PDF, Excel or WhatsApp.</li>
-</ol>
+<p>One product in, the real cost per unit out. Example: 1,000 cotton T-shirts bought in China at 2.50 USD each, shipped by sea.</p>
 
-<p><a href="#how-it-works">Full walkthrough with screenshots ↓</a></p>
+<h4>Access by invitation</h4>
+<p>Sahel ADiL is in private beta. An admin creates your login (phone, email or ICE number) and gives you an access code. At the first sign-in, a short guide sets your language, your profile (importer or customs broker) and your company details. A “Take a tour” button shows each part of the screen.</p>
+<p><img src="screenshots/01-welcome.png" alt="Access by invitation"></p>
+<p><img src="screenshots/08-tour.png" alt="Access by invitation"></p>
+
+<h4>1. Find the tariff code</h4>
+<ul>
+<li>Type what you are importing in your own words, or add a photo.</li>
+<li>Sahel asks the question that decides the code, then proposes codes with a confidence level and the reason.</li>
+<li>The AI can only choose among the real lines of the ADII tariff (12,668 lines, edition 1 Jan 2022). It cannot invent a code, and nothing is applied until you press “Use”.</li>
+<li>You can also search the tariff yourself. Codes already confirmed are kept in a shared library, approved by an admin.</li>
+</ul>
+<p><img src="screenshots/02-finder.png" alt="1. Find the tariff code"></p>
+
+<h4>2. Enter the shipment and read the cost</h4>
+<p>Enter the price and currency, the quantity, the weight and volume, the country of origin and the shipping mode.</p>
+<table>
+<tr><th>Line</th><th>How it is worked out</th></tr>
+<tr><td><b>FOB</b></td><td>unit price × quantity, at the daily Bank Al-Maghrib exchange rate</td></tr>
+<tr><td><b>Freight</b></td><td>your own quote, or an estimate from your freight rates</td></tr>
+<tr><td><b>CIF (customs value)</b></td><td>FOB + freight + insurance</td></tr>
+<tr><td><b>Import duty</b></td><td>CIF × duty rate for this code and origin</td></tr>
+<tr><td><b>TPI</b></td><td>CIF × 0.25%</td></tr>
+<tr><td><b>VAT</b></td><td>(CIF + duty + TPI) × VAT rate (20% by default)</td></tr>
+<tr><td><b>Landed cost</b></td><td>CIF + duty + TPI + VAT + handling + port costs, divided by the quantity</td></tr>
+</table>
+<ul>
+<li><b>Duty by country of origin:</b> the agreements Morocco applies (EU, UK, Turkey, USA, Arab countries) and the proof of origin each one needs.</li>
+<li><b>Cheaper from another country, or another shipping mode:</b> the saving in dirhams, as a suggestion.</li>
+<li><b>Documents</b> usually needed for the product, and usual transit times.</li>
+<li>Rates read on ADiL by an admin are marked “Checked live on ADiL” with the date.</li>
+</ul>
+<p><img src="screenshots/03-cost.png" alt="2. Enter the shipment and read the cost"></p>
+
+<h4>3. Build the quote and send it</h4>
+<ul>
+<li>Add each product to the batch: the page totals the items, the duties and taxes, and the freight.</li>
+<li>Download the quote as PDF or Excel with your company name and logo, or send a summary on WhatsApp.</li>
+<li>Save a quote to reopen it later (kept 30 days).</li>
+</ul>
+<p><img src="screenshots/04-quote.png" alt="3. Build the quote and send it"></p>
+
+<h4>4. On the phone, in your language</h4>
+<p>Seven languages, right-to-left for Arabic and Darija, light and dark themes, amounts in MAD, USD, EUR, RMB, SAR or AED.</p>
+<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. On the phone, in your language" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. On the phone, in your language" width="300"></p>
+
+<h4>5. For the team: the admin dashboard</h4>
+<ul>
+<li>Create logins for clients and colleagues, set device and AI limits, pause an access.</li>
+<li>See the activity of the last 7 days, where and on what device people sign in, and the most searched products.</li>
+<li>Bank Al-Maghrib exchange rates update every day; the ADiL tariff date is tracked.</li>
+<li>Read contact requests and approve entries of the shared code library.</li>
+</ul>
+<p><img src="screenshots/05-dashboard.png" alt="5. For the team: the admin dashboard"></p>
+
+<h3>🛡️ What Sahel ADiL is careful about</h3>
+<ul>
+<li><b>Estimates only:</b> confirm on ADiL or with your customs broker before clearance.</li>
+<li><b>The AI suggests, a person decides.</b></li>
+<li><b>Your data:</b> access codes are stored scrambled; unsaved work is deleted within 48 hours, saved quotes after 30 days, activity after 7 days. No advertising, no tracking cookies, and a “Delete my data” button.</li>
+<li><b>Not an official service:</b> not affiliated with the Moroccan customs administration (ADII) or with ADiL.</li>
+</ul>
 
 <h3>🎯 Who it's for</h3>
 
@@ -92,15 +145,70 @@
 
 <h3>🧭 كيفاش كيخدم</h3>
 
-<ol>
-<li><b>دخل</b> بالكود اللي توصلتي بيه. دليل قصير كيعاونك تختار اللغة وتعمر البروفيل ديال الشركة.</li>
-<li><b>وصف السلعة</b> بكلامك، ولا زيد تصويرة. ساهل كيقترح الرمز ديال 10 أرقام وكيسولك السؤال اللي كيحسم. نتا اللي كتضغط على «استعمل».</li>
-<li><b>دخل الثمن، الكمية والوزن</b>، بلد المنشأ وطريقة الشحن.</li>
-<li><b>قرا التكلفة ديال الوحدة</b> سطر بسطر: الشحن، التأمين، رسم الاستيراد، TPI، TVA ومصاريف المرسى، مع الوثائق اللي غالبا كيطلبو.</li>
-<li><b>زيد السلع للدفعة</b> وصيفط العرض PDF، Excel ولا فواتساب.</li>
-</ol>
+<p>سلعة وحدة كتدخل، والتكلفة الحقيقية ديال الوحدة كتخرج. مثال: 1000 تيشورت ديال القطن مشرية من الصين ب 2.50 دولار للوحدة، مصيفطة فالبحر.</p>
 
-<p><a href="#how-it-works">الشرح الكامل بالتصاور (بالإنجليزية) ↓</a></p>
+<h4>الدخول بالدعوة</h4>
+<p>ساهل ADiL دابا فنسخة تجريبية خاصة. المسؤول كيصاوب ليك الدخول (تيليفون، إيميل ولا ICE) وكيعطيك كود. فأول دخول، دليل قصير كيعاونك تختار اللغة، البروفيل ديالك (مستورد ولا ترانزيتير) ومعلومات الشركة. والبوطون «خذ جولة» كيوريك كل بلاصة فالشاشة.</p>
+<p><img src="screenshots/01-welcome.png" alt="الدخول بالدعوة"></p>
+<p><img src="screenshots/08-tour.png" alt="الدخول بالدعوة"></p>
+
+<h4>1. لقا رمز التعريفة</h4>
+<ul>
+<li>كتب شنو كتستورد بكلامك، ولا زيد تصويرة.</li>
+<li>ساهل كيسولك السؤال اللي كيحسم الرمز، ومن بعد كيقترح رموز مع درجة الثقة والسبب.</li>
+<li>الذكاء الاصطناعي كيختار غير من السطور الحقيقية ديال تعريفة الديوانة (12668 سطر، طبعة 1 يناير 2022). ما يقدرش يخترع رمز، وحتى حاجة ما كتطبق حتى تضغط «استعمل».</li>
+<li>تقدر تقلب فالتعريفة براسك. والرموز اللي تأكدو كيبقاو فمكتبة مشتركة، كيوافق عليها المسؤول.</li>
+</ul>
+<p><img src="screenshots/02-finder.png" alt="1. لقا رمز التعريفة"></p>
+
+<h4>2. دخل الشحنة وقرا التكلفة</h4>
+<p>دخل الثمن والعملة، الكمية، الوزن والحجم، بلد المنشأ وطريقة الشحن.</p>
+<table>
+<tr><th>السطر</th><th>كيفاش كيتحسب</th></tr>
+<tr><td><b>FOB</b></td><td>ثمن الوحدة × الكمية، بسعر الصرف اليومي ديال بنك المغرب</td></tr>
+<tr><td><b>الشحن</b></td><td>الثمن اللي عطاوك، ولا تقدير من أسعار الشحن ديالك</td></tr>
+<tr><td><b>CIF (القيمة الجمركية)</b></td><td>FOB + الشحن + التأمين</td></tr>
+<tr><td><b>رسم الاستيراد</b></td><td>CIF × نسبة الرسم ديال هاد الرمز وهاد المنشأ</td></tr>
+<tr><td><b>TPI</b></td><td>CIF × 0.25%</td></tr>
+<tr><td><b>TVA</b></td><td>(CIF + الرسم + TPI) × نسبة TVA (20% عادة)</td></tr>
+<tr><td><b>التكلفة النهائية</b></td><td>CIF + الرسم + TPI + TVA + المناولة + مصاريف المرسى، مقسومة على الكمية</td></tr>
+</table>
+<ul>
+<li><b>الرسم حسب بلد المنشأ:</b> الاتفاقيات اللي كيطبق المغرب (أوروبا، بريطانيا، تركيا، ميريكان، الدول العربية) وشهادة المنشأ اللي خاصة لكل وحدة.</li>
+<li><b>أرخص من بلاد خرى، ولا بطريقة شحن خرى:</b> شحال غادي تربح بالدرهم، كاقتراح فقط.</li>
+<li><b>الوثائق</b> اللي غالبا كيطلبو لهاد السلعة، ومدة الطريق العادية.</li>
+<li>النسب اللي قراها المسؤول ف ADiL كتبان معلّمة «مؤكد مباشرة على ADiL» مع التاريخ.</li>
+</ul>
+<p><img src="screenshots/03-cost.png" alt="2. دخل الشحنة وقرا التكلفة"></p>
+
+<h4>3. وجّد العرض وصيفطو</h4>
+<ul>
+<li>زيد كل سلعة للدفعة: الصفحة كتجمع السلع، الرسوم والضرائب، والشحن.</li>
+<li>نزّل العرض PDF ولا Excel بسمية الشركة ديالك واللوغو، ولا صيفط ملخص فواتساب.</li>
+<li>سجّل العرض باش تحلو من بعد (كيبقى 30 يوم).</li>
+</ul>
+<p><img src="screenshots/04-quote.png" alt="3. وجّد العرض وصيفطو"></p>
+
+<h4>4. فالتيليفون، وبلغتك</h4>
+<p>سبع لغات، العربية والدارجة من اليمين لليسار، الوضع الفاتح والغامق، والمبالغ ب MAD، USD، EUR، RMB، SAR ولا AED.</p>
+<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. فالتيليفون، وبلغتك" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. فالتيليفون، وبلغتك" width="300"></p>
+
+<h4>5. للفريق: لوحة المسؤول</h4>
+<ul>
+<li>صاوب الدخول للكليان والزملاء، حدد عدد الأجهزة والحصة ديال الذكاء الاصطناعي، ووقف أي دخول.</li>
+<li>شوف النشاط ديال آخر 7 أيام، منين وبأي جهاز كيدخلو الناس، والمنتوجات اللي تقلبو عليها بزاف.</li>
+<li>أسعار الصرف ديال بنك المغرب كتتحدث كل نهار، وتاريخ التعريفة ف ADiL متبوع.</li>
+<li>قرا طلبات الاتصال ووافق على الإدخالات ديال مكتبة الرموز المشتركة.</li>
+</ul>
+<p><img src="screenshots/05-dashboard.png" alt="5. للفريق: لوحة المسؤول"></p>
+
+<h3>🛡️ فاش كيحضي ساهل ADiL</h3>
+<ul>
+<li><b>تقديرات فقط:</b> تأكد ف ADiL ولا مع الترانزيتير قبل التخليص.</li>
+<li><b>الذكاء الاصطناعي كيقترح، والإنسان هو اللي كيقرر.</b></li>
+<li><b>البيانات ديالك:</b> كودات الدخول كيتسجلو مشفّرين؛ الخدمة اللي ما تسجلاتش كتمسح ف 48 ساعة، العروض المسجلة من بعد 30 يوم، والنشاط من بعد 7 أيام. لا إشهار، لا كوكيز ديال التتبع، وكاين بوطون «حذف بياناتي».</li>
+<li><b>ماشي خدمة رسمية:</b> ما تابعش لإدارة الجمارك (ADII) ولا ل ADiL.</li>
+</ul>
 
 <h3>🎯 لمن</h3>
 
@@ -135,15 +243,70 @@
 
 <h3>🧭 كيف يعمل</h3>
 
-<ol>
-<li><b>سجّل الدخول</b> برمز الولوج الذي توصلت به. دليل قصير يساعدك على اختيار اللغة وملء ملف شركتك.</li>
-<li><b>صِف السلعة</b> بكلماتك، أو أضف صورة. يقترح ساهل الرمز المكوّن من 10 أرقام ويطرح السؤال الحاسم. أنت من يضغط «استعمال».</li>
-<li><b>أدخل السعر والكمية والوزن</b>، وبلد المنشأ وطريقة الشحن.</li>
-<li><b>اقرأ تكلفة الوحدة</b> سطراً بسطر: الشحن، التأمين، رسم الاستيراد، TPI، الضريبة على القيمة المضافة ومصاريف الميناء، مع الوثائق المطلوبة عادةً.</li>
-<li><b>أضف السلع إلى دفعة</b> وأرسل عرض السعر بصيغة PDF أو Excel أو عبر واتساب.</li>
-</ol>
+<p>تُدخل سلعة واحدة فتحصل على التكلفة الحقيقية للوحدة. مثال: 1000 قميص قطني مشتراة من الصين بسعر 2.50 دولار للوحدة، مشحونة بحراً.</p>
 
-<p><a href="#how-it-works">الشرح الكامل بالصور (بالإنجليزية) ↓</a></p>
+<h4>الولوج بدعوة</h4>
+<p>ساهل ADiL حالياً في نسخة تجريبية خاصة. ينشئ المسؤول حسابك (هاتف، بريد إلكتروني أو رقم ICE) ويمنحك رمز ولوج. عند أول دخول، يساعدك دليل قصير على اختيار اللغة وصفتك (مستورد أو مُعشّر) وبيانات شركتك. وزر «خذ جولة» يعرّفك بكل جزء من الشاشة.</p>
+<p><img src="screenshots/01-welcome.png" alt="الولوج بدعوة"></p>
+<p><img src="screenshots/08-tour.png" alt="الولوج بدعوة"></p>
+
+<h4>1. ابحث عن رمز التعريفة</h4>
+<ul>
+<li>اكتب ما تستورده بكلماتك، أو أضف صورة.</li>
+<li>يطرح ساهل السؤال الذي يحسم الرمز، ثم يقترح رموزاً مع درجة الثقة والسبب.</li>
+<li>لا يختار الذكاء الاصطناعي إلا من السطور الحقيقية لتعريفة إدارة الجمارك (12668 سطراً، طبعة فاتح يناير 2022). لا يمكنه اختراع رمز، ولا يُطبَّق شيء قبل أن تضغط «استعمال».</li>
+<li>يمكنك أيضاً البحث في التعريفة بنفسك. والرموز المؤكدة تُحفظ في مكتبة مشتركة يوافق عليها المسؤول.</li>
+</ul>
+<p><img src="screenshots/02-finder.png" alt="1. ابحث عن رمز التعريفة"></p>
+
+<h4>2. أدخل الشحنة واقرأ التكلفة</h4>
+<p>أدخل السعر والعملة، والكمية، والوزن والحجم، وبلد المنشأ وطريقة الشحن.</p>
+<table>
+<tr><th>السطر</th><th>طريقة الحساب</th></tr>
+<tr><td><b>FOB</b></td><td>سعر الوحدة × الكمية، بسعر الصرف اليومي لبنك المغرب</td></tr>
+<tr><td><b>الشحن</b></td><td>عرض السعر الذي حصلت عليه، أو تقدير من أسعار الشحن الخاصة بك</td></tr>
+<tr><td><b>CIF (القيمة الجمركية)</b></td><td>FOB + الشحن + التأمين</td></tr>
+<tr><td><b>رسم الاستيراد</b></td><td>CIF × نسبة الرسم لهذا الرمز وهذا المنشأ</td></tr>
+<tr><td><b>TPI</b></td><td>CIF × 0.25%</td></tr>
+<tr><td><b>الضريبة على القيمة المضافة</b></td><td>(CIF + الرسم + TPI) × نسبة الضريبة (20% افتراضياً)</td></tr>
+<tr><td><b>التكلفة النهائية</b></td><td>CIF + الرسم + TPI + الضريبة + المناولة + مصاريف الميناء، مقسومة على الكمية</td></tr>
+</table>
+<ul>
+<li><b>الرسم حسب بلد المنشأ:</b> الاتفاقيات التي يطبقها المغرب (الاتحاد الأوروبي، المملكة المتحدة، تركيا، الولايات المتحدة، الدول العربية) وشهادة المنشأ المطلوبة لكل منها.</li>
+<li><b>أرخص من بلد آخر، أو بطريقة شحن أخرى:</b> مقدار التوفير بالدرهم، كاقتراح فقط.</li>
+<li><b>الوثائق</b> المطلوبة عادةً للسلعة، ومدة العبور المعتادة.</li>
+<li>النسب التي قرأها المسؤول على ADiL تظهر بعلامة «مؤكد مباشرة على ADiL» مع التاريخ.</li>
+</ul>
+<p><img src="screenshots/03-cost.png" alt="2. أدخل الشحنة واقرأ التكلفة"></p>
+
+<h4>3. أعدّ عرض السعر وأرسله</h4>
+<ul>
+<li>أضف كل سلعة إلى الدفعة: تجمع الصفحة السلع والرسوم والضرائب والشحن.</li>
+<li>نزّل العرض بصيغة PDF أو Excel باسم شركتك وشعارها، أو أرسل ملخصاً عبر واتساب.</li>
+<li>احفظ العرض لفتحه لاحقاً (يُحفظ 30 يوماً).</li>
+</ul>
+<p><img src="screenshots/04-quote.png" alt="3. أعدّ عرض السعر وأرسله"></p>
+
+<h4>4. على الهاتف، وبلغتك</h4>
+<p>سبع لغات، مع اتجاه من اليمين إلى اليسار للعربية والدارجة، ووضعان فاتح وداكن، ومبالغ بـ MAD أو USD أو EUR أو RMB أو SAR أو AED.</p>
+<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. على الهاتف، وبلغتك" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. على الهاتف، وبلغتك" width="300"></p>
+
+<h4>5. للفريق: لوحة تحكم المسؤول</h4>
+<ul>
+<li>أنشئ حسابات للزبائن والزملاء، وحدّد عدد الأجهزة وحصة الذكاء الاصطناعي، وأوقف أي ولوج.</li>
+<li>تابع نشاط آخر 7 أيام، ومن أين وبأي جهاز يدخل المستخدمون، وأكثر المنتجات بحثاً.</li>
+<li>أسعار صرف بنك المغرب تُحدَّث يومياً، وتاريخ التعريفة على ADiL متابَع.</li>
+<li>اقرأ طلبات الاتصال ووافق على إدخالات مكتبة الرموز المشتركة.</li>
+</ul>
+<p><img src="screenshots/05-dashboard.png" alt="5. للفريق: لوحة تحكم المسؤول"></p>
+
+<h3>🛡️ ما يحرص عليه ساهل ADiL</h3>
+<ul>
+<li><b>تقديرات فقط:</b> تحقّق على ADiL أو مع المُعشّر قبل التخليص الجمركي.</li>
+<li><b>الذكاء الاصطناعي يقترح، والإنسان يقرر.</b></li>
+<li><b>بياناتك:</b> رموز الولوج تُحفظ مشفّرة؛ العمل غير المحفوظ يُحذف خلال 48 ساعة، والعروض المحفوظة بعد 30 يوماً، والنشاط بعد 7 أيام. لا إعلانات، لا ملفات تتبع، مع زر «حذف بياناتي».</li>
+<li><b>ليست خدمة رسمية:</b> لا تتبع لإدارة الجمارك والضرائب غير المباشرة (ADII) ولا لمنصة ADiL.</li>
+</ul>
 
 <h3>🎯 لمن هو</h3>
 
@@ -178,15 +341,70 @@
 
 <h3>🧭 Comment ça marche</h3>
 
-<ol>
-<li><b>Connectez-vous</b> avec le code d'accès reçu. Un court guide règle votre langue et le profil de votre société.</li>
-<li><b>Décrivez le produit</b> avec vos mots, ou ajoutez une photo. Sahel propose le code à 10 chiffres et pose la question qui décide. C'est vous qui appuyez sur « Utiliser ».</li>
-<li><b>Saisissez le prix, la quantité, le poids</b>, le pays d'origine et le mode de transport.</li>
-<li><b>Lisez le coût par unité</b>, ligne par ligne : fret, assurance, droit d'importation, TPI, TVA et frais de port, avec les documents habituellement demandés.</li>
-<li><b>Ajoutez les produits à un lot</b> et envoyez le devis en PDF, Excel ou WhatsApp.</li>
-</ol>
+<p>Un produit en entrée, le vrai coût par unité en sortie. Exemple : 1 000 T-shirts en coton achetés en Chine à 2,50 USD pièce, expédiés par mer.</p>
 
-<p><a href="#how-it-works">Le parcours complet en images (en anglais) ↓</a></p>
+<h4>Accès sur invitation</h4>
+<p>Sahel ADiL est en bêta privée. Un administrateur crée votre identifiant (téléphone, e-mail ou ICE) et vous donne un code d'accès. À la première connexion, un court guide règle votre langue, votre profil (importateur ou transitaire) et les coordonnées de votre société. Le bouton « Visite guidée » montre chaque partie de l'écran.</p>
+<p><img src="screenshots/01-welcome.png" alt="Accès sur invitation"></p>
+<p><img src="screenshots/08-tour.png" alt="Accès sur invitation"></p>
+
+<h4>1. Trouver le code tarifaire</h4>
+<ul>
+<li>Écrivez ce que vous importez avec vos mots, ou ajoutez une photo.</li>
+<li>Sahel pose la question qui décide du code, puis propose des codes avec un niveau de confiance et la raison.</li>
+<li>L'IA ne peut choisir que parmi les vraies lignes du tarif de l'ADII (12 668 lignes, édition du 1er janvier 2022). Elle ne peut pas inventer un code, et rien n'est appliqué tant que vous n'appuyez pas sur « Utiliser ».</li>
+<li>Vous pouvez aussi chercher vous-même dans le tarif. Les codes déjà confirmés sont gardés dans une bibliothèque partagée, validée par un administrateur.</li>
+</ul>
+<p><img src="screenshots/02-finder.png" alt="1. Trouver le code tarifaire"></p>
+
+<h4>2. Saisir l'expédition et lire le coût</h4>
+<p>Saisissez le prix et la devise, la quantité, le poids et le volume, le pays d'origine et le mode de transport.</p>
+<table>
+<tr><th>Ligne</th><th>Comment elle est calculée</th></tr>
+<tr><td><b>FOB</b></td><td>prix unitaire × quantité, au cours du jour de Bank Al-Maghrib</td></tr>
+<tr><td><b>Fret</b></td><td>votre propre cotation, ou une estimation à partir de vos tarifs de fret</td></tr>
+<tr><td><b>CAF (valeur en douane)</b></td><td>FOB + fret + assurance</td></tr>
+<tr><td><b>Droit d'importation</b></td><td>CAF × taux du droit pour ce code et cette origine</td></tr>
+<tr><td><b>TPI</b></td><td>CAF × 0,25 %</td></tr>
+<tr><td><b>TVA</b></td><td>(CAF + droit + TPI) × taux de TVA (20 % par défaut)</td></tr>
+<tr><td><b>Coût de revient</b></td><td>CAF + droit + TPI + TVA + manutention + frais de port, divisé par la quantité</td></tr>
+</table>
+<ul>
+<li><b>Droit selon le pays d'origine :</b> les accords appliqués par le Maroc (UE, Royaume-Uni, Turquie, États-Unis, pays arabes) et la preuve d'origine exigée par chacun.</li>
+<li><b>Moins cher depuis un autre pays, ou par un autre mode de transport :</b> l'économie en dirhams, à titre de suggestion.</li>
+<li><b>Les documents</b> habituellement demandés pour le produit, et les délais de transit habituels.</li>
+<li>Les taux lus sur ADiL par un administrateur portent la mention « Vérifié en direct sur ADiL » avec la date.</li>
+</ul>
+<p><img src="screenshots/03-cost.png" alt="2. Saisir l'expédition et lire le coût"></p>
+
+<h4>3. Préparer le devis et l'envoyer</h4>
+<ul>
+<li>Ajoutez chaque produit au lot : la page totalise les articles, les droits et taxes, et le fret.</li>
+<li>Téléchargez le devis en PDF ou Excel au nom et au logo de votre société, ou envoyez un résumé par WhatsApp.</li>
+<li>Enregistrez un devis pour le rouvrir plus tard (conservé 30 jours).</li>
+</ul>
+<p><img src="screenshots/04-quote.png" alt="3. Préparer le devis et l'envoyer"></p>
+
+<h4>4. Sur téléphone, dans votre langue</h4>
+<p>Sept langues, écriture de droite à gauche pour l'arabe et la darija, thèmes clair et sombre, montants en MAD, USD, EUR, RMB, SAR ou AED.</p>
+<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. Sur téléphone, dans votre langue" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. Sur téléphone, dans votre langue" width="300"></p>
+
+<h4>5. Pour l'équipe : le tableau de bord admin</h4>
+<ul>
+<li>Créez des identifiants pour les clients et les collègues, fixez les limites d'appareils et d'IA, suspendez un accès.</li>
+<li>Voyez l'activité des 7 derniers jours, d'où et sur quel appareil les gens se connectent, et les produits les plus recherchés.</li>
+<li>Les cours de Bank Al-Maghrib se mettent à jour chaque jour ; la date du tarif ADiL est suivie.</li>
+<li>Lisez les demandes de contact et validez les entrées de la bibliothèque de codes partagée.</li>
+</ul>
+<p><img src="screenshots/05-dashboard.png" alt="5. Pour l'équipe : le tableau de bord admin"></p>
+
+<h3>🛡️ Ce à quoi Sahel ADiL fait attention</h3>
+<ul>
+<li><b>Estimations uniquement :</b> confirmez sur ADiL ou auprès de votre transitaire avant le dédouanement.</li>
+<li><b>L'IA propose, une personne décide.</b></li>
+<li><b>Vos données :</b> les codes d'accès sont conservés brouillés ; le travail non enregistré est supprimé sous 48 heures, les devis enregistrés après 30 jours, l'activité après 7 jours. Pas de publicité, pas de cookies de suivi, et un bouton « Supprimer mes données ».</li>
+<li><b>Pas un service officiel :</b> sans lien avec l'Administration des Douanes et Impôts Indirects (ADII) ni avec ADiL.</li>
+</ul>
 
 <h3>🎯 Pour qui</h3>
 
@@ -221,15 +439,70 @@
 
 <h3>🧭 Nasıl çalışır</h3>
 
-<ol>
-<li>Size verilen erişim koduyla <b>giriş yapın</b>. Kısa bir rehber dilinizi ve şirket profilinizi ayarlar.</li>
-<li><b>Ürünü kendi kelimelerinizle tanımlayın</b> veya fotoğraf ekleyin. Sahel 10 haneli kodu önerir ve belirleyici soruyu sorar. “Kullan” düğmesine siz basarsınız.</li>
-<li><b>Fiyatı, miktarı, ağırlığı</b>, menşe ülkesini ve taşıma şeklini girin.</li>
-<li><b>Birim maliyeti satır satır okuyun</b>: navlun, sigorta, gümrük vergisi, TPI, KDV ve liman masrafları; genellikle istenen belgelerle birlikte.</li>
-<li><b>Ürünleri bir partiye ekleyin</b> ve teklifi PDF, Excel veya WhatsApp ile gönderin.</li>
-</ol>
+<p>Bir ürün girersiniz, gerçek birim maliyeti alırsınız. Örnek: Çin'den tanesi 2,50 USD'ye alınan ve deniz yoluyla gönderilen 1.000 pamuklu tişört.</p>
 
-<p><a href="#how-it-works">Ekran görüntüleriyle tam anlatım (İngilizce) ↓</a></p>
+<h4>Davetle erişim</h4>
+<p>Sahel ADiL özel beta aşamasındadır. Bir yönetici giriş bilginizi (telefon, e-posta veya ICE numarası) oluşturur ve size bir erişim kodu verir. İlk girişte kısa bir rehber dilinizi, profilinizi (ithalatçı veya gümrük müşaviri) ve şirket bilgilerinizi ayarlar. “Tura çık” düğmesi ekranın her bölümünü gösterir.</p>
+<p><img src="screenshots/01-welcome.png" alt="Davetle erişim"></p>
+<p><img src="screenshots/08-tour.png" alt="Davetle erişim"></p>
+
+<h4>1. Tarife kodunu bulun</h4>
+<ul>
+<li>Ne ithal ettiğinizi kendi kelimelerinizle yazın veya fotoğraf ekleyin.</li>
+<li>Sahel kodu belirleyen soruyu sorar, ardından güven düzeyi ve gerekçesiyle kodlar önerir.</li>
+<li>Yapay zekâ yalnızca ADII tarifesinin gerçek satırları arasından seçim yapabilir (12.668 satır, 1 Ocak 2022 baskısı). Kod uyduramaz ve siz “Kullan” düğmesine basmadan hiçbir şey uygulanmaz.</li>
+<li>Tarifede kendiniz de arama yapabilirsiniz. Onaylanmış kodlar, bir yöneticinin onayladığı ortak kütüphanede tutulur.</li>
+</ul>
+<p><img src="screenshots/02-finder.png" alt="1. Tarife kodunu bulun"></p>
+
+<h4>2. Sevkiyatı girin ve maliyeti okuyun</h4>
+<p>Fiyatı ve para birimini, miktarı, ağırlığı ve hacmi, menşe ülkesini ve taşıma şeklini girin.</p>
+<table>
+<tr><th>Satır</th><th>Nasıl hesaplanır</th></tr>
+<tr><td><b>FOB</b></td><td>birim fiyat × miktar, Bank Al-Maghrib günlük kuruyla</td></tr>
+<tr><td><b>Navlun</b></td><td>kendi teklifiniz veya navlun oranlarınızdan bir tahmin</td></tr>
+<tr><td><b>CIF (gümrük kıymeti)</b></td><td>FOB + navlun + sigorta</td></tr>
+<tr><td><b>Gümrük vergisi</b></td><td>CIF × bu kod ve menşe için vergi oranı</td></tr>
+<tr><td><b>TPI</b></td><td>CIF × %0,25</td></tr>
+<tr><td><b>KDV</b></td><td>(CIF + vergi + TPI) × KDV oranı (varsayılan %20)</td></tr>
+<tr><td><b>Toplam maliyet</b></td><td>CIF + vergi + TPI + KDV + elleçleme + liman masrafları, miktara bölünür</td></tr>
+</table>
+<ul>
+<li><b>Menşe ülkesine göre vergi:</b> Fas'ın uyguladığı anlaşmalar (AB, Birleşik Krallık, Türkiye, ABD, Arap ülkeleri) ve her birinin istediği menşe belgesi.</li>
+<li><b>Başka bir ülkeden veya başka bir taşıma şekliyle daha ucuz:</b> dirhem olarak tasarruf, yalnızca öneri olarak.</li>
+<li>Ürün için genellikle istenen <b>belgeler</b> ve olağan transit süreleri.</li>
+<li>Bir yöneticinin ADiL'de okuduğu oranlar, tarihiyle birlikte “ADiL'de canlı doğrulandı” olarak işaretlenir.</li>
+</ul>
+<p><img src="screenshots/03-cost.png" alt="2. Sevkiyatı girin ve maliyeti okuyun"></p>
+
+<h4>3. Teklifi hazırlayın ve gönderin</h4>
+<ul>
+<li>Her ürünü partiye ekleyin: sayfa ürünleri, vergi ve harçları ve navlunu toplar.</li>
+<li>Teklifi şirket adınız ve logonuzla PDF veya Excel olarak indirin ya da WhatsApp ile bir özet gönderin.</li>
+<li>Teklifi daha sonra açmak için kaydedin (30 gün saklanır).</li>
+</ul>
+<p><img src="screenshots/04-quote.png" alt="3. Teklifi hazırlayın ve gönderin"></p>
+
+<h4>4. Telefonda, kendi dilinizde</h4>
+<p>Yedi dil, Arapça ve Darija için sağdan sola yazım, açık ve koyu tema, tutarlar MAD, USD, EUR, RMB, SAR veya AED olarak.</p>
+<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. Telefonda, kendi dilinizde" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. Telefonda, kendi dilinizde" width="300"></p>
+
+<h4>5. Ekip için: yönetici paneli</h4>
+<ul>
+<li>Müşteriler ve çalışma arkadaşları için giriş oluşturun, cihaz ve yapay zekâ sınırlarını belirleyin, bir erişimi durdurun.</li>
+<li>Son 7 günün etkinliğini, kullanıcıların nereden ve hangi cihazdan giriş yaptığını ve en çok aranan ürünleri görün.</li>
+<li>Bank Al-Maghrib kurları her gün güncellenir; ADiL tarife tarihi izlenir.</li>
+<li>İletişim taleplerini okuyun ve ortak kod kütüphanesindeki kayıtları onaylayın.</li>
+</ul>
+<p><img src="screenshots/05-dashboard.png" alt="5. Ekip için: yönetici paneli"></p>
+
+<h3>🛡️ Sahel ADiL nelere dikkat eder</h3>
+<ul>
+<li><b>Yalnızca tahmin:</b> gümrüklemeden önce ADiL'de veya gümrük müşavirinizle doğrulayın.</li>
+<li><b>Yapay zekâ önerir, insan karar verir.</b></li>
+<li><b>Verileriniz:</b> erişim kodları şifrelenmiş olarak saklanır; kaydedilmeyen çalışma 48 saat içinde, kayıtlı teklifler 30 gün sonra, etkinlik 7 gün sonra silinir. Reklam yok, izleme çerezi yok ve “Verilerimi sil” düğmesi var.</li>
+<li><b>Resmî bir hizmet değildir:</b> Fas gümrük idaresi (ADII) veya ADiL ile bağlantılı değildir.</li>
+</ul>
 
 <h3>🎯 Kimler için</h3>
 
@@ -264,15 +537,70 @@
 
 <h3>🧭 使用方法</h3>
 
-<ol>
-<li>用收到的访问码<b>登录</b>。简短的引导会帮您设置语言和公司资料。</li>
-<li>用自己的话<b>描述商品</b>，或添加照片。Sahel 推荐 10 位编码，并提出决定归类的问题。由您点击“使用”。</li>
-<li><b>输入价格、数量、重量</b>、原产国和运输方式。</li>
-<li><b>逐行查看单件成本</b>：运费、保险、进口关税、TPI、增值税和港口费用，并附通常所需的单证。</li>
-<li><b>把商品加入批次</b>，以 PDF、Excel 或 WhatsApp 发送报价。</li>
-</ol>
+<p>输入一件商品，得到真实的单件成本。示例：从中国采购 1,000 件纯棉 T 恤，单价 2.50 美元，海运。</p>
 
-<p><a href="#how-it-works">带截图的完整说明（英文）↓</a></p>
+<h4>凭邀请使用</h4>
+<p>Sahel ADiL 目前为内部测试版。管理员为您创建登录信息（电话、邮箱或 ICE 号码）并给您访问码。首次登录时，简短的引导会帮您设置语言、身份（进口商或报关行）和公司信息。“开始导览”按钮会逐一介绍屏幕的各个部分。</p>
+<p><img src="screenshots/01-welcome.png" alt="凭邀请使用"></p>
+<p><img src="screenshots/08-tour.png" alt="凭邀请使用"></p>
+
+<h4>1. 查找税则编码</h4>
+<ul>
+<li>用自己的话写下要进口的商品，或添加照片。</li>
+<li>Sahel 会提出决定归类的问题，然后给出推荐编码、置信度和理由。</li>
+<li>AI 只能在摩洛哥海关（ADII）税则的真实条目中选择（12,668 条，2022 年 1 月 1 日版）。它不能编造编码，在您点击“使用”之前不会应用任何内容。</li>
+<li>您也可以自行搜索税则。已确认的编码保存在共享库中，由管理员批准。</li>
+</ul>
+<p><img src="screenshots/02-finder.png" alt="1. 查找税则编码"></p>
+
+<h4>2. 输入货物信息并查看成本</h4>
+<p>输入价格和币种、数量、重量和体积、原产国以及运输方式。</p>
+<table>
+<tr><th>项目</th><th>计算方法</th></tr>
+<tr><td><b>FOB</b></td><td>单价 × 数量，按摩洛哥央行（Bank Al-Maghrib）当日汇率折算</td></tr>
+<tr><td><b>运费</b></td><td>您自己的报价，或根据您的运费费率估算</td></tr>
+<tr><td><b>CIF（完税价格）</b></td><td>FOB + 运费 + 保险</td></tr>
+<tr><td><b>进口关税</b></td><td>CIF × 该编码及原产地对应的税率</td></tr>
+<tr><td><b>TPI</b></td><td>CIF × 0.25%</td></tr>
+<tr><td><b>增值税</b></td><td>(CIF + 关税 + TPI) × 增值税率（默认 20%）</td></tr>
+<tr><td><b>到岸成本</b></td><td>CIF + 关税 + TPI + 增值税 + 装卸费 + 港口费用，再除以数量</td></tr>
+</table>
+<ul>
+<li><b>按原产国计算关税：</b>摩洛哥适用的协定（欧盟、英国、土耳其、美国、阿拉伯国家）以及各自所需的原产地证明。</li>
+<li><b>换一个国家或换一种运输方式更便宜：</b>以迪拉姆显示可节省的金额，仅供参考。</li>
+<li>该商品通常所需的<b>单证</b>，以及常见的运输时间。</li>
+<li>管理员在 ADiL 上查到的税率会标注“已在 ADiL 实时核实”及日期。</li>
+</ul>
+<p><img src="screenshots/03-cost.png" alt="2. 输入货物信息并查看成本"></p>
+
+<h4>3. 生成报价并发送</h4>
+<ul>
+<li>把每件商品加入批次：页面会汇总商品、税费和运费。</li>
+<li>下载带有贵公司名称和标志的 PDF 或 Excel 报价，或通过 WhatsApp 发送摘要。</li>
+<li>保存报价以便日后重新打开（保留 30 天）。</li>
+</ul>
+<p><img src="screenshots/04-quote.png" alt="3. 生成报价并发送"></p>
+
+<h4>4. 在手机上，用您的语言</h4>
+<p>七种语言，阿拉伯语和达里贾语从右到左显示，浅色和深色主题，金额可用 MAD、USD、EUR、RMB、SAR 或 AED 显示。</p>
+<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. 在手机上，用您的语言" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. 在手机上，用您的语言" width="300"></p>
+
+<h4>5. 面向团队：管理员面板</h4>
+<ul>
+<li>为客户和同事创建登录，设置设备数量和 AI 上限，暂停某个访问权限。</li>
+<li>查看最近 7 天的活动、用户从哪里以及用什么设备登录、搜索最多的商品。</li>
+<li>摩洛哥央行汇率每天自动更新；ADiL 税则日期受到跟踪。</li>
+<li>查看联系请求，并批准共享编码库中的条目。</li>
+</ul>
+<p><img src="screenshots/05-dashboard.png" alt="5. 面向团队：管理员面板"></p>
+
+<h3>🛡️ Sahel ADiL 注重的事项</h3>
+<ul>
+<li><b>仅为估算：</b>清关前请在 ADiL 上或向您的报关行确认。</li>
+<li><b>AI 提供建议，由人来决定。</b></li>
+<li><b>您的数据：</b>访问码以加密形式保存；未保存的工作在 48 小时内删除，已保存的报价 30 天后删除，活动记录 7 天后删除。没有广告，没有跟踪 Cookie，并提供“删除我的数据”按钮。</li>
+<li><b>非官方服务：</b>与摩洛哥海关（ADII）及 ADiL 均无隶属关系。</li>
+</ul>
 
 <h3>🎯 适用对象</h3>
 
@@ -305,6 +633,12 @@
 <tr><td width="48" align="center">🌍</td><td><b>ⴰⵔ ⵉⵙⵙⴰⵡⴰⵍ ⵙ ⵜⵓⵜⵍⴰⵢⵜ ⵏⵏⴽ</b><br>ⵜⴰⴷⴰⵔⵉⵊⵜ, ⵜⴰⵄⵔⴰⴱⵜ, ⵜⴰⵎⴰⵣⵉⵖⵜ, ⵜⴰⴼⵔⴰⵏⵙⵉⵙⵜ, ⵜⴰⴳⵍⵉⵣⵉⵜ, ⵜⴰⵛⵉⵏⵡⵉⵜ ⴷ ⵜⵓⵔⴽⵉⵜ, ⵙ ⵓⴽⴰⵍⴰ ⴰⵎⵍⵍⴰⵍ ⵏⵖ ⴰⴱⵔⵛⴰⵏ, ⵖ ⵓⵙⴻⵍⴽⵉⵎ ⴷ ⵜⵉⵍⵉⴼⵓⵏ.</td></tr>
 </table>
 
+<p><img src="screenshots/01-welcome.png" alt="Sahel ADiL"></p>
+<p><img src="screenshots/02-finder.png" alt="Sahel ADiL"></p>
+<p><img src="screenshots/03-cost.png" alt="Sahel ADiL"></p>
+<p><img src="screenshots/04-quote.png" alt="Sahel ADiL"></p>
+<p><img src="screenshots/05-dashboard.png" alt="Sahel ADiL"></p>
+
 <h3>🎯 ⵉ ⵎⴰⴷ</h3>
 
 <p>ⵉⵎⵙⵉⵡⵍⵏ ⵏ ⵜⴰⴷⵡⴰⵏⵜ, ⵉⵎⵙⵎⵓⵜⵜⴰⴳⵏ ⴷ ⵉⵎⵙⵖⴰⵏ ⵍⵍⵉ ⵉⵜⵜⵅⴷⴰⵎⵏ ⴷ ⵍⵎⵖⵔⵉⴱ, ⴷ ⵉⵎⵙⴰⵖⵏ ⵏⵙⵏ.</p>
@@ -313,86 +647,6 @@
 
 <p><a href="#top">↑ ⴰⵔ ⴰⴼⴻⵍⵍⴰ</a></p>
 
-
----
-
-<a id="how-it-works"></a>
-
-## 🧭 How Sahel ADiL works
-
-One product in, the real cost per unit out. The example below is 1,000 cotton T-shirts bought in China at 2.50 USD each and shipped by sea.
-
-### 0. Access by invitation
-
-<img src="screenshots/01-welcome.png" alt="Welcome page of Sahel ADiL">
-
-Sahel ADiL is in private beta. An admin creates your login (phone number, email or ICE number) and gives you an access code. The first time you sign in, a short guide asks for your language, whether you are an importer or a customs broker, and your company details. A “Take a tour” button shows each part of the screen.
-
-<img src="screenshots/08-tour.png" alt="The guided tour highlights one tool at a time">
-
-### 1. Find the tariff code
-
-<img src="screenshots/02-finder.png" alt="The AI code finder asks one question, then proposes codes from the official tariff">
-
-- Type what you are importing in your own words, in any of the 7 languages. A photo or a pasted screenshot works too.
-- Sahel first asks the question that decides the code (here: what is it made of?).
-- It then proposes codes with a confidence level and the reason. The AI can only choose among the real lines of the ADII tariff (12,668 lines, edition 1 Jan 2022): it cannot invent a code.
-- Nothing is applied until you press “Use”. You can also search the tariff yourself by code or by French words.
-- Codes that the team has already confirmed are kept in a shared library, so the next search for the same product answers at once. An admin approves each entry before other users see it.
-
-### 2. Enter the shipment and read the cost
-
-<img src="screenshots/03-cost.png" alt="Landed cost with the breakdown, a cheaper origin, another shipping mode and the documents">
-
-You enter the unit price and currency, the quantity, the weight and volume, the country of origin and the shipping mode. Sahel shows:
-
-| Line | How it is worked out |
-|------|----------------------|
-| FOB | unit price × quantity, converted with the daily Bank Al-Maghrib rate |
-| Freight | your own quote, or an estimate from your freight rates (sea, air, road) |
-| CIF (customs value) | FOB + freight + insurance |
-| Import duty | CIF × the duty rate for this code and this origin |
-| TPI | CIF × 0.25% |
-| VAT | (CIF + duty + TPI) × the VAT rate, 20% by default |
-| Landed cost | CIF + duty + TPI + VAT + handling + port costs, then divided by the quantity |
-
-Around the numbers:
-
-- **Duty by country of origin.** Sahel knows the agreements Morocco applies (EU, UK, Turkey, USA, Arab countries) and names the proof of origin each one needs.
-- **Cheaper from another country.** When another origin would lower the duty, Sahel says how many dirhams it saves on this line. It is a suggestion, at the same supplier price.
-- **Another shipping mode.** Days and cost of air, sea or road for the same goods.
-- **Documents and transit.** The documents usually needed for this product, and usual transit times and ports.
-- **Rates checked on ADiL.** Rates that an admin has read on ADiL are marked “Checked live on ADiL” with the date. The 31 tariff lines that could not be read with certainty show “verify on ADiL”.
-
-### 3. Build the quote and send it
-
-<img src="screenshots/04-quote.png" alt="A batch of products becomes a quote: PDF, Excel or WhatsApp">
-
-- Add each product to the batch. The page totals the items, the duties and taxes, and the freight.
-- Download the quote as a PDF (French, English, Arabic, Turkish or Chinese) or as Excel, with your company name, contact details and logo. Or send a summary on WhatsApp.
-- Save a quote to reopen it later (kept 30 days). Each broker keeps their own freight, insurance and port rates.
-
-### 4. On the phone, in your language
-
-<p align="center"><img src="screenshots/06-phone-ar.png" alt="Calculator on a phone, in Arabic" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="Cost breakdown on a phone, in Arabic" width="300"></p>
-
-Seven languages: Darija, Arabic, Tamazight, French, English, Chinese and Turkish. Arabic and Darija read right to left. Light and dark themes. Amounts in MAD, USD, EUR, RMB, SAR or AED.
-
-### 5. For the team: the admin dashboard
-
-<img src="screenshots/05-dashboard.png" alt="Admin dashboard with activity, official data, sign-in places and devices, and use per person">
-
-- Create logins for clients and colleagues, set how many devices and how many AI searches a day each one gets, pause or end an access.
-- See the activity of the last 7 days, where and on what device people sign in, the most searched products and the busiest hours.
-- Keep the official data fresh: Bank Al-Maghrib exchange rates update every day by themselves, and the ADiL tariff date is tracked so you know when to re-check a rate.
-- Read contact requests sent from the “Contact us” form, and approve entries of the shared code library.
-
-### What Sahel ADiL is careful about
-
-- **Estimates only.** Every result says so. Confirm the code, the rates and the documents on ADiL or with your customs broker before clearance.
-- **The AI suggests, a person decides.** It only picks among official tariff lines and nothing is used without your click.
-- **Your data.** Access codes are stored scrambled. Unsaved work is deleted within 48 hours, saved quotes after 30 days, activity after 7 days. No advertising, no tracking cookies. A “Delete my data” button removes your data. The app has a “Privacy and terms” page with the details.
-- **Not an official service.** Sahel ADiL is a tool by Meridian Z&amp;H Partners. It is not affiliated with the Moroccan customs administration (ADII) or with ADiL.
 
 ---
 
