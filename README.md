@@ -1,5 +1,3 @@
-# Sahel-ADiL Public Overview | Sahel-ADiL نظرة عامة للعملاء
-
 <a id="top"></a>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ed7d2eb8-20ed-4d0f-aa68-932d02e1d45e" width="96" alt="Sahel ADiL">
@@ -21,7 +19,7 @@
 <p align="center"><a href="#lang-en">🇬🇧 English</a> · <a href="#lang-ary">🇲🇦 الدارجة المغربية</a> · <a href="#lang-ar">العربية</a> · <a href="#lang-fr">🇫🇷 Français</a> · <a href="#lang-tr">🇹🇷 Türkçe</a> · <a href="#lang-zh">🇨🇳 简体中文</a> · <a href="#lang-zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</a></p>
 
 <p align="center"><img src="screenshots/en/02-home.png" alt="Sahel ADiL: home page" width="260">&nbsp;&nbsp;<img src="screenshots/ar/04-cost.png" alt="Sahel ADiL: cost breakdown in Arabic" width="260">&nbsp;&nbsp;<img src="screenshots/fr/03-finder.png" alt="Sahel ADiL: tariff code finder in French" width="260"></p>
-<p align="center"><sub>Screenshots use sample data.</sub></p>
+<p align="center"><sub>Screenshots use sample data. English is shown below; open any other language with one click. <a href="#technical">Technical overview</a> at the end.</sub></p>
 
 ---
 
@@ -130,7 +128,8 @@
 <a id="lang-ary"></a>
 <div dir="rtl">
 
-<h2>🇲🇦 الدارجة المغربية</h2>
+<details>
+<summary><b>🇲🇦 الدارجة المغربية</b></summary>
 
 <p><b>حساب مصاريف الاستيراد للمغرب فثواني.</b><br>من صنع <b>Zedd</b> · منتوج ديال <b>Meridian Z&amp;H Partners</b></p>
 
@@ -225,6 +224,9 @@
 <blockquote>⚠️ ساهل ADiL كيعطي تقديرات فقط. ديما تأكد من الرمز والرسوم والوثائق فـ ADiL ولا مع الترانزيتير قبل التخليص.</blockquote>
 
 <p><a href="#top">↑ رجع للفوق</a></p>
+
+</details>
+
 </div>
 
 ---
@@ -232,7 +234,8 @@
 <a id="lang-ar"></a>
 <div dir="rtl">
 
-<h2>العربية</h2>
+<details>
+<summary><b>العربية</b></summary>
 
 <p><b>تكاليف الاستيراد إلى المغرب، محسوبة في ثوانٍ.</b><br>من إعداد <b>Zedd</b> · منتج من <b>Meridian Z&amp;H Partners</b></p>
 
@@ -327,6 +330,9 @@
 <blockquote>⚠️ يقدّم ساهل ADiL تقديرات فقط. تحقّق دائماً من الرمز والرسوم والوثائق على منصة ADiL أو مع المُعشّر قبل التخليص الجمركي.</blockquote>
 
 <p><a href="#top">↑ العودة إلى الأعلى</a></p>
+
+</details>
+
 </div>
 
 ---
@@ -334,7 +340,8 @@
 <a id="lang-fr"></a>
 
 
-<h2>🇫🇷 Français</h2>
+<details>
+<summary><b>🇫🇷 Français</b></summary>
 
 <p><b>Les coûts d'importation au Maroc, calculés en quelques secondes.</b><br>Réalisé par <b>Zedd</b> · un produit de <b>Meridian Z&amp;H Partners</b></p>
 
@@ -430,13 +437,15 @@
 
 <p><a href="#top">↑ Retour en haut</a></p>
 
+</details>
 
 ---
 
 <a id="lang-tr"></a>
 
 
-<h2>🇹🇷 Türkçe</h2>
+<details>
+<summary><b>🇹🇷 Türkçe</b></summary>
 
 <p><b>Fas'a ithalat maliyetleri, saniyeler içinde.</b><br><b>Zedd</b> tarafından yapıldı · bir <b>Meridian Z&amp;H Partners</b> ürünü</p>
 
@@ -532,13 +541,15 @@
 
 <p><a href="#top">↑ Başa dön</a></p>
 
+</details>
 
 ---
 
 <a id="lang-zh"></a>
 
 
-<h2>🇨🇳 简体中文</h2>
+<details>
+<summary><b>🇨🇳 简体中文</b></summary>
 
 <p><b>摩洛哥进口成本，几秒算清。</b><br>由 <b>Zedd</b> 打造 · <b>Meridian Z&amp;H Partners</b> 出品</p>
 
@@ -634,13 +645,15 @@
 
 <p><a href="#top">↑ 返回顶部</a></p>
 
+</details>
 
 ---
 
 <a id="lang-zgh"></a>
 
 
-<h2>ⵜⴰⵎⴰⵣⵉⵖⵜ</h2>
+<details>
+<summary><b>ⵜⴰⵎⴰⵣⵉⵖⵜ</b></summary>
 
 <p><b>ⴰⵜⵉⴳ ⵏ ⵓⵙⴽⵛⵎ ⵖ ⵍⵎⵖⵔⵉⴱ, ⵉⵜⵜⵓⵙⵉⴹⵏ ⵖ ⴽⵔⴰ ⵏ ⵜⵓⵙⴷⵉⴷⵉⵏ.</b><br>ⵉⵙⴽⵔ ⵜ <b>Zedd</b> · ⴰⴼⴰⵔⵉⵙ ⵏ <b>Meridian Z&amp;H Partners</b><br><sub>ⵜⴰⵏⴰⵖⵍⵜ ⵜⴰⵎⵣⵡⴰⵔⵓⵜ (ⴱⴻⵜⴰ) · ⴰⵔ ⵜⵜ ⵉⵜⵜⵓⵔⴰⵔ ⵢⴰⵏ ⵓⵎⴷⴰⵏ ⵏ ⵜⵓⵜⵍⴰⵢⵜ.</sub></p>
 
@@ -668,8 +681,11 @@
 
 <p><a href="#top">↑ ⴰⵔ ⴰⴼⴻⵍⵍⴰ</a></p>
 
+</details>
 
 ---
+
+<a id="technical"></a>
 
 ## 🛠️ Technical overview
 
