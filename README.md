@@ -20,7 +20,7 @@
 
 <p align="center"><a href="#lang-en">🇬🇧 English</a> · <a href="#lang-ary">🇲🇦 الدارجة المغربية</a> · <a href="#lang-ar">العربية</a> · <a href="#lang-fr">🇫🇷 Français</a> · <a href="#lang-tr">🇹🇷 Türkçe</a> · <a href="#lang-zh">🇨🇳 简体中文</a> · <a href="#lang-zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</a></p>
 
-<p align="center"><img src="screenshots/03-cost.png" alt="Sahel ADiL: landed cost of 1,000 cotton T-shirts from China, line by line" width="880"></p>
+<p align="center"><img src="screenshots/en/02-home.png" alt="Sahel ADiL: home page" width="260">&nbsp;&nbsp;<img src="screenshots/ar/04-cost.png" alt="Sahel ADiL: cost breakdown in Arabic" width="260">&nbsp;&nbsp;<img src="screenshots/fr/03-finder.png" alt="Sahel ADiL: tariff code finder in French" width="260"></p>
 <p align="center"><sub>Screenshots use sample data.</sub></p>
 
 ---
@@ -51,8 +51,7 @@
 
 <h4>Access by invitation</h4>
 <p>Sahel ADiL is in private beta. An admin creates your login (phone, email or ICE number) and gives you an access code. At the first sign-in, a short guide sets your language, your profile (importer or customs broker) and your company details. A “Take a tour” button shows each part of the screen.</p>
-<p><img src="screenshots/01-welcome.png" alt="Access by invitation"></p>
-<p><img src="screenshots/08-tour.png" alt="Access by invitation"></p>
+<p align="center"><img src="screenshots/en/01-welcome.png" alt="Access by invitation" width="260">&nbsp;&nbsp;<img src="screenshots/en/02-home.png" alt="Access by invitation" width="260"></p>
 
 <h4>1. Find the tariff code</h4>
 <ul>
@@ -61,7 +60,7 @@
 <li>The AI can only choose among the real lines of the ADII tariff (12,668 lines, edition 1 Jan 2022). It cannot invent a code, and nothing is applied until you press “Use”.</li>
 <li>You can also search the tariff yourself. Codes already confirmed are kept in a shared library, approved by an admin.</li>
 </ul>
-<p><img src="screenshots/02-finder.png" alt="1. Find the tariff code"></p>
+<p align="center"><img src="screenshots/en/03-finder.png" alt="1. Find the tariff code" width="260"></p>
 
 <h4>2. Enter the shipment and read the cost</h4>
 <p>Enter the price and currency, the quantity, the weight and volume, the country of origin and the shipping mode.</p>
@@ -81,7 +80,7 @@
 <li><b>Documents</b> usually needed for the product, and usual transit times.</li>
 <li>Rates read on ADiL by an admin are marked “Checked live on ADiL” with the date.</li>
 </ul>
-<p><img src="screenshots/03-cost.png" alt="2. Enter the shipment and read the cost"></p>
+<p align="center"><img src="screenshots/en/04-cost.png" alt="2. Enter the shipment and read the cost" width="260"></p>
 
 <h4>3. Build the quote and send it</h4>
 <ul>
@@ -89,11 +88,11 @@
 <li>Download the quote as PDF or Excel with your company name and logo, or send a summary on WhatsApp.</li>
 <li>Save a quote to reopen it later (kept 30 days).</li>
 </ul>
-<p><img src="screenshots/04-quote.png" alt="3. Build the quote and send it"></p>
+<p align="center"><img src="screenshots/en/05-quote.png" alt="3. Build the quote and send it" width="260"></p>
 
 <h4>4. On the phone, in your language</h4>
 <p>Seven languages, right-to-left for Arabic and Darija, light and dark themes, amounts in MAD, USD, EUR, RMB, SAR or AED.</p>
-<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. On the phone, in your language" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. On the phone, in your language" width="300"></p>
+<p align="center"><img src="screenshots/en/08-light.png" alt="4. On the phone, in your language" width="260"></p>
 
 <h4>5. For the team: the admin dashboard</h4>
 <ul>
@@ -102,7 +101,12 @@
 <li>Bank Al-Maghrib exchange rates update every day; the ADiL tariff date is tracked.</li>
 <li>Read contact requests and approve entries of the shared code library.</li>
 </ul>
-<p><img src="screenshots/05-dashboard.png" alt="5. For the team: the admin dashboard"></p>
+<p align="center"><img src="screenshots/en/06-dashboard.png" alt="5. For the team: the admin dashboard" width="260"></p>
+
+<h4>About Meridian</h4>
+<p>Meridian Z&H Partners is a Moroccan advisory and technology firm founded by two partners, Zedd and Shaheen. We help businesses solve practical problems: getting off paper, saving time with AI, and buying and selling across borders.</p>
+<p>Sahel ADiL is our own product. We built it because working out the real cost of an import took our clients too long.</p>
+<p align="center"><img src="screenshots/en/07-about.png" alt="About Meridian" width="260"></p>
 
 <h3>🛡️ What Sahel ADiL is careful about</h3>
 <ul>
@@ -149,8 +153,7 @@
 
 <h4>الدخول بالدعوة</h4>
 <p>ساهل ADiL دابا فنسخة تجريبية خاصة. المسؤول كيصاوب ليك الدخول (تيليفون، إيميل ولا ICE) وكيعطيك كود. فأول دخول، دليل قصير كيعاونك تختار اللغة، البروفيل ديالك (مستورد ولا ترانزيتير) ومعلومات الشركة. والبوطون «خذ جولة» كيوريك كل بلاصة فالشاشة.</p>
-<p><img src="screenshots/01-welcome.png" alt="الدخول بالدعوة"></p>
-<p><img src="screenshots/08-tour.png" alt="الدخول بالدعوة"></p>
+<p align="center"><img src="screenshots/ary/01-welcome.png" alt="الدخول بالدعوة" width="260">&nbsp;&nbsp;<img src="screenshots/ary/02-home.png" alt="الدخول بالدعوة" width="260"></p>
 
 <h4>1. لقا رمز التعريفة</h4>
 <ul>
@@ -159,7 +162,7 @@
 <li>الذكاء الاصطناعي كيختار غير من السطور الحقيقية ديال تعريفة الديوانة (12668 سطر، طبعة 1 يناير 2022). ما يقدرش يخترع رمز، وحتى حاجة ما كتطبق حتى تضغط «استعمل».</li>
 <li>تقدر تقلب فالتعريفة براسك. والرموز اللي تأكدو كيبقاو فمكتبة مشتركة، كيوافق عليها المسؤول.</li>
 </ul>
-<p><img src="screenshots/02-finder.png" alt="1. لقا رمز التعريفة"></p>
+<p align="center"><img src="screenshots/ary/03-finder.png" alt="1. لقا رمز التعريفة" width="260"></p>
 
 <h4>2. دخل الشحنة وقرا التكلفة</h4>
 <p>دخل الثمن والعملة، الكمية، الوزن والحجم، بلد المنشأ وطريقة الشحن.</p>
@@ -179,7 +182,7 @@
 <li><b>الوثائق</b> اللي غالبا كيطلبو لهاد السلعة، ومدة الطريق العادية.</li>
 <li>النسب اللي قراها المسؤول ف ADiL كتبان معلّمة «مؤكد مباشرة على ADiL» مع التاريخ.</li>
 </ul>
-<p><img src="screenshots/03-cost.png" alt="2. دخل الشحنة وقرا التكلفة"></p>
+<p align="center"><img src="screenshots/ary/04-cost.png" alt="2. دخل الشحنة وقرا التكلفة" width="260"></p>
 
 <h4>3. وجّد العرض وصيفطو</h4>
 <ul>
@@ -187,11 +190,11 @@
 <li>نزّل العرض PDF ولا Excel بسمية الشركة ديالك واللوغو، ولا صيفط ملخص فواتساب.</li>
 <li>سجّل العرض باش تحلو من بعد (كيبقى 30 يوم).</li>
 </ul>
-<p><img src="screenshots/04-quote.png" alt="3. وجّد العرض وصيفطو"></p>
+<p align="center"><img src="screenshots/ary/05-quote.png" alt="3. وجّد العرض وصيفطو" width="260"></p>
 
 <h4>4. فالتيليفون، وبلغتك</h4>
 <p>سبع لغات، العربية والدارجة من اليمين لليسار، الوضع الفاتح والغامق، والمبالغ ب MAD، USD، EUR، RMB، SAR ولا AED.</p>
-<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. فالتيليفون، وبلغتك" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. فالتيليفون، وبلغتك" width="300"></p>
+<p align="center"><img src="screenshots/ary/08-light.png" alt="4. فالتيليفون، وبلغتك" width="260"></p>
 
 <h4>5. للفريق: لوحة المسؤول</h4>
 <ul>
@@ -200,7 +203,12 @@
 <li>أسعار الصرف ديال بنك المغرب كتتحدث كل نهار، وتاريخ التعريفة ف ADiL متبوع.</li>
 <li>قرا طلبات الاتصال ووافق على الإدخالات ديال مكتبة الرموز المشتركة.</li>
 </ul>
-<p><img src="screenshots/05-dashboard.png" alt="5. للفريق: لوحة المسؤول"></p>
+<p align="center"><img src="screenshots/ary/06-dashboard.png" alt="5. للفريق: لوحة المسؤول" width="260"></p>
+
+<h4>على ميريديان</h4>
+<p>Meridian Z&H Partners مكتب مغربي ديال الاستشارة والتكنولوجيا، أسسوه جوج شركاء، Zedd و Shaheen. كنعاونو الشركات يحلو مشاكل ديال بصح: يخرجو من الورق، يربحو الوقت بالذكاء الاصطناعي، ويبيعو ويشريو مع برا.</p>
+<p>ساهل ADiL منتوج ديالنا. صاوبناه حيت حساب التكلفة الحقيقية ديال الاستيراد كان كياخد بزاف ديال الوقت للكليان ديالنا.</p>
+<p align="center"><img src="screenshots/ary/07-about.png" alt="على ميريديان" width="260"></p>
 
 <h3>🛡️ فاش كيحضي ساهل ADiL</h3>
 <ul>
@@ -247,8 +255,7 @@
 
 <h4>الولوج بدعوة</h4>
 <p>ساهل ADiL حالياً في نسخة تجريبية خاصة. ينشئ المسؤول حسابك (هاتف، بريد إلكتروني أو رقم ICE) ويمنحك رمز ولوج. عند أول دخول، يساعدك دليل قصير على اختيار اللغة وصفتك (مستورد أو مُعشّر) وبيانات شركتك. وزر «خذ جولة» يعرّفك بكل جزء من الشاشة.</p>
-<p><img src="screenshots/01-welcome.png" alt="الولوج بدعوة"></p>
-<p><img src="screenshots/08-tour.png" alt="الولوج بدعوة"></p>
+<p align="center"><img src="screenshots/ar/01-welcome.png" alt="الولوج بدعوة" width="260">&nbsp;&nbsp;<img src="screenshots/ar/02-home.png" alt="الولوج بدعوة" width="260"></p>
 
 <h4>1. ابحث عن رمز التعريفة</h4>
 <ul>
@@ -257,7 +264,7 @@
 <li>لا يختار الذكاء الاصطناعي إلا من السطور الحقيقية لتعريفة إدارة الجمارك (12668 سطراً، طبعة فاتح يناير 2022). لا يمكنه اختراع رمز، ولا يُطبَّق شيء قبل أن تضغط «استعمال».</li>
 <li>يمكنك أيضاً البحث في التعريفة بنفسك. والرموز المؤكدة تُحفظ في مكتبة مشتركة يوافق عليها المسؤول.</li>
 </ul>
-<p><img src="screenshots/02-finder.png" alt="1. ابحث عن رمز التعريفة"></p>
+<p align="center"><img src="screenshots/ar/03-finder.png" alt="1. ابحث عن رمز التعريفة" width="260"></p>
 
 <h4>2. أدخل الشحنة واقرأ التكلفة</h4>
 <p>أدخل السعر والعملة، والكمية، والوزن والحجم، وبلد المنشأ وطريقة الشحن.</p>
@@ -277,7 +284,7 @@
 <li><b>الوثائق</b> المطلوبة عادةً للسلعة، ومدة العبور المعتادة.</li>
 <li>النسب التي قرأها المسؤول على ADiL تظهر بعلامة «مؤكد مباشرة على ADiL» مع التاريخ.</li>
 </ul>
-<p><img src="screenshots/03-cost.png" alt="2. أدخل الشحنة واقرأ التكلفة"></p>
+<p align="center"><img src="screenshots/ar/04-cost.png" alt="2. أدخل الشحنة واقرأ التكلفة" width="260"></p>
 
 <h4>3. أعدّ عرض السعر وأرسله</h4>
 <ul>
@@ -285,11 +292,11 @@
 <li>نزّل العرض بصيغة PDF أو Excel باسم شركتك وشعارها، أو أرسل ملخصاً عبر واتساب.</li>
 <li>احفظ العرض لفتحه لاحقاً (يُحفظ 30 يوماً).</li>
 </ul>
-<p><img src="screenshots/04-quote.png" alt="3. أعدّ عرض السعر وأرسله"></p>
+<p align="center"><img src="screenshots/ar/05-quote.png" alt="3. أعدّ عرض السعر وأرسله" width="260"></p>
 
 <h4>4. على الهاتف، وبلغتك</h4>
 <p>سبع لغات، مع اتجاه من اليمين إلى اليسار للعربية والدارجة، ووضعان فاتح وداكن، ومبالغ بـ MAD أو USD أو EUR أو RMB أو SAR أو AED.</p>
-<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. على الهاتف، وبلغتك" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. على الهاتف، وبلغتك" width="300"></p>
+<p align="center"><img src="screenshots/ar/08-light.png" alt="4. على الهاتف، وبلغتك" width="260"></p>
 
 <h4>5. للفريق: لوحة تحكم المسؤول</h4>
 <ul>
@@ -298,7 +305,12 @@
 <li>أسعار صرف بنك المغرب تُحدَّث يومياً، وتاريخ التعريفة على ADiL متابَع.</li>
 <li>اقرأ طلبات الاتصال ووافق على إدخالات مكتبة الرموز المشتركة.</li>
 </ul>
-<p><img src="screenshots/05-dashboard.png" alt="5. للفريق: لوحة تحكم المسؤول"></p>
+<p align="center"><img src="screenshots/ar/06-dashboard.png" alt="5. للفريق: لوحة تحكم المسؤول" width="260"></p>
+
+<h4>عن ميريديان</h4>
+<p>Meridian Z&H Partners مكتب مغربي للاستشارات والتكنولوجيا أسسه شريكان، Zedd و Shaheen. نساعد الشركات على حل مشاكل عملية: التخلص من الورق، وربح الوقت بالذكاء الاصطناعي، والبيع والشراء عبر الحدود.</p>
+<p>ساهل ADiL منتجنا الخاص. أنشأناه لأن حساب التكلفة الحقيقية للاستيراد كان يأخذ من عملائنا وقتا طويلا.</p>
+<p align="center"><img src="screenshots/ar/07-about.png" alt="عن ميريديان" width="260"></p>
 
 <h3>🛡️ ما يحرص عليه ساهل ADiL</h3>
 <ul>
@@ -345,8 +357,7 @@
 
 <h4>Accès sur invitation</h4>
 <p>Sahel ADiL est en bêta privée. Un administrateur crée votre identifiant (téléphone, e-mail ou ICE) et vous donne un code d'accès. À la première connexion, un court guide règle votre langue, votre profil (importateur ou transitaire) et les coordonnées de votre société. Le bouton « Visite guidée » montre chaque partie de l'écran.</p>
-<p><img src="screenshots/01-welcome.png" alt="Accès sur invitation"></p>
-<p><img src="screenshots/08-tour.png" alt="Accès sur invitation"></p>
+<p align="center"><img src="screenshots/fr/01-welcome.png" alt="Accès sur invitation" width="260">&nbsp;&nbsp;<img src="screenshots/fr/02-home.png" alt="Accès sur invitation" width="260"></p>
 
 <h4>1. Trouver le code tarifaire</h4>
 <ul>
@@ -355,7 +366,7 @@
 <li>L'IA ne peut choisir que parmi les vraies lignes du tarif de l'ADII (12 668 lignes, édition du 1er janvier 2022). Elle ne peut pas inventer un code, et rien n'est appliqué tant que vous n'appuyez pas sur « Utiliser ».</li>
 <li>Vous pouvez aussi chercher vous-même dans le tarif. Les codes déjà confirmés sont gardés dans une bibliothèque partagée, validée par un administrateur.</li>
 </ul>
-<p><img src="screenshots/02-finder.png" alt="1. Trouver le code tarifaire"></p>
+<p align="center"><img src="screenshots/fr/03-finder.png" alt="1. Trouver le code tarifaire" width="260"></p>
 
 <h4>2. Saisir l'expédition et lire le coût</h4>
 <p>Saisissez le prix et la devise, la quantité, le poids et le volume, le pays d'origine et le mode de transport.</p>
@@ -375,7 +386,7 @@
 <li><b>Les documents</b> habituellement demandés pour le produit, et les délais de transit habituels.</li>
 <li>Les taux lus sur ADiL par un administrateur portent la mention « Vérifié en direct sur ADiL » avec la date.</li>
 </ul>
-<p><img src="screenshots/03-cost.png" alt="2. Saisir l'expédition et lire le coût"></p>
+<p align="center"><img src="screenshots/fr/04-cost.png" alt="2. Saisir l'expédition et lire le coût" width="260"></p>
 
 <h4>3. Préparer le devis et l'envoyer</h4>
 <ul>
@@ -383,11 +394,11 @@
 <li>Téléchargez le devis en PDF ou Excel au nom et au logo de votre société, ou envoyez un résumé par WhatsApp.</li>
 <li>Enregistrez un devis pour le rouvrir plus tard (conservé 30 jours).</li>
 </ul>
-<p><img src="screenshots/04-quote.png" alt="3. Préparer le devis et l'envoyer"></p>
+<p align="center"><img src="screenshots/fr/05-quote.png" alt="3. Préparer le devis et l'envoyer" width="260"></p>
 
 <h4>4. Sur téléphone, dans votre langue</h4>
 <p>Sept langues, écriture de droite à gauche pour l'arabe et la darija, thèmes clair et sombre, montants en MAD, USD, EUR, RMB, SAR ou AED.</p>
-<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. Sur téléphone, dans votre langue" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. Sur téléphone, dans votre langue" width="300"></p>
+<p align="center"><img src="screenshots/fr/08-light.png" alt="4. Sur téléphone, dans votre langue" width="260"></p>
 
 <h4>5. Pour l'équipe : le tableau de bord admin</h4>
 <ul>
@@ -396,7 +407,12 @@
 <li>Les cours de Bank Al-Maghrib se mettent à jour chaque jour ; la date du tarif ADiL est suivie.</li>
 <li>Lisez les demandes de contact et validez les entrées de la bibliothèque de codes partagée.</li>
 </ul>
-<p><img src="screenshots/05-dashboard.png" alt="5. Pour l'équipe : le tableau de bord admin"></p>
+<p align="center"><img src="screenshots/fr/06-dashboard.png" alt="5. Pour l'équipe : le tableau de bord admin" width="260"></p>
+
+<h4>À propos de Meridian</h4>
+<p>Meridian Z&H Partners est un cabinet marocain de conseil et de technologie fondé par deux associés, Zedd et Shaheen. Nous aidons les entreprises à régler des problèmes concrets : sortir du papier, gagner du temps avec l'IA, acheter et vendre au-delà des frontières.</p>
+<p>Sahel ADiL est notre propre produit. Nous l'avons créé parce que calculer le vrai coût d'une importation prenait trop de temps à nos clients.</p>
+<p align="center"><img src="screenshots/fr/07-about.png" alt="À propos de Meridian" width="260"></p>
 
 <h3>🛡️ Ce à quoi Sahel ADiL fait attention</h3>
 <ul>
@@ -443,8 +459,7 @@
 
 <h4>Davetle erişim</h4>
 <p>Sahel ADiL özel beta aşamasındadır. Bir yönetici giriş bilginizi (telefon, e-posta veya ICE numarası) oluşturur ve size bir erişim kodu verir. İlk girişte kısa bir rehber dilinizi, profilinizi (ithalatçı veya gümrük müşaviri) ve şirket bilgilerinizi ayarlar. “Tura çık” düğmesi ekranın her bölümünü gösterir.</p>
-<p><img src="screenshots/01-welcome.png" alt="Davetle erişim"></p>
-<p><img src="screenshots/08-tour.png" alt="Davetle erişim"></p>
+<p align="center"><img src="screenshots/tr/01-welcome.png" alt="Davetle erişim" width="260">&nbsp;&nbsp;<img src="screenshots/tr/02-home.png" alt="Davetle erişim" width="260"></p>
 
 <h4>1. Tarife kodunu bulun</h4>
 <ul>
@@ -453,7 +468,7 @@
 <li>Yapay zekâ yalnızca ADII tarifesinin gerçek satırları arasından seçim yapabilir (12.668 satır, 1 Ocak 2022 baskısı). Kod uyduramaz ve siz “Kullan” düğmesine basmadan hiçbir şey uygulanmaz.</li>
 <li>Tarifede kendiniz de arama yapabilirsiniz. Onaylanmış kodlar, bir yöneticinin onayladığı ortak kütüphanede tutulur.</li>
 </ul>
-<p><img src="screenshots/02-finder.png" alt="1. Tarife kodunu bulun"></p>
+<p align="center"><img src="screenshots/tr/03-finder.png" alt="1. Tarife kodunu bulun" width="260"></p>
 
 <h4>2. Sevkiyatı girin ve maliyeti okuyun</h4>
 <p>Fiyatı ve para birimini, miktarı, ağırlığı ve hacmi, menşe ülkesini ve taşıma şeklini girin.</p>
@@ -473,7 +488,7 @@
 <li>Ürün için genellikle istenen <b>belgeler</b> ve olağan transit süreleri.</li>
 <li>Bir yöneticinin ADiL'de okuduğu oranlar, tarihiyle birlikte “ADiL'de canlı doğrulandı” olarak işaretlenir.</li>
 </ul>
-<p><img src="screenshots/03-cost.png" alt="2. Sevkiyatı girin ve maliyeti okuyun"></p>
+<p align="center"><img src="screenshots/tr/04-cost.png" alt="2. Sevkiyatı girin ve maliyeti okuyun" width="260"></p>
 
 <h4>3. Teklifi hazırlayın ve gönderin</h4>
 <ul>
@@ -481,11 +496,11 @@
 <li>Teklifi şirket adınız ve logonuzla PDF veya Excel olarak indirin ya da WhatsApp ile bir özet gönderin.</li>
 <li>Teklifi daha sonra açmak için kaydedin (30 gün saklanır).</li>
 </ul>
-<p><img src="screenshots/04-quote.png" alt="3. Teklifi hazırlayın ve gönderin"></p>
+<p align="center"><img src="screenshots/tr/05-quote.png" alt="3. Teklifi hazırlayın ve gönderin" width="260"></p>
 
 <h4>4. Telefonda, kendi dilinizde</h4>
 <p>Yedi dil, Arapça ve Darija için sağdan sola yazım, açık ve koyu tema, tutarlar MAD, USD, EUR, RMB, SAR veya AED olarak.</p>
-<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. Telefonda, kendi dilinizde" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. Telefonda, kendi dilinizde" width="300"></p>
+<p align="center"><img src="screenshots/tr/08-light.png" alt="4. Telefonda, kendi dilinizde" width="260"></p>
 
 <h4>5. Ekip için: yönetici paneli</h4>
 <ul>
@@ -494,7 +509,12 @@
 <li>Bank Al-Maghrib kurları her gün güncellenir; ADiL tarife tarihi izlenir.</li>
 <li>İletişim taleplerini okuyun ve ortak kod kütüphanesindeki kayıtları onaylayın.</li>
 </ul>
-<p><img src="screenshots/05-dashboard.png" alt="5. Ekip için: yönetici paneli"></p>
+<p align="center"><img src="screenshots/tr/06-dashboard.png" alt="5. Ekip için: yönetici paneli" width="260"></p>
+
+<h4>Meridian hakkında</h4>
+<p>Meridian Z&H Partners, iki ortak Zedd ve Shaheen tarafından kurulan Faslı bir danışmanlık ve teknoloji firmasıdır. İşletmelerin somut sorunlarını çözmesine yardım ediyoruz: kâğıttan kurtulmak, yapay zekâ ile zaman kazanmak, sınır ötesi alım satım yapmak.</p>
+<p>Sahel ADiL kendi ürünümüzdür. Bir ithalatın gerçek maliyetini hesaplamak müşterilerimizin çok zamanını aldığı için geliştirdik.</p>
+<p align="center"><img src="screenshots/tr/07-about.png" alt="Meridian hakkında" width="260"></p>
 
 <h3>🛡️ Sahel ADiL nelere dikkat eder</h3>
 <ul>
@@ -541,8 +561,7 @@
 
 <h4>凭邀请使用</h4>
 <p>Sahel ADiL 目前为内部测试版。管理员为您创建登录信息（电话、邮箱或 ICE 号码）并给您访问码。首次登录时，简短的引导会帮您设置语言、身份（进口商或报关行）和公司信息。“开始导览”按钮会逐一介绍屏幕的各个部分。</p>
-<p><img src="screenshots/01-welcome.png" alt="凭邀请使用"></p>
-<p><img src="screenshots/08-tour.png" alt="凭邀请使用"></p>
+<p align="center"><img src="screenshots/zh/01-welcome.png" alt="凭邀请使用" width="260">&nbsp;&nbsp;<img src="screenshots/zh/02-home.png" alt="凭邀请使用" width="260"></p>
 
 <h4>1. 查找税则编码</h4>
 <ul>
@@ -551,7 +570,7 @@
 <li>AI 只能在摩洛哥海关（ADII）税则的真实条目中选择（12,668 条，2022 年 1 月 1 日版）。它不能编造编码，在您点击“使用”之前不会应用任何内容。</li>
 <li>您也可以自行搜索税则。已确认的编码保存在共享库中，由管理员批准。</li>
 </ul>
-<p><img src="screenshots/02-finder.png" alt="1. 查找税则编码"></p>
+<p align="center"><img src="screenshots/zh/03-finder.png" alt="1. 查找税则编码" width="260"></p>
 
 <h4>2. 输入货物信息并查看成本</h4>
 <p>输入价格和币种、数量、重量和体积、原产国以及运输方式。</p>
@@ -571,7 +590,7 @@
 <li>该商品通常所需的<b>单证</b>，以及常见的运输时间。</li>
 <li>管理员在 ADiL 上查到的税率会标注“已在 ADiL 实时核实”及日期。</li>
 </ul>
-<p><img src="screenshots/03-cost.png" alt="2. 输入货物信息并查看成本"></p>
+<p align="center"><img src="screenshots/zh/04-cost.png" alt="2. 输入货物信息并查看成本" width="260"></p>
 
 <h4>3. 生成报价并发送</h4>
 <ul>
@@ -579,11 +598,11 @@
 <li>下载带有贵公司名称和标志的 PDF 或 Excel 报价，或通过 WhatsApp 发送摘要。</li>
 <li>保存报价以便日后重新打开（保留 30 天）。</li>
 </ul>
-<p><img src="screenshots/04-quote.png" alt="3. 生成报价并发送"></p>
+<p align="center"><img src="screenshots/zh/05-quote.png" alt="3. 生成报价并发送" width="260"></p>
 
 <h4>4. 在手机上，用您的语言</h4>
 <p>七种语言，阿拉伯语和达里贾语从右到左显示，浅色和深色主题，金额可用 MAD、USD、EUR、RMB、SAR 或 AED 显示。</p>
-<p align="center"><img src="screenshots/06-phone-ar.png" alt="4. 在手机上，用您的语言" width="300">&nbsp;&nbsp;<img src="screenshots/07-phone-ar-cost.png" alt="4. 在手机上，用您的语言" width="300"></p>
+<p align="center"><img src="screenshots/zh/08-light.png" alt="4. 在手机上，用您的语言" width="260"></p>
 
 <h4>5. 面向团队：管理员面板</h4>
 <ul>
@@ -592,7 +611,12 @@
 <li>摩洛哥央行汇率每天自动更新；ADiL 税则日期受到跟踪。</li>
 <li>查看联系请求，并批准共享编码库中的条目。</li>
 </ul>
-<p><img src="screenshots/05-dashboard.png" alt="5. 面向团队：管理员面板"></p>
+<p align="center"><img src="screenshots/zh/06-dashboard.png" alt="5. 面向团队：管理员面板" width="260"></p>
+
+<h4>关于 Meridian</h4>
+<p>Meridian Z&H Partners 是一家摩洛哥咨询与技术公司，由两位合伙人 Zedd 和 Shaheen 创立。我们帮助企业解决实际问题：告别纸质办公、用 AI 节省时间、开展跨境买卖。</p>
+<p>Sahel ADiL 是我们自己的产品。我们开发它，是因为计算进口的真实成本占用了客户太多时间。</p>
+<p align="center"><img src="screenshots/zh/07-about.png" alt="关于 Meridian" width="260"></p>
 
 <h3>🛡️ Sahel ADiL 注重的事项</h3>
 <ul>
@@ -633,11 +657,8 @@
 <tr><td width="48" align="center">🌍</td><td><b>ⴰⵔ ⵉⵙⵙⴰⵡⴰⵍ ⵙ ⵜⵓⵜⵍⴰⵢⵜ ⵏⵏⴽ</b><br>ⵜⴰⴷⴰⵔⵉⵊⵜ, ⵜⴰⵄⵔⴰⴱⵜ, ⵜⴰⵎⴰⵣⵉⵖⵜ, ⵜⴰⴼⵔⴰⵏⵙⵉⵙⵜ, ⵜⴰⴳⵍⵉⵣⵉⵜ, ⵜⴰⵛⵉⵏⵡⵉⵜ ⴷ ⵜⵓⵔⴽⵉⵜ, ⵙ ⵓⴽⴰⵍⴰ ⴰⵎⵍⵍⴰⵍ ⵏⵖ ⴰⴱⵔⵛⴰⵏ, ⵖ ⵓⵙⴻⵍⴽⵉⵎ ⴷ ⵜⵉⵍⵉⴼⵓⵏ.</td></tr>
 </table>
 
-<p><img src="screenshots/01-welcome.png" alt="Sahel ADiL"></p>
-<p><img src="screenshots/02-finder.png" alt="Sahel ADiL"></p>
-<p><img src="screenshots/03-cost.png" alt="Sahel ADiL"></p>
-<p><img src="screenshots/04-quote.png" alt="Sahel ADiL"></p>
-<p><img src="screenshots/05-dashboard.png" alt="Sahel ADiL"></p>
+<p align="center"><img src="screenshots/zgh/01-welcome.png" alt="Sahel ADiL" width="260">&nbsp;&nbsp;<img src="screenshots/zgh/02-home.png" alt="Sahel ADiL" width="260">&nbsp;&nbsp;<img src="screenshots/zgh/03-finder.png" alt="Sahel ADiL" width="260"></p>
+<p align="center"><img src="screenshots/zgh/04-cost.png" alt="Sahel ADiL" width="260">&nbsp;&nbsp;<img src="screenshots/zgh/05-quote.png" alt="Sahel ADiL" width="260">&nbsp;&nbsp;<img src="screenshots/zgh/07-about.png" alt="Sahel ADiL" width="260"></p>
 
 <h3>🎯 ⵉ ⵎⴰⴷ</h3>
 
