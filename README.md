@@ -36,13 +36,15 @@
 
 <table>
 <tr><td width="48" align="center">🔎</td><td><b>Finds the tariff code</b><br>Describe the item in any of 7 languages, or paste a photo. The AI suggests the matching 10-digit code from the official ADII tariff, and you can also search the tariff yourself.</td></tr>
+<tr><td width="48" align="center">📋</td><td><b>Imports a whole list</b><br>Drop an Excel or text file (invoice, packing list, price list), or scan up to 10 photos at once. Sahel lists the products and proposes a code for each; you check them and add them to the quote together.</td></tr>
+<tr><td width="48" align="center">🔤</td><td><b>Reads the tariff in your language</b><br>The official tariff is in French. When you pick a line, Sahel shows what it covers in your language, marked as an AI translation, with the official French wording kept underneath.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>Calculates the landed cost</b><br>FOB, freight, insurance, CIF, import duty by country of origin, TPI and VAT, down to the cost per unit.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Knows the trade agreements</b><br>Flags preferential rates (EU, UK, USA, Turkey, Arab League) and the documents usually required.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Builds client quotes</b><br>Branded PDF and Excel quotes with your company name and logo. Saved quotes reopen any time.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>Made for teams</b><br>Teams of up to 10 people, led by a Team Leader. Switch to your team at the top of the app to share its companies, its saved quotes and one daily AI limit. The leader sees each member's activity over 7 days.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>Account types</b><br>Admin, Customs Agent, Team Leader and Importer/Exporter, each with its badge and a personal ID (UID) to be invited to a team. Up to 2 companies per account for your quotes, more on request.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>Made for teams</b><br>Teams of up to 10 people, led by a Team Leader. Switch to your team at the top of the app to share its companies and saved quotes. Each person keeps their own daily AI limit, and the leader sees each member's use: AI today and activity over 7 days.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Account types</b><br>Admin, Special Client, Customs Agent, Team Leader and Importer/Exporter, each with its badge and a personal ID (UID) to be invited to a team. AI requests per day: Importer 30, Customs Agent 50, Team Leader 50, Special Client 100. Up to 2 companies per account for your quotes, more on request.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Speaks your language</b><br>Darija, Arabic, Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), French, English, Chinese and Turkish, in light or dark mode, on desktop and phone.</td></tr>
-<tr><td width="48" align="center">🔗</td><td><b>Next to the official tools</b><br>“ADiL” and “BADR” buttons at the top of every page open the ADII tariff search and the customs clearance system.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>Next to the official tools</b><br>The ADiL, BADR and Portnet logos at the top of every page open the ADII website, the BADR customs clearance system and the Portnet port platform.</td></tr>
 </table>
 
 <h3>🧭 How it works</h3>
@@ -59,6 +61,7 @@
 <li>Sahel asks the question that decides the code, then proposes codes with a confidence level and the reason.</li>
 <li>The AI can only choose among the real lines of the ADII tariff (12,669 lines, edition 1 Jan 2022). It cannot invent a code, and nothing is applied until you press “Use”.</li>
 <li>You can also search the tariff yourself. Codes already confirmed are kept in a shared library, approved by an admin.</li>
+<li>Once a code is chosen, its official French wording is shown with a translation in your language (AI, for reading only).</li>
 </ul>
 <p align="center"><img src="screenshots/en/03-finder.png" alt="1. Find the tariff code" width="260"></p>
 
@@ -87,6 +90,7 @@
 <li>Add each product to the batch: the page totals the items, the duties and taxes, and the freight.</li>
 <li>Download the quote as PDF or Excel with your company name and logo, or send a summary on WhatsApp.</li>
 <li>Save a quote to reopen it later (kept 30 days).</li>
+<li>Several products at once: import an Excel or text file, or scan up to 10 photos, then add them to the batch together.</li>
 </ul>
 <p align="center"><img src="screenshots/en/05-quote.png" alt="3. Build the quote and send it" width="260"></p>
 
@@ -106,6 +110,7 @@
 <h4>About Meridian</h4>
 <p>Meridian Z&H Partners is a Moroccan advisory and technology firm founded by two partners, Zedd and Shaheen. We help businesses solve practical problems: getting off paper, saving time with AI, and buying and selling across borders.</p>
 <p>Sahel ADiL is our own product. We built it because working out the real cost of an import took our clients too long.</p>
+<p>Contact the admin: WhatsApp username <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Meridian website</a></p>
 <p align="center"><img src="screenshots/en/07-about.png" alt="About Meridian" width="260"></p>
 
 <h3>🛡️ What Sahel ADiL is careful about</h3>
@@ -141,13 +146,15 @@
 
 <table>
 <tr><td width="48" align="center">🔎</td><td><b>كيلقا رمز التعريفة</b><br>وصف السلعة بأي لغة من 7 لغات، ولا لصق صورة. الذكاء الاصطناعي كيقترح الرمز ديال 10 أرقام من التعريفة الرسمية ديال الديوانة. وتقدر تقلب براسك.</td></tr>
+<tr><td width="48" align="center">📋</td><td><b>كيدخّل ليستة كاملة</b><br>حط فيشي Excel ولا فيشي نصي (فاتورة، ليست التعبئة، ليست الأثمنة)، ولا سكاني حتى 10 تصاور مرة وحدة. ساهل كيجبد السلعة وكيقترح كود لكل وحدة، وانت كتراجع وكتزيدهم للدوفي مرة وحدة.</td></tr>
+<tr><td width="48" align="center">🔤</td><td><b>كيقرا ليك التعريفة بلغتك</b><br>التعريفة الرسمية بالفرنسية. ملي كتختار سطر، ساهل كيبيّن ليك شنو كيشمل بلغتك، مكتوب عليه «ترجمة بالذكاء الاصطناعي»، والنص الرسمي بالفرنسية كيبقى تحتو.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>كيحسب التكلفة النهائية</b><br>FOB، الشحن، التأمين، CIF، الرسوم حسب بلد المنشأ، TPI و TVA، حتى لثمن الوحدة.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>كيعرف الاتفاقيات</b><br>كينبهك للأسعار التفضيلية (أوروبا، بريطانيا، ميريكان، تركيا، الجامعة العربية) والوثائق اللي غالبا كيطلبو.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>كيوجّد العروض للكليان</b><br>عروض PDF و Excel بسمية الشركة ديالك واللوغو. والعروض المحفوظة كتحلّهم وقتما بغيتي.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>مصاوب للفرق</b><br>فرق حتى 10 ديال الناس، كيسيرها مسؤول الفرقة. بدّل للفرقة ديالك لفوق فالتطبيق باش تشاركو الشركات، الدوفيات المحفوظة وحصة يومية وحدة ديال الذكاء الاصطناعي. المسؤول كيشوف النشاط ديال كل واحد فآخر 7 أيام.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، ترانزيتير، مسؤول فرقة، ومستورد/مصدّر، كل واحد بالشارة ديالو ورقم شخصي (UID) باش يتعرض للفرقة. حتى 2 شركات فكل حساب للدوفيات، وكثر بطلب.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>مصاوب للفرق</b><br>فرق حتى 10 ديال الناس، كيسيرها مسؤول الفرقة. بدّل للفرقة ديالك لفوق فالتطبيق باش تشاركو الشركات والدوفيات المحفوظة. كل واحد عندو الحد ديالو اليومي فالذكاء الاصطناعي، والمسؤول كيشوف الاستعمال ديال كل عضو: الذكاء الاصطناعي ديال اليوم والنشاط ف 7 أيام.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، كليان مميز، ترانزيتير، مسؤول فرقة، ومستورد/مصدّر، كل واحد بالشارة ديالو ورقم شخصي (UID) باش يتعرض للفرقة. طلبات الذكاء الاصطناعي فالنهار: مستورد 30، ترانزيتير 50، مسؤول فرقة 50، كليان مميز 100. حتى 2 شركات فكل حساب للدوفيات، وكثر بطلب.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>كيهضر بلغتك</b><br>الدارجة، العربية، الأمازيغية (ⵜⴰⵎⴰⵣⵉⵖⵜ)، الفرنسية، الإنجليزية، الصينية والتركية، بالوضع الفاتح ولا الغامق، فالبيسي والتيليفون.</td></tr>
-<tr><td width="48" align="center">🔗</td><td><b>حدا الأدوات الرسمية</b><br>البوطونات «ADiL» و«BADR» فوق ف كل صفحة كيحلّو البحث فالتعريفة ونظام التخليص ديال الديوانة.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>حدا الأدوات الرسمية</b><br>اللوغوات ديال ADiL وBADR وPortnet فوق ف كل صفحة كيحلّو السيت ديال الديوانة، نظام التخليص BADR، والمنصة ديال المرسى Portnet.</td></tr>
 </table>
 
 <h3>🧭 كيفاش كيخدم</h3>
@@ -164,6 +171,7 @@
 <li>ساهل كيسولك السؤال اللي كيحسم الرمز، ومن بعد كيقترح رموز مع درجة الثقة والسبب.</li>
 <li>الذكاء الاصطناعي كيختار غير من السطور الحقيقية ديال تعريفة الديوانة (12669 سطر، طبعة 1 يناير 2022). ما يقدرش يخترع رمز، وحتى حاجة ما كتطبق حتى تضغط «استعمل».</li>
 <li>تقدر تقلب فالتعريفة براسك. والرموز اللي تأكدو كيبقاو فمكتبة مشتركة، كيوافق عليها المسؤول.</li>
+<li>ملي كتختار الكود، كيبان النص الرسمي بالفرنسية مع ترجمة بلغتك (بالذكاء الاصطناعي، غير باش تقرا).</li>
 </ul>
 <p align="center"><img src="screenshots/ary/03-finder.png" alt="1. لقا رمز التعريفة" width="260"></p>
 
@@ -192,6 +200,7 @@
 <li>زيد كل سلعة للدفعة: الصفحة كتجمع السلع، الرسوم والضرائب، والشحن.</li>
 <li>نزّل العرض PDF ولا Excel بسمية الشركة ديالك واللوغو، ولا صيفط ملخص فواتساب.</li>
 <li>سجّل العرض باش تحلو من بعد (كيبقى 30 يوم).</li>
+<li>بزاف ديال السلعة مرة وحدة: دخّل فيشي Excel ولا نصي، ولا سكاني حتى 10 تصاور، وزيدهم للدفعة مرة وحدة.</li>
 </ul>
 <p align="center"><img src="screenshots/ary/05-quote.png" alt="3. وجّد العرض وصيفطو" width="260"></p>
 
@@ -211,6 +220,7 @@
 <h4>على ميريديان</h4>
 <p>Meridian Z&H Partners مكتب مغربي ديال الاستشارة والتكنولوجيا، أسسوه جوج شركاء، Zedd و Shaheen. كنعاونو الشركات يحلو مشاكل ديال بصح: يخرجو من الورق، يربحو الوقت بالذكاء الاصطناعي، ويبيعو ويشريو مع برا.</p>
 <p>ساهل ADiL منتوج ديالنا. صاوبناه حيت حساب التكلفة الحقيقية ديال الاستيراد كان كياخد بزاف ديال الوقت للكليان ديالنا.</p>
+<p>تواصل مع المسؤول: السمية ديال واتساب <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">السيت ديال Meridian</a></p>
 <p align="center"><img src="screenshots/ary/07-about.png" alt="على ميريديان" width="260"></p>
 
 <h3>🛡️ فاش كيحضي ساهل ADiL</h3>
@@ -249,13 +259,15 @@
 
 <table>
 <tr><td width="48" align="center">🔎</td><td><b>يجد رمز التعريفة</b><br>صف السلعة بأي من اللغات السبع، أو الصق صورة، فيقترح الذكاء الاصطناعي الرمز المكوّن من 10 أرقام من التعريفة الرسمية لإدارة الجمارك. ويمكنك البحث بنفسك أيضاً.</td></tr>
+<tr><td width="48" align="center">📋</td><td><b>يستورد قائمة كاملة</b><br>أضف ملف Excel أو ملفاً نصياً (فاتورة، قائمة تعبئة، قائمة أسعار)، أو امسح حتى 10 صور دفعة واحدة. يسرد ساهل المنتجات ويقترح رمزاً لكل منها، ثم تتحقق منها وتضيفها إلى العرض معاً.</td></tr>
+<tr><td width="48" align="center">🔤</td><td><b>يقرأ التعريفة بلغتك</b><br>التعريفة الرسمية بالفرنسية. عند اختيار بند، يعرض ساهل ما يشمله بلغتك مع إشارة «ترجمة بالذكاء الاصطناعي»، ويبقى النص الرسمي بالفرنسية تحته.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>يحسب التكلفة النهائية</b><br>FOB، الشحن، التأمين، قيمة CIF، رسوم الاستيراد حسب المنشأ، TPI والضريبة على القيمة المضافة، وصولاً إلى تكلفة الوحدة.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>يعرف الاتفاقيات التجارية</b><br>ينبّه إلى الأسعار التفضيلية (الاتحاد الأوروبي، المملكة المتحدة، الولايات المتحدة، تركيا، الجامعة العربية) والوثائق المطلوبة عادةً.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>يُعدّ عروض الأسعار</b><br>عروض PDF وExcel باسم شركتك وشعارها، مع إمكانية فتح العروض المحفوظة في أي وقت.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>مصمَّم للفرق</b><br>فرق تضم حتى 10 أشخاص يقودها قائد الفريق. انتقل إلى فريقك من أعلى التطبيق لمشاركة شركاته وعروضه المحفوظة وحصة يومية واحدة للذكاء الاصطناعي. ويرى القائد نشاط كل عضو خلال آخر 7 أيام.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، مُعشّر، قائد فريق، ومستورد/مصدّر، لكل منها شارتها ومعرّف شخصي (UID) للدعوة إلى فريق. حتى شركتين لكل حساب في عروض الأسعار، وأكثر عند الطلب.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>مصمَّم للفرق</b><br>فرق تضم حتى 10 أشخاص يقودها قائد الفريق. انتقل إلى فريقك من أعلى التطبيق لمشاركة شركاته وعروضه المحفوظة. يحتفظ كل شخص بحدّه اليومي الخاص للذكاء الاصطناعي، ويرى القائد استخدام كل عضو: الذكاء الاصطناعي اليوم والنشاط خلال 7 أيام.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، عميل مميز، مُعشّر، قائد فريق، ومستورد/مصدّر، لكل منها شارتها ومعرّف شخصي (UID) للدعوة إلى فريق. طلبات الذكاء الاصطناعي يومياً: مستورد 30، مُعشّر 50، قائد فريق 50، عميل مميز 100. حتى شركتين لكل حساب في عروض الأسعار، وأكثر عند الطلب.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>يتحدث لغتك</b><br>الدارجة والعربية والأمازيغية (ⵜⴰⵎⴰⵣⵉⵖⵜ) والفرنسية والإنجليزية والصينية والتركية، بالوضع الفاتح أو الداكن، على الحاسوب والهاتف.</td></tr>
-<tr><td width="48" align="center">🔗</td><td><b>بجانب الأدوات الرسمية</b><br>زرّا «ADiL» و«BADR» أعلى كل صفحة يفتحان البحث في التعريفة ونظام التخليص الجمركي لإدارة الجمارك.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>بجانب الأدوات الرسمية</b><br>شعارات ADiL وBADR وPortnet أعلى كل صفحة تفتح موقع إدارة الجمارك، ونظام التخليص الجمركي BADR، والمنصة المينائية Portnet.</td></tr>
 </table>
 
 <h3>🧭 كيف يعمل</h3>
@@ -272,6 +284,7 @@
 <li>يطرح ساهل السؤال الذي يحسم الرمز، ثم يقترح رموزاً مع درجة الثقة والسبب.</li>
 <li>لا يختار الذكاء الاصطناعي إلا من السطور الحقيقية لتعريفة إدارة الجمارك (12669 سطراً، طبعة فاتح يناير 2022). لا يمكنه اختراع رمز، ولا يُطبَّق شيء قبل أن تضغط «استعمال».</li>
 <li>يمكنك أيضاً البحث في التعريفة بنفسك. والرموز المؤكدة تُحفظ في مكتبة مشتركة يوافق عليها المسؤول.</li>
+<li>بعد اختيار الرمز، يظهر نصه الرسمي بالفرنسية مع ترجمة بلغتك (بالذكاء الاصطناعي، للقراءة فقط).</li>
 </ul>
 <p align="center"><img src="screenshots/ar/03-finder.png" alt="1. ابحث عن رمز التعريفة" width="260"></p>
 
@@ -300,6 +313,7 @@
 <li>أضف كل سلعة إلى الدفعة: تجمع الصفحة السلع والرسوم والضرائب والشحن.</li>
 <li>نزّل العرض بصيغة PDF أو Excel باسم شركتك وشعارها، أو أرسل ملخصاً عبر واتساب.</li>
 <li>احفظ العرض لفتحه لاحقاً (يُحفظ 30 يوماً).</li>
+<li>عدة منتجات معاً: استورد ملف Excel أو ملفاً نصياً، أو امسح حتى 10 صور، ثم أضفها إلى الدفعة معاً.</li>
 </ul>
 <p align="center"><img src="screenshots/ar/05-quote.png" alt="3. أعدّ عرض السعر وأرسله" width="260"></p>
 
@@ -319,6 +333,7 @@
 <h4>عن ميريديان</h4>
 <p>Meridian Z&H Partners مكتب مغربي للاستشارات والتكنولوجيا أسسه شريكان، Zedd و Shaheen. نساعد الشركات على حل مشاكل عملية: التخلص من الورق، وربح الوقت بالذكاء الاصطناعي، والبيع والشراء عبر الحدود.</p>
 <p>ساهل ADiL منتجنا الخاص. أنشأناه لأن حساب التكلفة الحقيقية للاستيراد كان يأخذ من عملائنا وقتا طويلا.</p>
+<p>تواصل مع المسؤول: اسم المستخدم في واتساب <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">موقع Meridian</a></p>
 <p align="center"><img src="screenshots/ar/07-about.png" alt="عن ميريديان" width="260"></p>
 
 <h3>🛡️ ما يحرص عليه ساهل ADiL</h3>
@@ -357,13 +372,15 @@
 
 <table>
 <tr><td width="48" align="center">🔎</td><td><b>Trouve le code tarifaire</b><br>Décrivez l'article dans l'une des 7 langues, ou collez une photo. L'IA propose le code à 10 chiffres du tarif officiel de l'ADII. Vous pouvez aussi chercher vous-même.</td></tr>
+<tr><td width="48" align="center">📋</td><td><b>Importe une liste entière</b><br>Déposez un fichier Excel ou texte (facture, liste de colisage, liste de prix), ou scannez jusqu’à 10 photos d’un coup. Sahel liste les produits et propose un code pour chacun ; vous vérifiez et les ajoutez au devis ensemble.</td></tr>
+<tr><td width="48" align="center">🔤</td><td><b>Le tarif dans votre langue</b><br>Le tarif officiel est en français. Quand vous choisissez une ligne, Sahel montre ce qu’elle couvre dans votre langue (anglais, arabe, darija, turc, chinois), marqué « traduction IA », avec le libellé officiel en français dessous.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>Calcule le coût de revient</b><br>FOB, fret, assurance, valeur CAF, droit d'importation selon l'origine, TPI et TVA, jusqu'au coût par unité.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Connaît les accords commerciaux</b><br>Signale les taux préférentiels (UE, Royaume-Uni, États-Unis, Turquie, Ligue arabe) et les documents habituels.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Prépare les devis clients</b><br>Devis PDF et Excel à l'en-tête et au logo de votre société. Les devis enregistrés se rouvrent à tout moment.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>Pensé pour les équipes</b><br>Équipes jusqu'à 10 personnes, menées par un chef d'équipe. Passez dans votre équipe en haut de l'application pour partager ses sociétés, ses devis enregistrés et une limite d'IA quotidienne commune. Le chef voit l'activité de chaque membre sur 7 jours.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>Types de compte</b><br>Admin, Transitaire, Chef d'équipe et Importateur/Exportateur, chacun avec son badge et un identifiant personnel (UID) pour être invité dans une équipe. Jusqu'à 2 sociétés par compte pour vos devis, davantage sur demande.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>Pensé pour les équipes</b><br>Équipes jusqu'à 10 personnes, menées par un chef d'équipe. Passez dans votre équipe en haut de l'application pour partager ses sociétés et ses devis enregistrés. Chacun garde sa propre limite d’IA par jour, et le chef voit l’usage de chaque membre : IA du jour et activité sur 7 jours.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Types de compte</b><br>Admin, Client spécial, Transitaire, Chef d'équipe et Importateur/Exportateur, chacun avec son badge et un identifiant personnel (UID) pour être invité dans une équipe. Requêtes IA par jour : Importateur 30, Transitaire 50, Chef d’équipe 50, Client spécial 100. Jusqu'à 2 sociétés par compte pour vos devis, davantage sur demande.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Parle votre langue</b><br>Darija, arabe, tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), français, anglais, chinois et turc, en mode clair ou sombre, sur ordinateur et téléphone.</td></tr>
-<tr><td width="48" align="center">🔗</td><td><b>À côté des outils officiels</b><br>Les boutons « ADiL » et « BADR » en haut de chaque page ouvrent la recherche tarifaire et le système de dédouanement de l’ADII.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>À côté des outils officiels</b><br>Les logos ADiL, BADR et Portnet en haut de chaque page ouvrent le site de l’ADII, le système de dédouanement BADR et la plateforme portuaire Portnet.</td></tr>
 </table>
 
 <h3>🧭 Comment ça marche</h3>
@@ -380,6 +397,7 @@
 <li>Sahel pose la question qui décide du code, puis propose des codes avec un niveau de confiance et la raison.</li>
 <li>L'IA ne peut choisir que parmi les vraies lignes du tarif de l'ADII (12 669 lignes, édition du 1er janvier 2022). Elle ne peut pas inventer un code, et rien n'est appliqué tant que vous n'appuyez pas sur « Utiliser ».</li>
 <li>Vous pouvez aussi chercher vous-même dans le tarif. Les codes déjà confirmés sont gardés dans une bibliothèque partagée, validée par un administrateur.</li>
+<li>Une fois le code choisi, son libellé officiel en français s’affiche, avec une traduction dans votre langue si vous utilisez une autre langue (IA, pour la lecture seulement).</li>
 </ul>
 <p align="center"><img src="screenshots/fr/03-finder.png" alt="1. Trouver le code tarifaire" width="260"></p>
 
@@ -408,6 +426,7 @@
 <li>Ajoutez chaque produit au lot : la page totalise les articles, les droits et taxes, et le fret.</li>
 <li>Téléchargez le devis en PDF ou Excel au nom et au logo de votre société, ou envoyez un résumé par WhatsApp.</li>
 <li>Enregistrez un devis pour le rouvrir plus tard (conservé 30 jours).</li>
+<li>Plusieurs produits d’un coup : importez un fichier Excel ou texte, ou scannez jusqu’à 10 photos, puis ajoutez-les au lot ensemble.</li>
 </ul>
 <p align="center"><img src="screenshots/fr/05-quote.png" alt="3. Préparer le devis et l'envoyer" width="260"></p>
 
@@ -427,6 +446,7 @@
 <h4>À propos de Meridian</h4>
 <p>Meridian Z&H Partners est un cabinet marocain de conseil et de technologie fondé par deux associés, Zedd et Shaheen. Nous aidons les entreprises à régler des problèmes concrets : sortir du papier, gagner du temps avec l'IA, acheter et vendre au-delà des frontières.</p>
 <p>Sahel ADiL est notre propre produit. Nous l'avons créé parce que calculer le vrai coût d'une importation prenait trop de temps à nos clients.</p>
+<p>Contacter l’administrateur: Nom d’utilisateur WhatsApp <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Site de Meridian</a></p>
 <p align="center"><img src="screenshots/fr/07-about.png" alt="À propos de Meridian" width="260"></p>
 
 <h3>🛡️ Ce à quoi Sahel ADiL fait attention</h3>
@@ -463,13 +483,15 @@
 
 <table>
 <tr><td width="48" align="center">🔎</td><td><b>Tarife kodunu bulur</b><br>Ürünü 7 dilden birinde tanımlayın veya bir fotoğraf yapıştırın. Yapay zekâ resmi ADII tarifesinden 10 haneli kodu önerir; tarifede kendiniz de arayabilirsiniz.</td></tr>
+<tr><td width="48" align="center">📋</td><td><b>Bütün bir listeyi içe aktarır</b><br>Bir Excel veya metin dosyası (fatura, çeki listesi, fiyat listesi) bırakın ya da tek seferde en fazla 10 fotoğraf tarayın. Sahel ürünleri listeler ve her biri için bir kod önerir; kontrol edip hepsini birlikte teklife eklersiniz.</td></tr>
+<tr><td width="48" align="center">🔤</td><td><b>Tarifeyi sizin dilinizde okur</b><br>Resmi tarife Fransızcadır. Bir satır seçtiğinizde Sahel neyi kapsadığını sizin dilinizde, “yapay zekâ çevirisi” notuyla gösterir; resmi Fransızca metin altında kalır.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>Toplam maliyeti hesaplar</b><br>FOB, navlun, sigorta, CIF, menşeye göre gümrük vergisi, TPI ve KDV, birim maliyete kadar.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Ticaret anlaşmalarını bilir</b><br>Tercihli oranları (AB, Birleşik Krallık, ABD, Türkiye, Arap Birliği) ve genellikle istenen belgeleri gösterir.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Müşteri teklifleri hazırlar</b><br>Şirket adınız ve logonuzla PDF ve Excel teklifler. Kayıtlı teklifler her zaman yeniden açılabilir.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>Ekipler için</b><br>En fazla 10 kişilik, bir Ekip Liderinin yönettiği ekipler. Şirketlerini, kayıtlı tekliflerini ve ortak günlük yapay zekâ sınırını paylaşmak için uygulamanın üstünden ekibinize geçin. Lider, her üyenin son 7 günlük etkinliğini görür.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>Hesap türleri</b><br>Yönetici, Gümrük Müşaviri, Ekip Lideri ve İthalatçı/İhracatçı; her birinin rozeti ve ekibe davet için kişisel bir kimliği (UID) vardır. Teklifleriniz için hesap başına 2 şirket, talep üzerine daha fazlası.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>Ekipler için</b><br>En fazla 10 kişilik, bir Ekip Liderinin yönettiği ekipler. Şirketlerini ve kayıtlı tekliflerini paylaşmak için uygulamanın üstünden ekibinize geçin. Herkes kendi günlük yapay zekâ sınırını korur; lider her üyenin kullanımını görür: bugünkü yapay zekâ ve 7 günlük etkinlik.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Hesap türleri</b><br>Yönetici, Özel Müşteri, Gümrük Müşaviri, Ekip Lideri ve İthalatçı/İhracatçı; her birinin rozeti ve ekibe davet için kişisel bir kimliği (UID) vardır. Günlük yapay zekâ isteği: İthalatçı 30, Gümrük Müşaviri 50, Ekip Lideri 50, Özel Müşteri 100. Teklifleriniz için hesap başına 2 şirket, talep üzerine daha fazlası.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Sizin dilinizi konuşur</b><br>Darija, Arapça, Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), Fransızca, İngilizce, Çince ve Türkçe; açık veya koyu tema; bilgisayar ve telefonda.</td></tr>
-<tr><td width="48" align="center">🔗</td><td><b>Resmi araçların yanında</b><br>Her sayfanın üstündeki “ADiL” ve “BADR” düğmeleri ADII tarife aramasını ve gümrükleme sistemini açar.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>Resmi araçların yanında</b><br>Her sayfanın üstündeki ADiL, BADR ve Portnet logoları ADII web sitesini, BADR gümrükleme sistemini ve Portnet liman platformunu açar.</td></tr>
 </table>
 
 <h3>🧭 Nasıl çalışır</h3>
@@ -486,6 +508,7 @@
 <li>Sahel kodu belirleyen soruyu sorar, ardından güven düzeyi ve gerekçesiyle kodlar önerir.</li>
 <li>Yapay zekâ yalnızca ADII tarifesinin gerçek satırları arasından seçim yapabilir (12.669 satır, 1 Ocak 2022 baskısı). Kod uyduramaz ve siz “Kullan” düğmesine basmadan hiçbir şey uygulanmaz.</li>
 <li>Tarifede kendiniz de arama yapabilirsiniz. Onaylanmış kodlar, bir yöneticinin onayladığı ortak kütüphanede tutulur.</li>
+<li>Kod seçildiğinde resmi Fransızca tanımı, sizin dilinizde bir çeviriyle birlikte gösterilir (yapay zekâ, yalnızca okumak için).</li>
 </ul>
 <p align="center"><img src="screenshots/tr/03-finder.png" alt="1. Tarife kodunu bulun" width="260"></p>
 
@@ -514,6 +537,7 @@
 <li>Her ürünü partiye ekleyin: sayfa ürünleri, vergi ve harçları ve navlunu toplar.</li>
 <li>Teklifi şirket adınız ve logonuzla PDF veya Excel olarak indirin ya da WhatsApp ile bir özet gönderin.</li>
 <li>Teklifi daha sonra açmak için kaydedin (30 gün saklanır).</li>
+<li>Birden çok ürün birden: bir Excel veya metin dosyası içe aktarın ya da en fazla 10 fotoğraf tarayın, sonra hepsini birlikte gruba ekleyin.</li>
 </ul>
 <p align="center"><img src="screenshots/tr/05-quote.png" alt="3. Teklifi hazırlayın ve gönderin" width="260"></p>
 
@@ -533,6 +557,7 @@
 <h4>Meridian hakkında</h4>
 <p>Meridian Z&H Partners, iki ortak Zedd ve Shaheen tarafından kurulan Faslı bir danışmanlık ve teknoloji firmasıdır. İşletmelerin somut sorunlarını çözmesine yardım ediyoruz: kâğıttan kurtulmak, yapay zekâ ile zaman kazanmak, sınır ötesi alım satım yapmak.</p>
 <p>Sahel ADiL kendi ürünümüzdür. Bir ithalatın gerçek maliyetini hesaplamak müşterilerimizin çok zamanını aldığı için geliştirdik.</p>
+<p>Yöneticiyle iletişim: WhatsApp kullanıcı adı <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Meridian web sitesi</a></p>
 <p align="center"><img src="screenshots/tr/07-about.png" alt="Meridian hakkında" width="260"></p>
 
 <h3>🛡️ Sahel ADiL nelere dikkat eder</h3>
@@ -569,13 +594,15 @@
 
 <table>
 <tr><td width="48" align="center">🔎</td><td><b>查找税则编码</b><br>用 7 种语言中的任意一种描述商品，或粘贴照片，AI 会从摩洛哥海关（ADII）官方税则中推荐 10 位编码，您也可以自行搜索税则。</td></tr>
+<tr><td width="48" align="center">📋</td><td><b>导入整份清单</b><br>上传 Excel 或文本文件（发票、装箱单、价目表），或一次扫描最多 10 张照片。Sahel 列出产品并为每个产品推荐编码，您核对后一起加入报价。</td></tr>
+<tr><td width="48" align="center">🔤</td><td><b>用您的语言阅读税则</b><br>官方税则为法语。选择税目后，Sahel 会用您的语言显示其涵盖内容，并标注“AI 翻译”，官方法语原文保留在下方。</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>计算到岸成本</b><br>FOB、运费、保险、CIF、按原产国计算的进口关税、TPI 和增值税，直到单件成本。</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>熟悉贸易协定</b><br>提示优惠税率（欧盟、英国、美国、土耳其、阿拉伯联盟）及通常所需单证。</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>生成客户报价</b><br>带有贵公司名称和标志的 PDF 与 Excel 报价，已保存的报价随时可重新打开。</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>为团队设计</b><br>团队最多 10 人，由团队负责人管理。在应用顶部切换到您的团队，即可共享团队的公司、已保存报价和每日共用的 AI 额度。负责人可查看每位成员最近 7 天的活动。</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>账户类型</b><br>管理员、报关员、团队负责人和进出口商，各有标识和用于受邀加入团队的个人编号（UID）。每个账户的报价可使用最多 2 家公司，申请后可增加。</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>为团队设计</b><br>团队最多 10 人，由团队负责人管理。在应用顶部切换到您的团队，即可共享团队的公司和已保存报价。每人保留自己的每日 AI 额度，负责人可查看每位成员的使用情况：今日 AI 和最近 7 天的活动。</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>账户类型</b><br>管理员、特别客户、报关员、团队负责人和进出口商，各有标识和用于受邀加入团队的个人编号（UID）。每日 AI 请求：进出口商 30，报关员 50，团队负责人 50，特别客户 100。每个账户的报价可使用最多 2 家公司，申请后可增加。</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>支持多种语言</b><br>达里贾语、阿拉伯语、柏柏尔语（ⵜⴰⵎⴰⵣⵉⵖⵜ）、法语、英语、中文和土耳其语，浅色或深色模式，电脑和手机均可使用。</td></tr>
-<tr><td width="48" align="center">🔗</td><td><b>直达官方工具</b><br>每个页面顶部的“ADiL”和“BADR”按钮可打开 ADII 税则查询和清关系统。</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>直达官方工具</b><br>每个页面顶部的 ADiL、BADR 和 Portnet 标志可打开摩洛哥海关（ADII）网站、BADR 清关系统和 Portnet 港口平台。</td></tr>
 </table>
 
 <h3>🧭 使用方法</h3>
@@ -592,6 +619,7 @@
 <li>Sahel 会提出决定归类的问题，然后给出推荐编码、置信度和理由。</li>
 <li>AI 只能在摩洛哥海关（ADII）税则的真实条目中选择（12,669 条，2022 年 1 月 1 日版）。它不能编造编码，在您点击“使用”之前不会应用任何内容。</li>
 <li>您也可以自行搜索税则。已确认的编码保存在共享库中，由管理员批准。</li>
+<li>选定编码后，会显示其官方法语原文，并附上您所用语言的译文（AI 翻译，仅供阅读）。</li>
 </ul>
 <p align="center"><img src="screenshots/zh/03-finder.png" alt="1. 查找税则编码" width="260"></p>
 
@@ -620,6 +648,7 @@
 <li>把每件商品加入批次：页面会汇总商品、税费和运费。</li>
 <li>下载带有贵公司名称和标志的 PDF 或 Excel 报价，或通过 WhatsApp 发送摘要。</li>
 <li>保存报价以便日后重新打开（保留 30 天）。</li>
+<li>一次处理多个产品：导入 Excel 或文本文件，或扫描最多 10 张照片，然后一起加入批次。</li>
 </ul>
 <p align="center"><img src="screenshots/zh/05-quote.png" alt="3. 生成报价并发送" width="260"></p>
 
@@ -639,6 +668,7 @@
 <h4>关于 Meridian</h4>
 <p>Meridian Z&H Partners 是一家摩洛哥咨询与技术公司，由两位合伙人 Zedd 和 Shaheen 创立。我们帮助企业解决实际问题：告别纸质办公、用 AI 节省时间、开展跨境买卖。</p>
 <p>Sahel ADiL 是我们自己的产品。我们开发它，是因为计算进口的真实成本占用了客户太多时间。</p>
+<p>联系管理员: WhatsApp 用户名 <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Meridian 网站</a></p>
 <p align="center"><img src="screenshots/zh/07-about.png" alt="关于 Meridian" width="260"></p>
 
 <h3>🛡️ Sahel ADiL 注重的事项</h3>
@@ -704,10 +734,11 @@
 - **Hosting:** Cloudflare Workers with a D1 database. No other server.
 - **Front end:** plain HTML, CSS and JavaScript modules. No framework and no build step. Fonts and libraries are served by Sahel itself: the app calls no outside website while you use it.
 - **One calculation:** the landed-cost formula lives in a single file used by the page, the server and the tests, so they can never disagree.
-- **AI:** Google Gemini, called only from the server. The AI key never reaches the browser. Photos are not stored.
+- **AI:** Google Gemini, called only from the server. The AI key never reaches the browser. Photos and imported files are not stored; an Excel or text list is read in the browser and only its rows are sent. Each person has a daily AI limit by account type (Importer 30, Customs Agent 50, Team Leader 50, Special Client 100), also inside a team.
+- **Translated tariff lines:** a chosen line is translated once per language by the AI and stored on the server for everyone; the official French wording always stays on screen.
 - **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,669 lines. Tests check that no line or heading title carries leftover PDF page text.
-- **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A security review of the server was done before launch.
-- **Quality:** 147 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
+- **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A content security policy lets only Sahel's own scripts run and lets pages talk only to Sahel's server. Attack tests run before every release (admin pages, other people's quotes, teams, requests from other websites). A security review of the server was done before launch.
+- **Quality:** 149 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
 
 The source code is private. This repository is the public overview only.
 
