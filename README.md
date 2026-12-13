@@ -42,6 +42,7 @@
 <tr><td width="48" align="center">👥</td><td><b>Made for teams</b><br>Teams of up to 10 people, led by a Team Leader. Switch to your team at the top of the app to share its companies, its saved quotes and one daily AI limit. The leader sees each member's activity over 7 days.</td></tr>
 <tr><td width="48" align="center">🏷️</td><td><b>Account types</b><br>Admin, Customs Agent, Team Leader and Importer/Exporter, each with its badge and a personal ID (UID) to be invited to a team. Up to 2 companies per account for your quotes, more on request.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Speaks your language</b><br>Darija, Arabic, Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), French, English, Chinese and Turkish, in light or dark mode, on desktop and phone.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>Next to the official tools</b><br>“ADiL” and “BADR” buttons at the top of every page open the ADII tariff search and the customs clearance system.</td></tr>
 </table>
 
 <h3>🧭 How it works</h3>
@@ -56,7 +57,7 @@
 <ul>
 <li>Type what you are importing in your own words, or add a photo.</li>
 <li>Sahel asks the question that decides the code, then proposes codes with a confidence level and the reason.</li>
-<li>The AI can only choose among the real lines of the ADII tariff (12,668 lines, edition 1 Jan 2022). It cannot invent a code, and nothing is applied until you press “Use”.</li>
+<li>The AI can only choose among the real lines of the ADII tariff (12,669 lines, edition 1 Jan 2022). It cannot invent a code, and nothing is applied until you press “Use”.</li>
 <li>You can also search the tariff yourself. Codes already confirmed are kept in a shared library, approved by an admin.</li>
 </ul>
 <p align="center"><img src="screenshots/en/03-finder.png" alt="1. Find the tariff code" width="260"></p>
@@ -146,6 +147,7 @@
 <tr><td width="48" align="center">👥</td><td><b>مصاوب للفرق</b><br>فرق حتى 10 ديال الناس، كيسيرها مسؤول الفرقة. بدّل للفرقة ديالك لفوق فالتطبيق باش تشاركو الشركات، الدوفيات المحفوظة وحصة يومية وحدة ديال الذكاء الاصطناعي. المسؤول كيشوف النشاط ديال كل واحد فآخر 7 أيام.</td></tr>
 <tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، ترانزيتير، مسؤول فرقة، ومستورد/مصدّر، كل واحد بالشارة ديالو ورقم شخصي (UID) باش يتعرض للفرقة. حتى 2 شركات فكل حساب للدوفيات، وكثر بطلب.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>كيهضر بلغتك</b><br>الدارجة، العربية، الأمازيغية (ⵜⴰⵎⴰⵣⵉⵖⵜ)، الفرنسية، الإنجليزية، الصينية والتركية، بالوضع الفاتح ولا الغامق، فالبيسي والتيليفون.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>حدا الأدوات الرسمية</b><br>البوطونات «ADiL» و«BADR» فوق ف كل صفحة كيحلّو البحث فالتعريفة ونظام التخليص ديال الديوانة.</td></tr>
 </table>
 
 <h3>🧭 كيفاش كيخدم</h3>
@@ -160,7 +162,7 @@
 <ul>
 <li>كتب شنو كتستورد بكلامك، ولا زيد تصويرة.</li>
 <li>ساهل كيسولك السؤال اللي كيحسم الرمز، ومن بعد كيقترح رموز مع درجة الثقة والسبب.</li>
-<li>الذكاء الاصطناعي كيختار غير من السطور الحقيقية ديال تعريفة الديوانة (12668 سطر، طبعة 1 يناير 2022). ما يقدرش يخترع رمز، وحتى حاجة ما كتطبق حتى تضغط «استعمل».</li>
+<li>الذكاء الاصطناعي كيختار غير من السطور الحقيقية ديال تعريفة الديوانة (12669 سطر، طبعة 1 يناير 2022). ما يقدرش يخترع رمز، وحتى حاجة ما كتطبق حتى تضغط «استعمل».</li>
 <li>تقدر تقلب فالتعريفة براسك. والرموز اللي تأكدو كيبقاو فمكتبة مشتركة، كيوافق عليها المسؤول.</li>
 </ul>
 <p align="center"><img src="screenshots/ary/03-finder.png" alt="1. لقا رمز التعريفة" width="260"></p>
@@ -253,6 +255,7 @@
 <tr><td width="48" align="center">👥</td><td><b>مصمَّم للفرق</b><br>فرق تضم حتى 10 أشخاص يقودها قائد الفريق. انتقل إلى فريقك من أعلى التطبيق لمشاركة شركاته وعروضه المحفوظة وحصة يومية واحدة للذكاء الاصطناعي. ويرى القائد نشاط كل عضو خلال آخر 7 أيام.</td></tr>
 <tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، مُعشّر، قائد فريق، ومستورد/مصدّر، لكل منها شارتها ومعرّف شخصي (UID) للدعوة إلى فريق. حتى شركتين لكل حساب في عروض الأسعار، وأكثر عند الطلب.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>يتحدث لغتك</b><br>الدارجة والعربية والأمازيغية (ⵜⴰⵎⴰⵣⵉⵖⵜ) والفرنسية والإنجليزية والصينية والتركية، بالوضع الفاتح أو الداكن، على الحاسوب والهاتف.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>بجانب الأدوات الرسمية</b><br>زرّا «ADiL» و«BADR» أعلى كل صفحة يفتحان البحث في التعريفة ونظام التخليص الجمركي لإدارة الجمارك.</td></tr>
 </table>
 
 <h3>🧭 كيف يعمل</h3>
@@ -267,7 +270,7 @@
 <ul>
 <li>اكتب ما تستورده بكلماتك، أو أضف صورة.</li>
 <li>يطرح ساهل السؤال الذي يحسم الرمز، ثم يقترح رموزاً مع درجة الثقة والسبب.</li>
-<li>لا يختار الذكاء الاصطناعي إلا من السطور الحقيقية لتعريفة إدارة الجمارك (12668 سطراً، طبعة فاتح يناير 2022). لا يمكنه اختراع رمز، ولا يُطبَّق شيء قبل أن تضغط «استعمال».</li>
+<li>لا يختار الذكاء الاصطناعي إلا من السطور الحقيقية لتعريفة إدارة الجمارك (12669 سطراً، طبعة فاتح يناير 2022). لا يمكنه اختراع رمز، ولا يُطبَّق شيء قبل أن تضغط «استعمال».</li>
 <li>يمكنك أيضاً البحث في التعريفة بنفسك. والرموز المؤكدة تُحفظ في مكتبة مشتركة يوافق عليها المسؤول.</li>
 </ul>
 <p align="center"><img src="screenshots/ar/03-finder.png" alt="1. ابحث عن رمز التعريفة" width="260"></p>
@@ -360,6 +363,7 @@
 <tr><td width="48" align="center">👥</td><td><b>Pensé pour les équipes</b><br>Équipes jusqu'à 10 personnes, menées par un chef d'équipe. Passez dans votre équipe en haut de l'application pour partager ses sociétés, ses devis enregistrés et une limite d'IA quotidienne commune. Le chef voit l'activité de chaque membre sur 7 jours.</td></tr>
 <tr><td width="48" align="center">🏷️</td><td><b>Types de compte</b><br>Admin, Transitaire, Chef d'équipe et Importateur/Exportateur, chacun avec son badge et un identifiant personnel (UID) pour être invité dans une équipe. Jusqu'à 2 sociétés par compte pour vos devis, davantage sur demande.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Parle votre langue</b><br>Darija, arabe, tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), français, anglais, chinois et turc, en mode clair ou sombre, sur ordinateur et téléphone.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>À côté des outils officiels</b><br>Les boutons « ADiL » et « BADR » en haut de chaque page ouvrent la recherche tarifaire et le système de dédouanement de l’ADII.</td></tr>
 </table>
 
 <h3>🧭 Comment ça marche</h3>
@@ -374,7 +378,7 @@
 <ul>
 <li>Écrivez ce que vous importez avec vos mots, ou ajoutez une photo.</li>
 <li>Sahel pose la question qui décide du code, puis propose des codes avec un niveau de confiance et la raison.</li>
-<li>L'IA ne peut choisir que parmi les vraies lignes du tarif de l'ADII (12 668 lignes, édition du 1er janvier 2022). Elle ne peut pas inventer un code, et rien n'est appliqué tant que vous n'appuyez pas sur « Utiliser ».</li>
+<li>L'IA ne peut choisir que parmi les vraies lignes du tarif de l'ADII (12 669 lignes, édition du 1er janvier 2022). Elle ne peut pas inventer un code, et rien n'est appliqué tant que vous n'appuyez pas sur « Utiliser ».</li>
 <li>Vous pouvez aussi chercher vous-même dans le tarif. Les codes déjà confirmés sont gardés dans une bibliothèque partagée, validée par un administrateur.</li>
 </ul>
 <p align="center"><img src="screenshots/fr/03-finder.png" alt="1. Trouver le code tarifaire" width="260"></p>
@@ -465,6 +469,7 @@
 <tr><td width="48" align="center">👥</td><td><b>Ekipler için</b><br>En fazla 10 kişilik, bir Ekip Liderinin yönettiği ekipler. Şirketlerini, kayıtlı tekliflerini ve ortak günlük yapay zekâ sınırını paylaşmak için uygulamanın üstünden ekibinize geçin. Lider, her üyenin son 7 günlük etkinliğini görür.</td></tr>
 <tr><td width="48" align="center">🏷️</td><td><b>Hesap türleri</b><br>Yönetici, Gümrük Müşaviri, Ekip Lideri ve İthalatçı/İhracatçı; her birinin rozeti ve ekibe davet için kişisel bir kimliği (UID) vardır. Teklifleriniz için hesap başına 2 şirket, talep üzerine daha fazlası.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Sizin dilinizi konuşur</b><br>Darija, Arapça, Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), Fransızca, İngilizce, Çince ve Türkçe; açık veya koyu tema; bilgisayar ve telefonda.</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>Resmi araçların yanında</b><br>Her sayfanın üstündeki “ADiL” ve “BADR” düğmeleri ADII tarife aramasını ve gümrükleme sistemini açar.</td></tr>
 </table>
 
 <h3>🧭 Nasıl çalışır</h3>
@@ -479,7 +484,7 @@
 <ul>
 <li>Ne ithal ettiğinizi kendi kelimelerinizle yazın veya fotoğraf ekleyin.</li>
 <li>Sahel kodu belirleyen soruyu sorar, ardından güven düzeyi ve gerekçesiyle kodlar önerir.</li>
-<li>Yapay zekâ yalnızca ADII tarifesinin gerçek satırları arasından seçim yapabilir (12.668 satır, 1 Ocak 2022 baskısı). Kod uyduramaz ve siz “Kullan” düğmesine basmadan hiçbir şey uygulanmaz.</li>
+<li>Yapay zekâ yalnızca ADII tarifesinin gerçek satırları arasından seçim yapabilir (12.669 satır, 1 Ocak 2022 baskısı). Kod uyduramaz ve siz “Kullan” düğmesine basmadan hiçbir şey uygulanmaz.</li>
 <li>Tarifede kendiniz de arama yapabilirsiniz. Onaylanmış kodlar, bir yöneticinin onayladığı ortak kütüphanede tutulur.</li>
 </ul>
 <p align="center"><img src="screenshots/tr/03-finder.png" alt="1. Tarife kodunu bulun" width="260"></p>
@@ -570,6 +575,7 @@
 <tr><td width="48" align="center">👥</td><td><b>为团队设计</b><br>团队最多 10 人，由团队负责人管理。在应用顶部切换到您的团队，即可共享团队的公司、已保存报价和每日共用的 AI 额度。负责人可查看每位成员最近 7 天的活动。</td></tr>
 <tr><td width="48" align="center">🏷️</td><td><b>账户类型</b><br>管理员、报关员、团队负责人和进出口商，各有标识和用于受邀加入团队的个人编号（UID）。每个账户的报价可使用最多 2 家公司，申请后可增加。</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>支持多种语言</b><br>达里贾语、阿拉伯语、柏柏尔语（ⵜⴰⵎⴰⵣⵉⵖⵜ）、法语、英语、中文和土耳其语，浅色或深色模式，电脑和手机均可使用。</td></tr>
+<tr><td width="48" align="center">🔗</td><td><b>直达官方工具</b><br>每个页面顶部的“ADiL”和“BADR”按钮可打开 ADII 税则查询和清关系统。</td></tr>
 </table>
 
 <h3>🧭 使用方法</h3>
@@ -584,7 +590,7 @@
 <ul>
 <li>用自己的话写下要进口的商品，或添加照片。</li>
 <li>Sahel 会提出决定归类的问题，然后给出推荐编码、置信度和理由。</li>
-<li>AI 只能在摩洛哥海关（ADII）税则的真实条目中选择（12,668 条，2022 年 1 月 1 日版）。它不能编造编码，在您点击“使用”之前不会应用任何内容。</li>
+<li>AI 只能在摩洛哥海关（ADII）税则的真实条目中选择（12,669 条，2022 年 1 月 1 日版）。它不能编造编码，在您点击“使用”之前不会应用任何内容。</li>
 <li>您也可以自行搜索税则。已确认的编码保存在共享库中，由管理员批准。</li>
 </ul>
 <p align="center"><img src="screenshots/zh/03-finder.png" alt="1. 查找税则编码" width="260"></p>
@@ -699,9 +705,9 @@
 - **Front end:** plain HTML, CSS and JavaScript modules. No framework and no build step. Fonts and libraries are served by Sahel itself: the app calls no outside website while you use it.
 - **One calculation:** the landed-cost formula lives in a single file used by the page, the server and the tests, so they can never disagree.
 - **AI:** Google Gemini, called only from the server. The AI key never reaches the browser. Photos are not stored.
-- **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,668 lines.
+- **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,669 lines. Tests check that no line or heading title carries leftover PDF page text.
 - **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A security review of the server was done before launch.
-- **Quality:** 130 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
+- **Quality:** 136 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
 
 The source code is private. This repository is the public overview only.
 
