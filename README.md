@@ -125,6 +125,16 @@
 
 <p>Customs brokers, freight forwarders and importers working with Morocco, and the clients they quote.</p>
 
+<h3>🚧 Coming next</h3>
+
+<p>Four add-ons are planned, built one at a time:</p>
+<ul>
+<li><b>Packing List Reader</b>: upload a supplier packing list or proforma; every line is read, gets a proposed code and goes into your batch after you check it.</li>
+<li><b>“Can I Import This?” report</b>: for a code and an origin, duties and taxes, the preferential rate and its certificate, and the documents and controls, each with its official source.</li>
+<li><b>Container Alert</b>: a warning about 48 hours before your container reaches the Moroccan port.</li>
+<li><b>China Sourcing Report</b>: a Meridian service requested from the app: 3 checked factory quotes and the landed cost per unit.</li>
+</ul>
+
 <blockquote>⚠️ Sahel ADiL gives estimates. Always confirm the code, rates and documents on ADiL or with your customs broker before clearance.</blockquote>
 
 <p><a href="#top">↑ Back to top</a></p>
@@ -234,6 +244,16 @@
 <h3>🎯 لمن</h3>
 
 <p>الترانزيتير، شركات الشحن والمستوردين اللي خدامين مع المغرب، والكليان ديالهم.</p>
+
+<h3>🚧 جاي قريب</h3>
+
+<p>ربعة ديال الزيادات مبرمجين، كيتبناو وحدة بوحدة:</p>
+<ul>
+<li><b>قارئ ليستة التعبئة</b>: حط ليستة التعبئة ولا الفاتورة البروفورما ديال المورد؛ كل سطر كيتقرا، كياخد كود مقترح، وكيدخل للدفعة ديالك من بعد ما تراجعو.</li>
+<li><b>تقرير «واش نقدر ندخل هادشي؟»</b>: لكود وبلاد المنشأ: الرسوم والضرائب، الثمن التفضيلي والشهادة ديالو، والوثائق والمراقبات، كل وحدة بالمصدر الرسمي ديالها.</li>
+<li><b>تنبيه الكونتينر</b>: تنبيه تقريباً 48 ساعة قبل ما يوصل الكونتينر ديالك للمرسى فالمغرب.</li>
+<li><b>تقرير الشرا من الشينوا</b>: خدمة ديال Meridian كتطلبها من التطبيق: 3 ديال العروض من معامل مضمونين والتكلفة الكاملة للوحدة.</li>
+</ul>
 
 <blockquote>⚠️ ساهل ADiL كيعطي تقديرات فقط. ديما تأكد من الرمز والرسوم والوثائق فـ ADiL ولا مع الترانزيتير قبل التخليص.</blockquote>
 
@@ -348,6 +368,16 @@
 
 <p>المُعشّرون ووكلاء الشحن والمستوردون العاملون مع المغرب، وزبائنهم.</p>
 
+<h3>🚧 قريباً</h3>
+
+<p>أربع إضافات مخطط لها، تُبنى واحدة تلو الأخرى:</p>
+<ul>
+<li><b>قارئ قائمة التعبئة</b>: حمّل قائمة التعبئة أو الفاتورة المبدئية من المورّد؛ تُقرأ كل سطر ويُقترح له رمز ويُضاف إلى دفعتك بعد مراجعتك.</li>
+<li><b>تقرير «هل يمكنني استيراد هذا؟»</b>: لرمز وبلد منشأ: الرسوم والضرائب، والسعر التفضيلي وشهادته، والوثائق والمراقبات، كلٌّ بمصدره الرسمي.</li>
+<li><b>تنبيه الحاوية</b>: تنبيه قبل نحو 48 ساعة من وصول حاويتك إلى الميناء المغربي.</li>
+<li><b>تقرير التوريد من الصين</b>: خدمة من Meridian تُطلب من التطبيق: 3 عروض من مصانع موثوقة والتكلفة الكاملة للوحدة.</li>
+</ul>
+
 <blockquote>⚠️ يقدّم ساهل ADiL تقديرات فقط. تحقّق دائماً من الرمز والرسوم والوثائق على منصة ADiL أو مع المُعشّر قبل التخليص الجمركي.</blockquote>
 
 <p><a href="#top">↑ العودة إلى الأعلى</a></p>
@@ -461,6 +491,16 @@
 
 <p>Transitaires, commissionnaires de transport et importateurs qui travaillent avec le Maroc, et les clients à qui ils envoient des devis.</p>
 
+<h3>🚧 Bientôt</h3>
+
+<p>Quatre modules sont prévus, construits un par un :</p>
+<ul>
+<li><b>Lecteur de liste de colisage</b> : chargez la liste de colisage ou la facture proforma du fournisseur ; chaque ligne est lue, reçoit un code proposé et entre dans votre lot après votre vérification.</li>
+<li><b>Rapport « Puis-je importer ceci ? »</b> : pour un code et une origine, droits et taxes, taux préférentiel et son certificat, documents et contrôles, chacun avec sa source officielle.</li>
+<li><b>Alerte conteneur</b> : un avertissement environ 48 heures avant l’arrivée de votre conteneur au port marocain.</li>
+<li><b>Rapport sourcing Chine</b> : un service Meridian demandé depuis l’application : 3 devis d’usines vérifiées et le coût rendu par unité.</li>
+</ul>
+
 <blockquote>⚠️ Sahel ADiL fournit des estimations. Confirmez toujours le code, les taux et les documents sur ADiL ou auprès de votre transitaire avant le dédouanement.</blockquote>
 
 <p><a href="#top">↑ Retour en haut</a></p>
@@ -571,6 +611,16 @@
 <h3>🎯 Kimler için</h3>
 
 <p>Fas ile çalışan gümrük müşavirleri, nakliyeciler ve ithalatçılar ile teklif verdikleri müşteriler.</p>
+
+<h3>🚧 Yakında</h3>
+
+<p>Dört ek modül planlandı, tek tek yapılacak:</p>
+<ul>
+<li><b>Çeki listesi okuyucu</b>: tedarikçinin çeki listesini veya proforma faturasını yükleyin; her satır okunur, bir kod önerilir ve siz kontrol ettikten sonra grubunuza eklenir.</li>
+<li><b>“Bunu ithal edebilir miyim?” raporu</b>: bir kod ve menşe için vergiler, tercihli oran ve sertifikası, belgeler ve kontroller; her biri resmi kaynağıyla.</li>
+<li><b>Konteyner uyarısı</b>: konteyneriniz Fas limanına varmadan yaklaşık 48 saat önce uyarı.</li>
+<li><b>Çin tedarik raporu</b>: uygulamadan istenen bir Meridian hizmeti: kontrol edilmiş 3 fabrika teklifi ve birim başına varış maliyeti.</li>
+</ul>
 
 <blockquote>⚠️ Sahel ADiL tahmin verir. Gümrüklemeden önce kodu, oranları ve belgeleri her zaman ADiL'de veya gümrük müşavirinizle doğrulayın.</blockquote>
 
@@ -683,6 +733,16 @@
 
 <p>与摩洛哥有业务往来的报关行、货代和进口商，以及他们的客户。</p>
 
+<h3>🚧 即将推出</h3>
+
+<p>计划推出四个附加功能，将逐一开发：</p>
+<ul>
+<li><b>装箱单读取</b>：上传供应商的装箱单或形式发票；每一行都会被读取并推荐编码，经您核对后加入批次。</li>
+<li><b>“我能进口这个吗？”报告</b>：针对某个编码和原产地，列出关税和税费、优惠税率及所需原产地证书、所需文件和检验，并注明官方来源。</li>
+<li><b>集装箱提醒</b>：在集装箱抵达摩洛哥港口前约 48 小时发出提醒。</li>
+<li><b>中国采购报告</b>：在应用内申请的 Meridian 服务：3 份经核实的工厂报价和单位到岸成本。</li>
+</ul>
+
 <blockquote>⚠️ Sahel ADiL 仅提供估算。清关前请务必在 ADiL 或与您的报关行确认编码、税率和单证。</blockquote>
 
 <p><a href="#top">↑ 返回顶部</a></p>
@@ -719,6 +779,16 @@
 
 <p>ⵉⵎⵙⵉⵡⵍⵏ ⵏ ⵜⴰⴷⵡⴰⵏⵜ, ⵉⵎⵙⵎⵓⵜⵜⴰⴳⵏ ⴷ ⵉⵎⵙⵖⴰⵏ ⵍⵍⵉ ⵉⵜⵜⵅⴷⴰⵎⵏ ⴷ ⵍⵎⵖⵔⵉⴱ, ⴷ ⵉⵎⵙⴰⵖⵏ ⵏⵙⵏ.</p>
 
+<h3>🚧 Bientôt</h3>
+
+<p>Quatre modules sont prévus, construits un par un :</p>
+<ul>
+<li><b>Lecteur de liste de colisage</b> : chargez la liste de colisage ou la facture proforma du fournisseur ; chaque ligne est lue, reçoit un code proposé et entre dans votre lot après votre vérification.</li>
+<li><b>Rapport « Puis-je importer ceci ? »</b> : pour un code et une origine, droits et taxes, taux préférentiel et son certificat, documents et contrôles, chacun avec sa source officielle.</li>
+<li><b>Alerte conteneur</b> : un avertissement environ 48 heures avant l’arrivée de votre conteneur au port marocain.</li>
+<li><b>Rapport sourcing Chine</b> : un service Meridian demandé depuis l’application : 3 devis d’usines vérifiées et le coût rendu par unité.</li>
+</ul>
+
 <blockquote>⚠️ Sahel ADiL ⴰⵔ ⵉⵜⵜⴰⴽ ⵜⵉⵙⵏⴰⵎⴽⵉⵏ ⴽⴰⵏ. ⵙⵖⵉⵡⵙ ⴰⵏⴳⴰⵍ, ⵉⵙⵡⵉⵔⴻⵏ ⴷ ⵉⵔⵔⴰⵜⴻⵏ ⵖ ADiL ⵏⵖ ⴷ ⵓⵎⵙⵉⵡⵍ ⵏⵏⴽ ⵏ ⵜⴰⴷⵡⴰⵏⵜ ⴰⴷ ⵓⵔⵜⴰ ⵜⵙⵖⵍⴹⵜ.</blockquote>
 
 <p><a href="#top">↑ ⴰⵔ ⴰⴼⴻⵍⵍⴰ</a></p>
@@ -739,6 +809,8 @@
 - **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,669 lines. Tests check that no line or heading title carries leftover PDF page text.
 - **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A content security policy lets only Sahel's own scripts run and lets pages talk only to Sahel's server. Attack tests run before every release (admin pages, other people's quotes, teams, requests from other websites). A security review of the server was done before launch.
 - **Quality:** 149 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
+
+- **Coming next:** a packing list reader, a “Can I Import This?” report with official sources, a container arrival alert, and a China sourcing report service. Built one at a time; not available yet.
 
 The source code is private. This repository is the public overview only.
 
