@@ -707,11 +707,11 @@
 - **AI:** Google Gemini, called only from the server. The AI key never reaches the browser. Photos are not stored.
 - **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,669 lines. Tests check that no line or heading title carries leftover PDF page text.
 - **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A security review of the server was done before launch.
-- **Quality:** 136 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
+- **Quality:** 147 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
 
 The source code is private. This repository is the public overview only.
 
-**Access, demo or questions:** Zedd@meridianzh.com, or the “Contact us” form on the app's welcome page: https://sahel-adil-v2.meridianzh.workers.dev/welcome
+**Access, demo or questions:** Partners@meridianzh.com, WhatsApp username 0xZedd, or the “Contact us” form on the app's welcome page: https://sahel-adil-v2.meridianzh.workers.dev/welcome
 
 ---
 
