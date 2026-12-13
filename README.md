@@ -39,7 +39,8 @@
 <tr><td width="48" align="center">🧮</td><td><b>Calculates the landed cost</b><br>FOB, freight, insurance, CIF, import duty by country of origin, TPI and VAT, down to the cost per unit.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Knows the trade agreements</b><br>Flags preferential rates (EU, UK, USA, Turkey, Arab League) and the documents usually required.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Builds client quotes</b><br>Branded PDF and Excel quotes with your company name and logo. Saved quotes reopen any time.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>Made for teams</b><br>Shared exchange, freight and duty rates. An admin dashboard to add members, set AI limits and see the last 7 days of activity.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>Made for teams</b><br>Teams of up to 10 people, led by a Team Leader. Switch to your team at the top of the app to share its companies, its saved quotes and one daily AI limit. The leader sees each member's activity over 7 days.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Account types</b><br>Admin, Customs Agent, Team Leader and Importer/Exporter, each with its badge and a personal ID (UID) to be invited to a team. Up to 2 companies per account for your quotes, more on request.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Speaks your language</b><br>Darija, Arabic, Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), French, English, Chinese and Turkish, in light or dark mode, on desktop and phone.</td></tr>
 </table>
 
@@ -48,7 +49,7 @@
 <p>One product in, the real cost per unit out. Example: 1,000 cotton T-shirts bought in China at 2.50 USD each, shipped by sea.</p>
 
 <h4>Access by invitation</h4>
-<p>Sahel ADiL is in private beta. An admin creates your login (phone, email or ICE number) and gives you an access code. At the first sign-in, a short guide sets your language, your profile (importer or customs broker) and your company details. A “Take a tour” button shows each part of the screen.</p>
+<p>Sahel ADiL is in private beta. An admin creates your login (phone, email or ICE number) and gives you an access code. At the first sign-in, a short guide sets your language, your profile, with the account type set by the admin, and your company details. A “Take a tour” button shows each part of the screen.</p>
 <p align="center"><img src="screenshots/en/01-welcome.png" alt="Access by invitation" width="260">&nbsp;&nbsp;<img src="screenshots/en/02-home.png" alt="Access by invitation" width="260"></p>
 
 <h4>1. Find the tariff code</h4>
@@ -142,7 +143,8 @@
 <tr><td width="48" align="center">🧮</td><td><b>كيحسب التكلفة النهائية</b><br>FOB، الشحن، التأمين، CIF، الرسوم حسب بلد المنشأ، TPI و TVA، حتى لثمن الوحدة.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>كيعرف الاتفاقيات</b><br>كينبهك للأسعار التفضيلية (أوروبا، بريطانيا، ميريكان، تركيا، الجامعة العربية) والوثائق اللي غالبا كيطلبو.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>كيوجّد العروض للكليان</b><br>عروض PDF و Excel بسمية الشركة ديالك واللوغو. والعروض المحفوظة كتحلّهم وقتما بغيتي.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>مصاوب للفرق</b><br>أسعار الصرف والشحن والرسوم مشتركة. لوحة ديال المسؤول باش تزيد الأعضاء، تحدد الحصص ديال الذكاء الاصطناعي وتشوف النشاط ديال آخر 7 أيام.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>مصاوب للفرق</b><br>فرق حتى 10 ديال الناس، كيسيرها مسؤول الفرقة. بدّل للفرقة ديالك لفوق فالتطبيق باش تشاركو الشركات، الدوفيات المحفوظة وحصة يومية وحدة ديال الذكاء الاصطناعي. المسؤول كيشوف النشاط ديال كل واحد فآخر 7 أيام.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، ترانزيتير، مسؤول فرقة، ومستورد/مصدّر، كل واحد بالشارة ديالو ورقم شخصي (UID) باش يتعرض للفرقة. حتى 2 شركات فكل حساب للدوفيات، وكثر بطلب.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>كيهضر بلغتك</b><br>الدارجة، العربية، الأمازيغية (ⵜⴰⵎⴰⵣⵉⵖⵜ)، الفرنسية، الإنجليزية، الصينية والتركية، بالوضع الفاتح ولا الغامق، فالبيسي والتيليفون.</td></tr>
 </table>
 
@@ -151,7 +153,7 @@
 <p>سلعة وحدة كتدخل، والتكلفة الحقيقية ديال الوحدة كتخرج. مثال: 1000 تيشورت ديال القطن مشرية من الصين ب 2.50 دولار للوحدة، مصيفطة فالبحر.</p>
 
 <h4>الدخول بالدعوة</h4>
-<p>ساهل ADiL دابا فنسخة تجريبية خاصة. المسؤول كيصاوب ليك الدخول (تيليفون، إيميل ولا ICE) وكيعطيك كود. فأول دخول، دليل قصير كيعاونك تختار اللغة، البروفيل ديالك (مستورد ولا ترانزيتير) ومعلومات الشركة. والبوطون «خذ جولة» كيوريك كل بلاصة فالشاشة.</p>
+<p>ساهل ADiL دابا فنسخة تجريبية خاصة. المسؤول كيصاوب ليك الدخول (تيليفون، إيميل ولا ICE) وكيعطيك كود. فأول دخول، دليل قصير كيعاونك تختار اللغة، البروفيل ديالك مع نوع الحساب اللي حدد المسؤول، ومعلومات الشركة. والبوطون «خذ جولة» كيوريك كل بلاصة فالشاشة.</p>
 <p align="center"><img src="screenshots/ary/01-welcome.png" alt="الدخول بالدعوة" width="260">&nbsp;&nbsp;<img src="screenshots/ary/02-home.png" alt="الدخول بالدعوة" width="260"></p>
 
 <h4>1. لقا رمز التعريفة</h4>
@@ -248,7 +250,8 @@
 <tr><td width="48" align="center">🧮</td><td><b>يحسب التكلفة النهائية</b><br>FOB، الشحن، التأمين، قيمة CIF، رسوم الاستيراد حسب المنشأ، TPI والضريبة على القيمة المضافة، وصولاً إلى تكلفة الوحدة.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>يعرف الاتفاقيات التجارية</b><br>ينبّه إلى الأسعار التفضيلية (الاتحاد الأوروبي، المملكة المتحدة، الولايات المتحدة، تركيا، الجامعة العربية) والوثائق المطلوبة عادةً.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>يُعدّ عروض الأسعار</b><br>عروض PDF وExcel باسم شركتك وشعارها، مع إمكانية فتح العروض المحفوظة في أي وقت.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>مصمَّم للفرق</b><br>أسعار صرف وشحن ورسوم مشتركة، ولوحة تحكم للمسؤول لإضافة الأعضاء وتحديد حصص الذكاء الاصطناعي ومتابعة نشاط آخر 7 أيام.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>مصمَّم للفرق</b><br>فرق تضم حتى 10 أشخاص يقودها قائد الفريق. انتقل إلى فريقك من أعلى التطبيق لمشاركة شركاته وعروضه المحفوظة وحصة يومية واحدة للذكاء الاصطناعي. ويرى القائد نشاط كل عضو خلال آخر 7 أيام.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، مُعشّر، قائد فريق، ومستورد/مصدّر، لكل منها شارتها ومعرّف شخصي (UID) للدعوة إلى فريق. حتى شركتين لكل حساب في عروض الأسعار، وأكثر عند الطلب.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>يتحدث لغتك</b><br>الدارجة والعربية والأمازيغية (ⵜⴰⵎⴰⵣⵉⵖⵜ) والفرنسية والإنجليزية والصينية والتركية، بالوضع الفاتح أو الداكن، على الحاسوب والهاتف.</td></tr>
 </table>
 
@@ -257,7 +260,7 @@
 <p>تُدخل سلعة واحدة فتحصل على التكلفة الحقيقية للوحدة. مثال: 1000 قميص قطني مشتراة من الصين بسعر 2.50 دولار للوحدة، مشحونة بحراً.</p>
 
 <h4>الولوج بدعوة</h4>
-<p>ساهل ADiL حالياً في نسخة تجريبية خاصة. ينشئ المسؤول حسابك (هاتف، بريد إلكتروني أو رقم ICE) ويمنحك رمز ولوج. عند أول دخول، يساعدك دليل قصير على اختيار اللغة وصفتك (مستورد أو مُعشّر) وبيانات شركتك. وزر «خذ جولة» يعرّفك بكل جزء من الشاشة.</p>
+<p>ساهل ADiL حالياً في نسخة تجريبية خاصة. ينشئ المسؤول حسابك (هاتف، بريد إلكتروني أو رقم ICE) ويمنحك رمز ولوج. عند أول دخول، يساعدك دليل قصير على اختيار اللغة وملفك مع نوع الحساب الذي حدده المسؤول، وبيانات شركتك. وزر «خذ جولة» يعرّفك بكل جزء من الشاشة.</p>
 <p align="center"><img src="screenshots/ar/01-welcome.png" alt="الولوج بدعوة" width="260">&nbsp;&nbsp;<img src="screenshots/ar/02-home.png" alt="الولوج بدعوة" width="260"></p>
 
 <h4>1. ابحث عن رمز التعريفة</h4>
@@ -354,7 +357,8 @@
 <tr><td width="48" align="center">🧮</td><td><b>Calcule le coût de revient</b><br>FOB, fret, assurance, valeur CAF, droit d'importation selon l'origine, TPI et TVA, jusqu'au coût par unité.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Connaît les accords commerciaux</b><br>Signale les taux préférentiels (UE, Royaume-Uni, États-Unis, Turquie, Ligue arabe) et les documents habituels.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Prépare les devis clients</b><br>Devis PDF et Excel à l'en-tête et au logo de votre société. Les devis enregistrés se rouvrent à tout moment.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>Pensé pour les équipes</b><br>Taux de change, de fret et droits partagés. Un tableau de bord admin pour ajouter des membres, fixer les limites d'IA et voir l'activité des 7 derniers jours.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>Pensé pour les équipes</b><br>Équipes jusqu'à 10 personnes, menées par un chef d'équipe. Passez dans votre équipe en haut de l'application pour partager ses sociétés, ses devis enregistrés et une limite d'IA quotidienne commune. Le chef voit l'activité de chaque membre sur 7 jours.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Types de compte</b><br>Admin, Transitaire, Chef d'équipe et Importateur/Exportateur, chacun avec son badge et un identifiant personnel (UID) pour être invité dans une équipe. Jusqu'à 2 sociétés par compte pour vos devis, davantage sur demande.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Parle votre langue</b><br>Darija, arabe, tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), français, anglais, chinois et turc, en mode clair ou sombre, sur ordinateur et téléphone.</td></tr>
 </table>
 
@@ -363,7 +367,7 @@
 <p>Un produit en entrée, le vrai coût par unité en sortie. Exemple : 1 000 T-shirts en coton achetés en Chine à 2,50 USD pièce, expédiés par mer.</p>
 
 <h4>Accès sur invitation</h4>
-<p>Sahel ADiL est en bêta privée. Un administrateur crée votre identifiant (téléphone, e-mail ou ICE) et vous donne un code d'accès. À la première connexion, un court guide règle votre langue, votre profil (importateur ou transitaire) et les coordonnées de votre société. Le bouton « Visite guidée » montre chaque partie de l'écran.</p>
+<p>Sahel ADiL est en bêta privée. Un administrateur crée votre identifiant (téléphone, e-mail ou ICE) et vous donne un code d'accès. À la première connexion, un court guide règle votre langue, votre profil, avec le type de compte choisi par l'administrateur, et les coordonnées de votre société. Le bouton « Visite guidée » montre chaque partie de l'écran.</p>
 <p align="center"><img src="screenshots/fr/01-welcome.png" alt="Accès sur invitation" width="260">&nbsp;&nbsp;<img src="screenshots/fr/02-home.png" alt="Accès sur invitation" width="260"></p>
 
 <h4>1. Trouver le code tarifaire</h4>
@@ -458,7 +462,8 @@
 <tr><td width="48" align="center">🧮</td><td><b>Toplam maliyeti hesaplar</b><br>FOB, navlun, sigorta, CIF, menşeye göre gümrük vergisi, TPI ve KDV, birim maliyete kadar.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Ticaret anlaşmalarını bilir</b><br>Tercihli oranları (AB, Birleşik Krallık, ABD, Türkiye, Arap Birliği) ve genellikle istenen belgeleri gösterir.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Müşteri teklifleri hazırlar</b><br>Şirket adınız ve logonuzla PDF ve Excel teklifler. Kayıtlı teklifler her zaman yeniden açılabilir.</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>Ekipler için</b><br>Ortak döviz, navlun ve vergi oranları. Üye eklemek, yapay zekâ sınırlarını belirlemek ve son 7 günün etkinliğini görmek için yönetici paneli.</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>Ekipler için</b><br>En fazla 10 kişilik, bir Ekip Liderinin yönettiği ekipler. Şirketlerini, kayıtlı tekliflerini ve ortak günlük yapay zekâ sınırını paylaşmak için uygulamanın üstünden ekibinize geçin. Lider, her üyenin son 7 günlük etkinliğini görür.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Hesap türleri</b><br>Yönetici, Gümrük Müşaviri, Ekip Lideri ve İthalatçı/İhracatçı; her birinin rozeti ve ekibe davet için kişisel bir kimliği (UID) vardır. Teklifleriniz için hesap başına 2 şirket, talep üzerine daha fazlası.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Sizin dilinizi konuşur</b><br>Darija, Arapça, Tamazight (ⵜⴰⵎⴰⵣⵉⵖⵜ), Fransızca, İngilizce, Çince ve Türkçe; açık veya koyu tema; bilgisayar ve telefonda.</td></tr>
 </table>
 
@@ -467,7 +472,7 @@
 <p>Bir ürün girersiniz, gerçek birim maliyeti alırsınız. Örnek: Çin'den tanesi 2,50 USD'ye alınan ve deniz yoluyla gönderilen 1.000 pamuklu tişört.</p>
 
 <h4>Davetle erişim</h4>
-<p>Sahel ADiL özel beta aşamasındadır. Bir yönetici giriş bilginizi (telefon, e-posta veya ICE numarası) oluşturur ve size bir erişim kodu verir. İlk girişte kısa bir rehber dilinizi, profilinizi (ithalatçı veya gümrük müşaviri) ve şirket bilgilerinizi ayarlar. “Tura çık” düğmesi ekranın her bölümünü gösterir.</p>
+<p>Sahel ADiL özel beta aşamasındadır. Bir yönetici giriş bilginizi (telefon, e-posta veya ICE numarası) oluşturur ve size bir erişim kodu verir. İlk girişte kısa bir rehber dilinizi, yöneticinin belirlediği hesap türüyle profilinizi ve şirket bilgilerinizi ayarlar. “Tura çık” düğmesi ekranın her bölümünü gösterir.</p>
 <p align="center"><img src="screenshots/tr/01-welcome.png" alt="Davetle erişim" width="260">&nbsp;&nbsp;<img src="screenshots/tr/02-home.png" alt="Davetle erişim" width="260"></p>
 
 <h4>1. Tarife kodunu bulun</h4>
@@ -562,7 +567,8 @@
 <tr><td width="48" align="center">🧮</td><td><b>计算到岸成本</b><br>FOB、运费、保险、CIF、按原产国计算的进口关税、TPI 和增值税，直到单件成本。</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>熟悉贸易协定</b><br>提示优惠税率（欧盟、英国、美国、土耳其、阿拉伯联盟）及通常所需单证。</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>生成客户报价</b><br>带有贵公司名称和标志的 PDF 与 Excel 报价，已保存的报价随时可重新打开。</td></tr>
-<tr><td width="48" align="center">👥</td><td><b>为团队设计</b><br>共享汇率、运费和关税税率。管理员面板可添加成员、设置 AI 上限并查看最近 7 天的活动。</td></tr>
+<tr><td width="48" align="center">👥</td><td><b>为团队设计</b><br>团队最多 10 人，由团队负责人管理。在应用顶部切换到您的团队，即可共享团队的公司、已保存报价和每日共用的 AI 额度。负责人可查看每位成员最近 7 天的活动。</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>账户类型</b><br>管理员、报关员、团队负责人和进出口商，各有标识和用于受邀加入团队的个人编号（UID）。每个账户的报价可使用最多 2 家公司，申请后可增加。</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>支持多种语言</b><br>达里贾语、阿拉伯语、柏柏尔语（ⵜⴰⵎⴰⵣⵉⵖⵜ）、法语、英语、中文和土耳其语，浅色或深色模式，电脑和手机均可使用。</td></tr>
 </table>
 
@@ -571,7 +577,7 @@
 <p>输入一件商品，得到真实的单件成本。示例：从中国采购 1,000 件纯棉 T 恤，单价 2.50 美元，海运。</p>
 
 <h4>凭邀请使用</h4>
-<p>Sahel ADiL 目前为内部测试版。管理员为您创建登录信息（电话、邮箱或 ICE 号码）并给您访问码。首次登录时，简短的引导会帮您设置语言、身份（进口商或报关行）和公司信息。“开始导览”按钮会逐一介绍屏幕的各个部分。</p>
+<p>Sahel ADiL 目前为内部测试版。管理员为您创建登录信息（电话、邮箱或 ICE 号码）并给您访问码。首次登录时，简短的引导会帮您设置语言、个人资料（含管理员设定的账户类型）和公司信息。“开始导览”按钮会逐一介绍屏幕的各个部分。</p>
 <p align="center"><img src="screenshots/zh/01-welcome.png" alt="凭邀请使用" width="260">&nbsp;&nbsp;<img src="screenshots/zh/02-home.png" alt="凭邀请使用" width="260"></p>
 
 <h4>1. 查找税则编码</h4>
@@ -694,8 +700,8 @@
 - **One calculation:** the landed-cost formula lives in a single file used by the page, the server and the tests, so they can never disagree.
 - **AI:** Google Gemini, called only from the server. The AI key never reaches the browser. Photos are not stored.
 - **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,668 lines.
-- **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use.
-- **Quality:** more than 100 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
+- **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A security review of the server was done before launch.
+- **Quality:** 130 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
 
 The source code is private. This repository is the public overview only.
 
