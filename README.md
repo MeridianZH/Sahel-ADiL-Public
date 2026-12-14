@@ -1,6 +1,6 @@
 <a id="top"></a>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ed7d2eb8-20ed-4d0f-aa68-932d02e1d45e" width="96" alt="Sahel ADiL">
+  <a href="https://meridianzh.com/"><img src="https://github.com/user-attachments/assets/ed7d2eb8-20ed-4d0f-aa68-932d02e1d45e" width="96" alt="Sahel ADiL"></a>
 </p>
 
 <h1 align="center">Sahel ADiL · ساهل</h1>
@@ -13,7 +13,7 @@
   <img alt="Languages" src="https://img.shields.io/badge/Languages-7-22d3ee?style=for-the-badge">
   <img alt="Status" src="https://img.shields.io/badge/Status-Private%20beta-d4b06a?style=for-the-badge">
   <img alt="Made by Zedd" src="https://img.shields.io/badge/Made%20by-0xZedd-0f172a?style=for-the-badge">
-  <img alt="Owned by Meridian ZH" src="https://img.shields.io/badge/Owned%20by-Meridian%20ZH-0f172a?style=for-the-badge">
+  <a href="https://meridianzh.com/"><img alt="Owned by Meridian ZH" src="https://img.shields.io/badge/Owned%20by-Meridian%20ZH-0f172a?style=for-the-badge"></a>
 </p>
 
 <p align="center"><a href="#lang-en">🇬🇧 English</a> · <a href="#lang-ary">🇲🇦 الدارجة المغربية</a> · <a href="#lang-ar">العربية</a> · <a href="#lang-fr">🇫🇷 Français</a> · <a href="#lang-tr">🇹🇷 Türkçe</a> · <a href="#lang-zh">🇨🇳 简体中文</a> · <a href="#lang-zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</a></p>
@@ -113,7 +113,7 @@
 <h4>About Meridian</h4>
 <p>Meridian Z&H Partners is a Moroccan advisory and technology firm founded by two partners, Zedd and Shaheen. We help businesses solve practical problems: getting off paper, saving time with AI, and buying and selling across borders.</p>
 <p>Sahel ADiL is our own product. We built it because working out the real cost of an import took our clients too long.</p>
-<p>Contact the admin: WhatsApp username <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Meridian website</a></p>
+<p>Contact the admin: WhatsApp username <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridianzh.com/">Meridian website</a></p>
 <p align="center"><img src="screenshots/en/07-about.png" alt="About Meridian" width="260"></p>
 
 <h3>🛡️ What Sahel ADiL is careful about</h3>
@@ -236,7 +236,7 @@
 <h4>على ميريديان</h4>
 <p>Meridian Z&H Partners مكتب مغربي ديال الاستشارة والتكنولوجيا، أسسوه جوج شركاء، Zedd و Shaheen. كنعاونو الشركات يحلو مشاكل ديال بصح: يخرجو من الورق، يربحو الوقت بالذكاء الاصطناعي، ويبيعو ويشريو مع برا.</p>
 <p>ساهل ADiL منتوج ديالنا. صاوبناه حيت حساب التكلفة الحقيقية ديال الاستيراد كان كياخد بزاف ديال الوقت للكليان ديالنا.</p>
-<p>تواصل مع المسؤول: السمية ديال واتساب <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">السيت ديال Meridian</a></p>
+<p>تواصل مع المسؤول: السمية ديال واتساب <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridianzh.com/">السيت ديال Meridian</a></p>
 <p align="center"><img src="screenshots/ary/07-about.png" alt="على ميريديان" width="260"></p>
 
 <h3>🛡️ فاش كيحضي ساهل ADiL</h3>
@@ -362,7 +362,7 @@
 <h4>عن ميريديان</h4>
 <p>Meridian Z&H Partners مكتب مغربي للاستشارات والتكنولوجيا أسسه شريكان، Zedd و Shaheen. نساعد الشركات على حل مشاكل عملية: التخلص من الورق، وربح الوقت بالذكاء الاصطناعي، والبيع والشراء عبر الحدود.</p>
 <p>ساهل ADiL منتجنا الخاص. أنشأناه لأن حساب التكلفة الحقيقية للاستيراد كان يأخذ من عملائنا وقتا طويلا.</p>
-<p>تواصل مع المسؤول: اسم المستخدم في واتساب <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">موقع Meridian</a></p>
+<p>تواصل مع المسؤول: اسم المستخدم في واتساب <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridianzh.com/">موقع Meridian</a></p>
 <p align="center"><img src="screenshots/ar/07-about.png" alt="عن ميريديان" width="260"></p>
 
 <h3>🛡️ ما يحرص عليه ساهل ADiL</h3>
@@ -488,7 +488,7 @@
 <h4>À propos de Meridian</h4>
 <p>Meridian Z&H Partners est un cabinet marocain de conseil et de technologie fondé par deux associés, Zedd et Shaheen. Nous aidons les entreprises à régler des problèmes concrets : sortir du papier, gagner du temps avec l'IA, acheter et vendre au-delà des frontières.</p>
 <p>Sahel ADiL est notre propre produit. Nous l'avons créé parce que calculer le vrai coût d'une importation prenait trop de temps à nos clients.</p>
-<p>Contacter l’administrateur: Nom d’utilisateur WhatsApp <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Site de Meridian</a></p>
+<p>Contacter l’administrateur: Nom d’utilisateur WhatsApp <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridianzh.com/">Site de Meridian</a></p>
 <p align="center"><img src="screenshots/fr/07-about.png" alt="À propos de Meridian" width="260"></p>
 
 <h3>🛡️ Ce à quoi Sahel ADiL fait attention</h3>
@@ -612,7 +612,7 @@
 <h4>Meridian hakkında</h4>
 <p>Meridian Z&H Partners, iki ortak Zedd ve Shaheen tarafından kurulan Faslı bir danışmanlık ve teknoloji firmasıdır. İşletmelerin somut sorunlarını çözmesine yardım ediyoruz: kâğıttan kurtulmak, yapay zekâ ile zaman kazanmak, sınır ötesi alım satım yapmak.</p>
 <p>Sahel ADiL kendi ürünümüzdür. Bir ithalatın gerçek maliyetini hesaplamak müşterilerimizin çok zamanını aldığı için geliştirdik.</p>
-<p>Yöneticiyle iletişim: WhatsApp kullanıcı adı <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Meridian web sitesi</a></p>
+<p>Yöneticiyle iletişim: WhatsApp kullanıcı adı <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridianzh.com/">Meridian web sitesi</a></p>
 <p align="center"><img src="screenshots/tr/07-about.png" alt="Meridian hakkında" width="260"></p>
 
 <h3>🛡️ Sahel ADiL nelere dikkat eder</h3>
@@ -736,7 +736,7 @@
 <h4>关于 Meridian</h4>
 <p>Meridian Z&H Partners 是一家摩洛哥咨询与技术公司，由两位合伙人 Zedd 和 Shaheen 创立。我们帮助企业解决实际问题：告别纸质办公、用 AI 节省时间、开展跨境买卖。</p>
 <p>Sahel ADiL 是我们自己的产品。我们开发它，是因为计算进口的真实成本占用了客户太多时间。</p>
-<p>联系管理员: WhatsApp 用户名 <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridian-website.meridianzh.workers.dev/">Meridian 网站</a></p>
+<p>联系管理员: WhatsApp 用户名 <b>0xZedd</b> · <a href="mailto:Partners@meridianzh.com">Partners@meridianzh.com</a> · <a href="https://meridianzh.com/">Meridian 网站</a></p>
 <p align="center"><img src="screenshots/zh/07-about.png" alt="关于 Meridian" width="260"></p>
 
 <h3>🛡️ Sahel ADiL 注重的事项</h3>
@@ -835,6 +835,8 @@
 - **Coming next:** the rest of the packing list reader and the “Can I Import This?” report (import licences, branded PDF), a container arrival alert, and a China sourcing report service. Built one at a time.
 
 The source code is private. This repository is the public overview only.
+
+**Website:** https://meridianzh.com/
 
 **Access, demo or questions:** Partners@meridianzh.com, WhatsApp username 0xZedd, or the “Contact us” form on the app's welcome page: https://sahel-adil-v2.meridianzh.workers.dev/welcome
 
