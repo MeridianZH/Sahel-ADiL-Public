@@ -39,6 +39,9 @@
 <tr><td width="48" align="center">📋</td><td><b>Imports a whole list</b><br>Drop an Excel or text file (invoice, packing list, price list), or scan up to 10 photos at once. Sahel lists the products and proposes a code for each; you check them and add them to the quote together.</td></tr>
 <tr><td width="48" align="center">🔤</td><td><b>Reads the tariff in your language</b><br>The official tariff is in French. When you pick a line, Sahel shows what it covers in your language, marked as an AI translation, with the official French wording kept underneath.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>Calculates the landed cost</b><br>FOB, freight, insurance, CIF, import duty by country of origin, TPI and VAT, down to the cost per unit.</td></tr>
+<tr><td width="48" align="center">🪜</td><td><b>Guides you step by step</b><br>Five short screens: the product (text or photo), the code, the origin (every country ranked by duty, cheapest first), price and quantity, then weight and cartons. Missing information is flagged with what it changes. Prefer one page? “Show all fields”. Your work is kept if you close the app.</td></tr>
+<tr><td width="48" align="center">📦</td><td><b>Counts weight and cartons</b><br>Units per carton, full-carton weight and carton size give the cartons, total kg and volume. Lists you import bring their weights and cartons too, with unclear values marked in amber to check.</td></tr>
+<tr><td width="48" align="center">🛂</td><td><b>Says which controls apply</b><br>Checks the code against the Ministry of Industry and Trade control lists (20/02/2026): “on the list” before shipping or on arrival, or “may apply, check”, with a link to the official list.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Knows the trade agreements</b><br>Flags preferential rates (EU, UK, USA, Turkey, Arab League) and the documents usually required.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Builds client quotes</b><br>Branded PDF and Excel quotes with your company name and logo. Saved quotes reopen any time.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>Made for teams</b><br>Teams of up to 10 people, led by a Team Leader. Switch to your team at the top of the app to share its companies and saved quotes. Each person keeps their own daily AI limit, and the leader sees each member's use: AI today and activity over 7 days.</td></tr>
@@ -129,8 +132,8 @@
 
 <p>Four add-ons are planned, built one at a time:</p>
 <ul>
-<li><b>Packing List Reader</b>: upload a supplier packing list or proforma; every line is read, gets a proposed code and goes into your batch after you check it.</li>
-<li><b>“Can I Import This?” report</b>: for a code and an origin, duties and taxes, the preferential rate and its certificate, and the documents and controls, each with its official source.</li>
+<li><b>Packing List Reader</b>: first part live: weights, cartons and values to check are read from your lists.</li>
+<li><b>“Can I Import This?” report</b>: first part live: the Ministry of Industry and Trade control lists. Next: the import licence list and a branded PDF report.</li>
 <li><b>Container Alert</b>: a warning about 48 hours before your container reaches the Moroccan port.</li>
 <li><b>China Sourcing Report</b>: a Meridian service requested from the app: 3 checked factory quotes and the landed cost per unit.</li>
 </ul>
@@ -159,6 +162,9 @@
 <tr><td width="48" align="center">📋</td><td><b>كيدخّل ليستة كاملة</b><br>حط فيشي Excel ولا فيشي نصي (فاتورة، ليست التعبئة، ليست الأثمنة)، ولا سكاني حتى 10 تصاور مرة وحدة. ساهل كيجبد السلعة وكيقترح كود لكل وحدة، وانت كتراجع وكتزيدهم للدوفي مرة وحدة.</td></tr>
 <tr><td width="48" align="center">🔤</td><td><b>كيقرا ليك التعريفة بلغتك</b><br>التعريفة الرسمية بالفرنسية. ملي كتختار سطر، ساهل كيبيّن ليك شنو كيشمل بلغتك، مكتوب عليه «ترجمة بالذكاء الاصطناعي»، والنص الرسمي بالفرنسية كيبقى تحتو.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>كيحسب التكلفة النهائية</b><br>FOB، الشحن، التأمين، CIF، الرسوم حسب بلد المنشأ، TPI و TVA، حتى لثمن الوحدة.</td></tr>
+<tr><td width="48" align="center">🪜</td><td><b>كيمشي معاك خطوة بخطوة</b><br>خمس شاشات قصار: المنتوج (كتابة ولا تصويرة)، الكود، المنشأ (كل البلدان مرتبة حسب الرسوم، الأرخص هو الأول)، الثمن والكمية، من بعد الوزن والكراتن. المعلومات اللي ناقصة كيبانو مع شنو كيبدلو. بغيتي صفحة وحدة؟ «بيّن كاع الخانات». الخدمة ديالك كتبقى محفوظة ايلا سديتي التطبيق.</td></tr>
+<tr><td width="48" align="center">📦</td><td><b>كيحسب الوزن والكراتن</b><br>شحال من وحدة فالكرطونة، وزن الكرطونة عامرة وقياسها كيعطيو عدد الكراتن، الكيلوات كاملين والحجم. الليستات اللي كتدخل كيجيبو حتى هوما الوزن والكراتن، والقيم اللي ماواضحاش كتبان بالصفر باش تراجعها.</td></tr>
+<tr><td width="48" align="center">🛂</td><td><b>كيقول ليك شنو المراقبة اللي كاينة</b><br>كيقارن الكود مع ليستات المراقبة ديال وزارة الصناعة والتجارة (20/02/2026): «فالليستة» قبل الشحن ولا فالوصول، ولا «يمكن، تأكد»، مع رابط لليستة الرسمية.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>كيعرف الاتفاقيات</b><br>كينبهك للأسعار التفضيلية (أوروبا، بريطانيا، ميريكان، تركيا، الجامعة العربية) والوثائق اللي غالبا كيطلبو.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>كيوجّد العروض للكليان</b><br>عروض PDF و Excel بسمية الشركة ديالك واللوغو. والعروض المحفوظة كتحلّهم وقتما بغيتي.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>مصاوب للفرق</b><br>فرق حتى 10 ديال الناس، كيسيرها مسؤول الفرقة. بدّل للفرقة ديالك لفوق فالتطبيق باش تشاركو الشركات والدوفيات المحفوظة. كل واحد عندو الحد ديالو اليومي فالذكاء الاصطناعي، والمسؤول كيشوف الاستعمال ديال كل عضو: الذكاء الاصطناعي ديال اليوم والنشاط ف 7 أيام.</td></tr>
@@ -249,8 +255,8 @@
 
 <p>ربعة ديال الزيادات مبرمجين، كيتبناو وحدة بوحدة:</p>
 <ul>
-<li><b>قارئ ليستة التعبئة</b>: حط ليستة التعبئة ولا الفاتورة البروفورما ديال المورد؛ كل سطر كيتقرا، كياخد كود مقترح، وكيدخل للدفعة ديالك من بعد ما تراجعو.</li>
-<li><b>تقرير «واش نقدر ندخل هادشي؟»</b>: لكود وبلاد المنشأ: الرسوم والضرائب، الثمن التفضيلي والشهادة ديالو، والوثائق والمراقبات، كل وحدة بالمصدر الرسمي ديالها.</li>
+<li><b>قارئ ليستة التعبئة</b>: الجزء الأول خدام: الوزن، الكراتن والقيم اللي خاصها مراجعة كيتقراو من الليستات ديالك.</li>
+<li><b>تقرير «واش نقدر ندخل هادشي؟»</b>: الجزء الأول خدام: ليستات المراقبة ديال وزارة الصناعة والتجارة. من بعد: ليستة رخص الاستيراد وتقرير PDF بالعلامة ديالك.</li>
 <li><b>تنبيه الكونتينر</b>: تنبيه تقريباً 48 ساعة قبل ما يوصل الكونتينر ديالك للمرسى فالمغرب.</li>
 <li><b>تقرير الشرا من الشينوا</b>: خدمة ديال Meridian كتطلبها من التطبيق: 3 ديال العروض من معامل مضمونين والتكلفة الكاملة للوحدة.</li>
 </ul>
@@ -282,6 +288,9 @@
 <tr><td width="48" align="center">📋</td><td><b>يستورد قائمة كاملة</b><br>أضف ملف Excel أو ملفاً نصياً (فاتورة، قائمة تعبئة، قائمة أسعار)، أو امسح حتى 10 صور دفعة واحدة. يسرد ساهل المنتجات ويقترح رمزاً لكل منها، ثم تتحقق منها وتضيفها إلى العرض معاً.</td></tr>
 <tr><td width="48" align="center">🔤</td><td><b>يقرأ التعريفة بلغتك</b><br>التعريفة الرسمية بالفرنسية. عند اختيار بند، يعرض ساهل ما يشمله بلغتك مع إشارة «ترجمة بالذكاء الاصطناعي»، ويبقى النص الرسمي بالفرنسية تحته.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>يحسب التكلفة النهائية</b><br>FOB، الشحن، التأمين، قيمة CIF، رسوم الاستيراد حسب المنشأ، TPI والضريبة على القيمة المضافة، وصولاً إلى تكلفة الوحدة.</td></tr>
+<tr><td width="48" align="center">🪜</td><td><b>يرافقك خطوة بخطوة</b><br>خمس شاشات قصيرة: المنتج (نص أو صورة)، الرمز، المنشأ (كل الدول مرتبة حسب الرسوم، الأرخص أولاً)، السعر والكمية، ثم الوزن والكراتين. تُبرز المعلومات الناقصة مع أثرها على النتيجة. تفضّل صفحة واحدة؟ «إظهار كل الحقول». يُحفظ عملك إذا أغلقت التطبيق.</td></tr>
+<tr><td width="48" align="center">📦</td><td><b>يحسب الوزن والكراتين</b><br>عدد الوحدات في الكرتونة ووزن الكرتونة الممتلئة وأبعادها تعطي عدد الكراتين والوزن الإجمالي والحجم. القوائم المستوردة تأتي أيضاً بأوزانها وكراتينها، مع تمييز القيم غير الواضحة بالأصفر للمراجعة.</td></tr>
+<tr><td width="48" align="center">🛂</td><td><b>يبيّن أنواع المراقبة المطبقة</b><br>يقارن الرمز بقوائم المراقبة لوزارة الصناعة والتجارة (20/02/2026): «مدرج في القائمة» قبل الشحن أو عند الوصول، أو «قد ينطبق، تحقق»، مع رابط إلى القائمة الرسمية.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>يعرف الاتفاقيات التجارية</b><br>ينبّه إلى الأسعار التفضيلية (الاتحاد الأوروبي، المملكة المتحدة، الولايات المتحدة، تركيا، الجامعة العربية) والوثائق المطلوبة عادةً.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>يُعدّ عروض الأسعار</b><br>عروض PDF وExcel باسم شركتك وشعارها، مع إمكانية فتح العروض المحفوظة في أي وقت.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>مصمَّم للفرق</b><br>فرق تضم حتى 10 أشخاص يقودها قائد الفريق. انتقل إلى فريقك من أعلى التطبيق لمشاركة شركاته وعروضه المحفوظة. يحتفظ كل شخص بحدّه اليومي الخاص للذكاء الاصطناعي، ويرى القائد استخدام كل عضو: الذكاء الاصطناعي اليوم والنشاط خلال 7 أيام.</td></tr>
@@ -372,8 +381,8 @@
 
 <p>أربع إضافات مخطط لها، تُبنى واحدة تلو الأخرى:</p>
 <ul>
-<li><b>قارئ قائمة التعبئة</b>: حمّل قائمة التعبئة أو الفاتورة المبدئية من المورّد؛ تُقرأ كل سطر ويُقترح له رمز ويُضاف إلى دفعتك بعد مراجعتك.</li>
-<li><b>تقرير «هل يمكنني استيراد هذا؟»</b>: لرمز وبلد منشأ: الرسوم والضرائب، والسعر التفضيلي وشهادته، والوثائق والمراقبات، كلٌّ بمصدره الرسمي.</li>
+<li><b>قارئ قائمة التعبئة</b>: الجزء الأول متاح: تُقرأ الأوزان والكراتين والقيم التي تحتاج مراجعة من قوائمك.</li>
+<li><b>تقرير «هل يمكنني استيراد هذا؟»</b>: الجزء الأول متاح: قوائم المراقبة لوزارة الصناعة والتجارة. التالي: قائمة رخص الاستيراد وتقرير PDF بعلامتك.</li>
 <li><b>تنبيه الحاوية</b>: تنبيه قبل نحو 48 ساعة من وصول حاويتك إلى الميناء المغربي.</li>
 <li><b>تقرير التوريد من الصين</b>: خدمة من Meridian تُطلب من التطبيق: 3 عروض من مصانع موثوقة والتكلفة الكاملة للوحدة.</li>
 </ul>
@@ -405,6 +414,9 @@
 <tr><td width="48" align="center">📋</td><td><b>Importe une liste entière</b><br>Déposez un fichier Excel ou texte (facture, liste de colisage, liste de prix), ou scannez jusqu’à 10 photos d’un coup. Sahel liste les produits et propose un code pour chacun ; vous vérifiez et les ajoutez au devis ensemble.</td></tr>
 <tr><td width="48" align="center">🔤</td><td><b>Le tarif dans votre langue</b><br>Le tarif officiel est en français. Quand vous choisissez une ligne, Sahel montre ce qu’elle couvre dans votre langue (anglais, arabe, darija, turc, chinois), marqué « traduction IA », avec le libellé officiel en français dessous.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>Calcule le coût de revient</b><br>FOB, fret, assurance, valeur CAF, droit d'importation selon l'origine, TPI et TVA, jusqu'au coût par unité.</td></tr>
+<tr><td width="48" align="center">🪜</td><td><b>Vous guide pas à pas</b><br>Cinq écrans courts : le produit (texte ou photo), le code, l'origine (tous les pays classés par droit, le moins cher en premier), prix et quantité, puis poids et cartons. Les informations manquantes sont signalées avec leur effet. Vous préférez une seule page ? « Afficher tous les champs ». Votre saisie est gardée si vous fermez l'application.</td></tr>
+<tr><td width="48" align="center">📦</td><td><b>Compte le poids et les cartons</b><br>Unités par carton, poids d'un carton plein et dimensions donnent le nombre de cartons, le poids total et le volume. Les listes importées apportent aussi leurs poids et cartons ; les valeurs peu claires sont en ambre, à vérifier.</td></tr>
+<tr><td width="48" align="center">🛂</td><td><b>Indique les contrôles applicables</b><br>Compare le code aux listes de contrôle du Ministère de l'Industrie et du Commerce (20/02/2026) : « sur la liste » avant l'expédition ou à l'arrivée, ou « peut s'appliquer, à vérifier », avec un lien vers la liste officielle.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Connaît les accords commerciaux</b><br>Signale les taux préférentiels (UE, Royaume-Uni, États-Unis, Turquie, Ligue arabe) et les documents habituels.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Prépare les devis clients</b><br>Devis PDF et Excel à l'en-tête et au logo de votre société. Les devis enregistrés se rouvrent à tout moment.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>Pensé pour les équipes</b><br>Équipes jusqu'à 10 personnes, menées par un chef d'équipe. Passez dans votre équipe en haut de l'application pour partager ses sociétés et ses devis enregistrés. Chacun garde sa propre limite d’IA par jour, et le chef voit l’usage de chaque membre : IA du jour et activité sur 7 jours.</td></tr>
@@ -495,8 +507,8 @@
 
 <p>Quatre modules sont prévus, construits un par un :</p>
 <ul>
-<li><b>Lecteur de liste de colisage</b> : chargez la liste de colisage ou la facture proforma du fournisseur ; chaque ligne est lue, reçoit un code proposé et entre dans votre lot après votre vérification.</li>
-<li><b>Rapport « Puis-je importer ceci ? »</b> : pour un code et une origine, droits et taxes, taux préférentiel et son certificat, documents et contrôles, chacun avec sa source officielle.</li>
+<li><b>Lecteur de liste de colisage</b> : première partie en ligne : poids, cartons et valeurs à vérifier sont lus dans vos listes.</li>
+<li><b>Rapport « Puis-je importer ceci ? »</b> : première partie en ligne : les listes de contrôle du Ministère de l'Industrie et du Commerce. Ensuite : la liste des licences d'importation et un rapport PDF à votre marque.</li>
 <li><b>Alerte conteneur</b> : un avertissement environ 48 heures avant l’arrivée de votre conteneur au port marocain.</li>
 <li><b>Rapport sourcing Chine</b> : un service Meridian demandé depuis l’application : 3 devis d’usines vérifiées et le coût rendu par unité.</li>
 </ul>
@@ -526,6 +538,9 @@
 <tr><td width="48" align="center">📋</td><td><b>Bütün bir listeyi içe aktarır</b><br>Bir Excel veya metin dosyası (fatura, çeki listesi, fiyat listesi) bırakın ya da tek seferde en fazla 10 fotoğraf tarayın. Sahel ürünleri listeler ve her biri için bir kod önerir; kontrol edip hepsini birlikte teklife eklersiniz.</td></tr>
 <tr><td width="48" align="center">🔤</td><td><b>Tarifeyi sizin dilinizde okur</b><br>Resmi tarife Fransızcadır. Bir satır seçtiğinizde Sahel neyi kapsadığını sizin dilinizde, “yapay zekâ çevirisi” notuyla gösterir; resmi Fransızca metin altında kalır.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>Toplam maliyeti hesaplar</b><br>FOB, navlun, sigorta, CIF, menşeye göre gümrük vergisi, TPI ve KDV, birim maliyete kadar.</td></tr>
+<tr><td width="48" align="center">🪜</td><td><b>Adım adım yönlendirir</b><br>Beş kısa ekran: ürün (metin veya fotoğraf), kod, menşe (tüm ülkeler vergiye göre sıralı, en ucuzu önce), fiyat ve miktar, ardından ağırlık ve koliler. Eksik bilgiler, sonucu nasıl etkilediğiyle birlikte gösterilir. Tek sayfa mı istersiniz? “Tüm alanları göster”. Uygulamayı kapatsanız da girdiğiniz bilgiler kalır.</td></tr>
+<tr><td width="48" align="center">📦</td><td><b>Ağırlığı ve kolileri hesaplar</b><br>Koli başına adet, dolu koli ağırlığı ve koli ölçüleri; koli sayısını, toplam kg’ı ve hacmi verir. İçe aktarılan listeler de ağırlık ve kolileriyle gelir; belirsiz değerler kontrol için kehribar renkle işaretlenir.</td></tr>
+<tr><td width="48" align="center">🛂</td><td><b>Hangi denetimlerin geçerli olduğunu söyler</b><br>Kodu Sanayi ve Ticaret Bakanlığı denetim listeleriyle (20/02/2026) karşılaştırır: sevkiyattan önce veya varışta “listede”, ya da “geçerli olabilir, kontrol edin”; resmi listeye bağlantıyla.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>Ticaret anlaşmalarını bilir</b><br>Tercihli oranları (AB, Birleşik Krallık, ABD, Türkiye, Arap Birliği) ve genellikle istenen belgeleri gösterir.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Müşteri teklifleri hazırlar</b><br>Şirket adınız ve logonuzla PDF ve Excel teklifler. Kayıtlı teklifler her zaman yeniden açılabilir.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>Ekipler için</b><br>En fazla 10 kişilik, bir Ekip Liderinin yönettiği ekipler. Şirketlerini ve kayıtlı tekliflerini paylaşmak için uygulamanın üstünden ekibinize geçin. Herkes kendi günlük yapay zekâ sınırını korur; lider her üyenin kullanımını görür: bugünkü yapay zekâ ve 7 günlük etkinlik.</td></tr>
@@ -616,8 +631,8 @@
 
 <p>Dört ek modül planlandı, tek tek yapılacak:</p>
 <ul>
-<li><b>Çeki listesi okuyucu</b>: tedarikçinin çeki listesini veya proforma faturasını yükleyin; her satır okunur, bir kod önerilir ve siz kontrol ettikten sonra grubunuza eklenir.</li>
-<li><b>“Bunu ithal edebilir miyim?” raporu</b>: bir kod ve menşe için vergiler, tercihli oran ve sertifikası, belgeler ve kontroller; her biri resmi kaynağıyla.</li>
+<li><b>Çeki listesi okuyucu</b>: ilk bölüm yayında: ağırlıklar, koliler ve kontrol edilecek değerler listelerinizden okunur.</li>
+<li><b>“Bunu ithal edebilir miyim?” raporu</b>: ilk bölüm yayında: Sanayi ve Ticaret Bakanlığı denetim listeleri. Sırada: ithalat lisansı listesi ve markalı PDF rapor.</li>
 <li><b>Konteyner uyarısı</b>: konteyneriniz Fas limanına varmadan yaklaşık 48 saat önce uyarı.</li>
 <li><b>Çin tedarik raporu</b>: uygulamadan istenen bir Meridian hizmeti: kontrol edilmiş 3 fabrika teklifi ve birim başına varış maliyeti.</li>
 </ul>
@@ -647,6 +662,9 @@
 <tr><td width="48" align="center">📋</td><td><b>导入整份清单</b><br>上传 Excel 或文本文件（发票、装箱单、价目表），或一次扫描最多 10 张照片。Sahel 列出产品并为每个产品推荐编码，您核对后一起加入报价。</td></tr>
 <tr><td width="48" align="center">🔤</td><td><b>用您的语言阅读税则</b><br>官方税则为法语。选择税目后，Sahel 会用您的语言显示其涵盖内容，并标注“AI 翻译”，官方法语原文保留在下方。</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>计算到岸成本</b><br>FOB、运费、保险、CIF、按原产国计算的进口关税、TPI 和增值税，直到单件成本。</td></tr>
+<tr><td width="48" align="center">🪜</td><td><b>分步引导</b><br>五个简短页面：产品（文字或照片）、编码、原产国（所有国家按关税排序，最便宜的在前）、价格和数量，最后是重量和箱数。缺少的信息会标出，并说明对结果的影响。想要一页填完？点“显示所有字段”。关闭应用后，已填内容仍会保留。</td></tr>
+<tr><td width="48" align="center">📦</td><td><b>计算重量和箱数</b><br>每箱件数、整箱重量和纸箱尺寸可算出箱数、总重量和体积。导入的清单也会带上重量和箱数，不确定的数值以琥珀色标出，供您核对。</td></tr>
+<tr><td width="48" align="center">🛂</td><td><b>说明适用的管制</b><br>将编码与工业和贸易部的管制清单（2026/02/20）比对：发货前或到港时“在清单上”，或“可能适用，请核实”，并附官方清单链接。</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>熟悉贸易协定</b><br>提示优惠税率（欧盟、英国、美国、土耳其、阿拉伯联盟）及通常所需单证。</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>生成客户报价</b><br>带有贵公司名称和标志的 PDF 与 Excel 报价，已保存的报价随时可重新打开。</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>为团队设计</b><br>团队最多 10 人，由团队负责人管理。在应用顶部切换到您的团队，即可共享团队的公司和已保存报价。每人保留自己的每日 AI 额度，负责人可查看每位成员的使用情况：今日 AI 和最近 7 天的活动。</td></tr>
@@ -737,8 +755,8 @@
 
 <p>计划推出四个附加功能，将逐一开发：</p>
 <ul>
-<li><b>装箱单读取</b>：上传供应商的装箱单或形式发票；每一行都会被读取并推荐编码，经您核对后加入批次。</li>
-<li><b>“我能进口这个吗？”报告</b>：针对某个编码和原产地，列出关税和税费、优惠税率及所需原产地证书、所需文件和检验，并注明官方来源。</li>
+<li><b>装箱单读取</b>: 第一部分已上线：从您的清单中读取重量、箱数和需核对的数值。</li>
+<li><b>“我能进口这个吗？”报告</b>: 第一部分已上线：工业和贸易部管制清单。下一步：进口许可证清单和带品牌的 PDF 报告。</li>
 <li><b>集装箱提醒</b>：在集装箱抵达摩洛哥港口前约 48 小时发出提醒。</li>
 <li><b>中国采购报告</b>：在应用内申请的 Meridian 服务：3 份经核实的工厂报价和单位到岸成本。</li>
 </ul>
@@ -766,6 +784,9 @@
 <table>
 <tr><td width="48" align="center">🔎</td><td><b>ⴰⵔ ⵉⵜⵜⴰⴼ ⴰⵏⴳⴰⵍ ⵏ ⵜⴰⵔⵉⴼⴰ</b><br>ⴳⵍⵎⴷ ⴰⴼⵔⴰⴽ ⵙ ⵢⴰⵜ ⵖ 7 ⵏ ⵜⵓⵜⵍⴰⵢⵉⵏ, ⵏⵖ ⵙⵖⵍ ⵜⴰⵡⵍⴰⴼⵜ. IA ⴰⴷ ⵜⵙⵓⵎⵔ ⴰⵏⴳⴰⵍ ⵏ 10 ⵏ ⵡⵓⵟⵟⵓⵏⴻⵏ ⵙⴳ ⵜⴰⵔⵉⴼⴰ ⵜⵓⵏⵚⵉⴱⵜ ⵏ ⵜⴰⴷⵡⴰⵏⵜ. ⵜⵣⴹⴰⵔⵜ ⴰⴷ ⵜⵔⵣⵓⵜ ⵙ ⵢⵉⵎⴰⵏ ⵏⵏⴽ.</td></tr>
 <tr><td width="48" align="center">🧮</td><td><b>ⴰⵔ ⵉⵜⵜⵙⵉⴹⵏ ⴰⵜⵉⴳ ⴰⵎⴻⴳⴳⴰⵔⵓ</b><br>FOB, ⴰⵎⵓⵜⵜⴳ, ⴰⴹⵎⴰⵏ, CIF, ⵜⴰⴱⵣⴻⵔⵜ ⵏ ⵓⵙⴽⵛⵎ ⵙ ⵜⵎⵓⵔⵜ ⵏ ⵓⵥⴰⵔ, TPI ⴷ TVA, ⴰⵔ ⴰⵜⵉⴳ ⵏ ⵢⴰⵏ.</td></tr>
+<tr><td width="48" align="center">🪜</td><td><b>Vous guide pas à pas</b><br>Cinq écrans courts : le produit (texte ou photo), le code, l'origine (tous les pays classés par droit, le moins cher en premier), prix et quantité, puis poids et cartons. Les informations manquantes sont signalées avec leur effet. Vous préférez une seule page ? « Afficher tous les champs ». Votre saisie est gardée si vous fermez l'application.</td></tr>
+<tr><td width="48" align="center">📦</td><td><b>Compte le poids et les cartons</b><br>Unités par carton, poids d'un carton plein et dimensions donnent le nombre de cartons, le poids total et le volume. Les listes importées apportent aussi leurs poids et cartons ; les valeurs peu claires sont en ambre, à vérifier.</td></tr>
+<tr><td width="48" align="center">🛂</td><td><b>Indique les contrôles applicables</b><br>Compare le code aux listes de contrôle du Ministère de l'Industrie et du Commerce (20/02/2026) : « sur la liste » avant l'expédition ou à l'arrivée, ou « peut s'appliquer, à vérifier », avec un lien vers la liste officielle.</td></tr>
 <tr><td width="48" align="center">🤝</td><td><b>ⵉⵙⵙⵏ ⵉⵎⵜⴰⵡⴰⵏ ⵏ ⵜⵙⵖⴰ</b><br>ⴰⵔ ⵉⵙⵙⴽⵏⴰⵢ ⵉⵙⵡⵉⵔⴻⵏ ⵉⵎⵣⵡⵓⵔⴰ (ⴰⵎⵓⵏ ⴰⵏⵎⵎⴰⴹⵍⴰⵏ, ⵜⴰⴳⵍⴷⵉⵜ ⵜⴰⵎⵓⵏⵜ, ⵉⵡⵓⵏⴰⴽ ⵉⵎⵓⵏⴻⵏ, ⵜⵓⵔⴽⵢⴰ, ⵜⴰⵎⵓⵏⵜ ⵜⴰⵄⵔⴰⴱⵜ) ⴷ ⵉⵔⵔⴰⵜⴻⵏ ⵍⵍⵉ ⵉⵜⵜⵓⵜⵜⵔⴰⵏ.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>ⴰⵔ ⵉⵙⵙⵓⴷⵓⵙ ⵉⵙⵓⵎⴰⵔ ⵉ ⵉⵎⵙⴰⵖⵏ</b><br>ⵉⵙⵓⵎⴰⵔ ⵙ PDF ⴷ Excel ⵙ ⵉⵙⴻⵎ ⴷ ⵓⵍⵓⴳⵓ ⵏ ⵜⴽⴻⴱⴱⴰⵏⵉⵜ ⵏⵏⴽ. ⵉⵙⵓⵎⴰⵔ ⵉⵜⵜⵓⵃⴹⴰⵏ ⵔⵥⵎⵏ ⵎⴻⵍⵎⵉ ⵜⵔⵉⵜ.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>ⵉⵜⵜⵓⵙⴽⴰⵔ ⵉ ⵜⵔⴰⴱⴱⵓⵜⵉⵏ</b><br>ⵉⵙⵡⵉⵔⴻⵏ ⵏ ⵓⵙⵏⴼⵍ, ⵏ ⵓⵎⵓⵜⵜⴳ ⴷ ⵜⴱⵣⴰⵔ ⵜⵜⵓⵣⵓⵏⵏ. ⵜⴰⴼⴻⵍⵡⵉⵜ ⵏ ⵓⵏⵎⵀⴰⵍ ⴱⴰⵛ ⴰⴷ ⵜⵔⵏⵓⵜ ⵉⴳⵎⴰⵎⵏ, ⴰⴷ ⵜⵙⴱⴷⴷⵜ ⵜⴰⵍⴰⵙⵜ ⵏ IA, ⴰⴷ ⵜⵥⵔⵜ ⵜⵉⴳⴳⴰⵡⵉⵏ ⵏ 7 ⵡⵓⵙⵙⴰⵏ.</td></tr>
@@ -783,8 +804,8 @@
 
 <p>Quatre modules sont prévus, construits un par un :</p>
 <ul>
-<li><b>Lecteur de liste de colisage</b> : chargez la liste de colisage ou la facture proforma du fournisseur ; chaque ligne est lue, reçoit un code proposé et entre dans votre lot après votre vérification.</li>
-<li><b>Rapport « Puis-je importer ceci ? »</b> : pour un code et une origine, droits et taxes, taux préférentiel et son certificat, documents et contrôles, chacun avec sa source officielle.</li>
+<li><b>Lecteur de liste de colisage</b> : première partie en ligne : poids, cartons et valeurs à vérifier sont lus dans vos listes.</li>
+<li><b>Rapport « Puis-je importer ceci ? »</b> : première partie en ligne : les listes de contrôle du Ministère de l'Industrie et du Commerce. Ensuite : la liste des licences d'importation et un rapport PDF à votre marque.</li>
 <li><b>Alerte conteneur</b> : un avertissement environ 48 heures avant l’arrivée de votre conteneur au port marocain.</li>
 <li><b>Rapport sourcing Chine</b> : un service Meridian demandé depuis l’application : 3 devis d’usines vérifiées et le coût rendu par unité.</li>
 </ul>
@@ -808,9 +829,10 @@
 - **Translated tariff lines:** a chosen line is translated once per language by the AI and stored on the server for everyone; the official French wording always stays on screen.
 - **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,669 lines. Tests check that no line or heading title carries leftover PDF page text.
 - **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A content security policy lets only Sahel's own scripts run and lets pages talk only to Sahel's server. Attack tests run before every release (admin pages, other people's quotes, teams, requests from other websites). A security review of the server was done before launch.
-- **Quality:** 149 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
+- **Quality:** 162 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
 
-- **Coming next:** a packing list reader, a “Can I Import This?” report with official sources, a container arrival alert, and a China sourcing report service. Built one at a time; not available yet.
+- **Official control lists:** the Ministry of Industry and Trade lists of 20/02/2026 (730 codes controlled at origin, 4,323 on arrival) are read from the official PDFs by a script and shipped with the app; each file is identified by its checksum so a change can be spotted.
+- **Coming next:** the rest of the packing list reader and the “Can I Import This?” report (import licences, branded PDF), a container arrival alert, and a China sourcing report service. Built one at a time.
 
 The source code is private. This repository is the public overview only.
 
