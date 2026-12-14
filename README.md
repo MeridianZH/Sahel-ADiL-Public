@@ -98,7 +98,7 @@
 <p align="center"><img src="screenshots/en/05-quote.png" alt="3. Build the quote and send it" width="260"></p>
 
 <h4>4. On the phone, in your language</h4>
-<p>Seven languages, right-to-left for Arabic and Darija, light and dark themes, amounts in MAD, USD, EUR, RMB, SAR or AED.</p>
+<p>Seven languages, right-to-left for Arabic and Darija, light and dark themes, amounts in MAD, USD, EUR, RMB or SAR.</p>
 <p align="center"><img src="screenshots/en/08-light.png" alt="4. On the phone, in your language" width="260"></p>
 
 <h4>5. For the team: the admin dashboard</h4>
@@ -221,7 +221,7 @@
 <p align="center"><img src="screenshots/ary/05-quote.png" alt="3. وجّد العرض وصيفطو" width="260"></p>
 
 <h4>4. فالتيليفون، وبلغتك</h4>
-<p>سبع لغات، العربية والدارجة من اليمين لليسار، الوضع الفاتح والغامق، والمبالغ ب MAD، USD، EUR، RMB، SAR ولا AED.</p>
+<p>سبع لغات، العربية والدارجة من اليمين لليسار، الوضع الفاتح والغامق، والمبالغ ب MAD، USD، EUR، RMB ولا SAR.</p>
 <p align="center"><img src="screenshots/ary/08-light.png" alt="4. فالتيليفون، وبلغتك" width="260"></p>
 
 <h4>5. للفريق: لوحة المسؤول</h4>
@@ -347,7 +347,7 @@
 <p align="center"><img src="screenshots/ar/05-quote.png" alt="3. أعدّ عرض السعر وأرسله" width="260"></p>
 
 <h4>4. على الهاتف، وبلغتك</h4>
-<p>سبع لغات، مع اتجاه من اليمين إلى اليسار للعربية والدارجة، ووضعان فاتح وداكن، ومبالغ بـ MAD أو USD أو EUR أو RMB أو SAR أو AED.</p>
+<p>سبع لغات، مع اتجاه من اليمين إلى اليسار للعربية والدارجة، ووضعان فاتح وداكن، ومبالغ بـ MAD أو USD أو EUR أو RMB أو SAR.</p>
 <p align="center"><img src="screenshots/ar/08-light.png" alt="4. على الهاتف، وبلغتك" width="260"></p>
 
 <h4>5. للفريق: لوحة تحكم المسؤول</h4>
@@ -473,7 +473,7 @@
 <p align="center"><img src="screenshots/fr/05-quote.png" alt="3. Préparer le devis et l'envoyer" width="260"></p>
 
 <h4>4. Sur téléphone, dans votre langue</h4>
-<p>Sept langues, écriture de droite à gauche pour l'arabe et la darija, thèmes clair et sombre, montants en MAD, USD, EUR, RMB, SAR ou AED.</p>
+<p>Sept langues, écriture de droite à gauche pour l'arabe et la darija, thèmes clair et sombre, montants en MAD, USD, EUR, RMB ou SAR.</p>
 <p align="center"><img src="screenshots/fr/08-light.png" alt="4. Sur téléphone, dans votre langue" width="260"></p>
 
 <h4>5. Pour l'équipe : le tableau de bord admin</h4>
@@ -597,7 +597,7 @@
 <p align="center"><img src="screenshots/tr/05-quote.png" alt="3. Teklifi hazırlayın ve gönderin" width="260"></p>
 
 <h4>4. Telefonda, kendi dilinizde</h4>
-<p>Yedi dil, Arapça ve Darija için sağdan sola yazım, açık ve koyu tema, tutarlar MAD, USD, EUR, RMB, SAR veya AED olarak.</p>
+<p>Yedi dil, Arapça ve Darija için sağdan sola yazım, açık ve koyu tema, tutarlar MAD, USD, EUR, RMB veya SAR olarak.</p>
 <p align="center"><img src="screenshots/tr/08-light.png" alt="4. Telefonda, kendi dilinizde" width="260"></p>
 
 <h4>5. Ekip için: yönetici paneli</h4>
@@ -721,7 +721,7 @@
 <p align="center"><img src="screenshots/zh/05-quote.png" alt="3. 生成报价并发送" width="260"></p>
 
 <h4>4. 在手机上，用您的语言</h4>
-<p>七种语言，阿拉伯语和达里贾语从右到左显示，浅色和深色主题，金额可用 MAD、USD、EUR、RMB、SAR 或 AED 显示。</p>
+<p>七种语言，阿拉伯语和达里贾语从右到左显示，浅色和深色主题，金额可用 MAD、USD、EUR、RMB 或 SAR 显示。</p>
 <p align="center"><img src="screenshots/zh/08-light.png" alt="4. 在手机上，用您的语言" width="260"></p>
 
 <h4>5. 面向团队：管理员面板</h4>
