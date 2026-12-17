@@ -19,6 +19,7 @@
 <p align="center"><a href="#lang-en">🇬🇧 English</a> · <a href="#lang-ar">العربية</a> · <a href="#lang-fr">🇫🇷 Français</a> · <a href="#lang-es">🇪🇸 Español</a> · <a href="#lang-zh">🇨🇳 简体中文</a></p>
 
 <p align="center"><img src="screenshots/en/02-home.png" alt="Sahel ADiL: home page" width="260">&nbsp;&nbsp;<img src="screenshots/ar/04-cost.png" alt="Sahel ADiL: cost breakdown in Arabic" width="260">&nbsp;&nbsp;<img src="screenshots/fr/03-finder.png" alt="Sahel ADiL: tariff code finder in French" width="260"></p>
+<p align="center"><img src="screenshots/desktop/02-home.png" alt="Sahel ADiL on a computer: home" width="400">&nbsp;&nbsp;<img src="screenshots/desktop/09-leads.png" alt="Sahel ADiL on a computer: requests for a broker" width="400"></p>
 <p align="center"><sub>Screenshots use sample data. English is shown below; open any other language with one click. <a href="#technical">Technical overview</a> at the end.</sub></p>
 
 ---
@@ -45,14 +46,14 @@
 <tr><td width="48" align="center">🤝</td><td><b>Knows the trade agreements</b><br>Flags preferential rates (EU, UK, USA, Turkey, Arab League) and the documents usually required.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Builds client quotes</b><br>Branded PDF and Excel quotes with your company name and logo. Saved quotes reopen any time.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>Made for teams</b><br>Teams of up to 10 people, led by a Team Leader. Switch to your team at the top of the app to share its companies and saved quotes. Each person keeps their own daily AI limit, and the leader sees each member's use: AI today and activity over 7 days.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>Account types</b><br>Admin, Special Client, Customs Agent, Team Leader and Importer/Exporter, each with its badge and a personal ID (UID) to be invited to a team. AI requests per day: Importer 30, Customs Agent 50, Team Leader 50, Special Client 100. Up to 2 companies per account for your quotes, more on request.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Account types</b><br>Admin, Special Client, Customs Agent, Team Leader and Importer/Exporter, each with its badge and a personal ID (UID) to be invited to a team. AI scans per day come from the plan: free importer 10, Sahel Plus and Ultimate 100, broker 100, Broker Plus unlimited. Up to 2 companies per account for your quotes, more on request.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Speaks your language</b><br>English, French, Arabic, Spanish and Chinese, in a dark design, on desktop and phone.</td></tr>
 <tr><td width="48" align="center">🔗</td><td><b>Next to the official tools</b><br>The ADiL, BADR and Portnet logos at the top of every page open the ADII website, the BADR customs clearance system and the Portnet port platform.</td></tr>
 </table>
 
 <h3>🧭 How it works</h3>
 
-<p>One product in, the real cost per unit out. Example: 1,000 cotton T-shirts bought in China at 2.50 USD each, shipped by sea.</p>
+<p>One product in, the real cost per unit out. Example: 2,000 cotton T-shirts bought in China at 24 MAD each, shipped by sea.</p>
 
 <h4>Access by invitation</h4>
 <p>Sahel ADiL is in private beta. An admin creates your login (phone, email or ICE number) and gives you an access code. At the first sign-in, a short guide sets your language, your profile, with the account type set by the admin, and your company details. A “Take a tour” button shows each part of the screen.</p>
@@ -111,6 +112,27 @@
 </ul>
 <p align="center"><img src="screenshots/en/06-dashboard.png" alt="5. For the team: the admin area" width="260">&nbsp;&nbsp;<img src="screenshots/en/07-connections.png" alt="Connections: who works with whom" width="260"></p>
 
+<h4>6. For customs brokers: requests from importers</h4>
+<ul>
+<li>An importer presses “Get this cleared” under a result. The request goes to <b>one verified broker</b> who covers that port. The broker sees the goods first and the contact details only after accepting, and has 24 hours to accept before the request moves to the next broker.</li>
+<li><b>Leads</b> has three tabs (to accept, in progress, done). Each request shows only its next step, with call and email buttons once accepted. Sahel takes 10% of the fee the broker invoices, only when the job is won, never on duties or taxes.</li>
+<li><b>My cabinet</b>: the request numbers, the plan, the cabinet's own prices and delivery times, and its company profile.</li>
+<li><b>Importers on Sahel</b>: real counts of importer and exporter accounts active today, this week and this month. No names and no contact details: it shows the market is there.</li>
+</ul>
+<p align="center"><img src="screenshots/en/09-leads.png" alt="Leads for a broker" width="260">&nbsp;&nbsp;<img src="screenshots/en/13-cabinet.png" alt="My cabinet" width="260">&nbsp;&nbsp;<img src="screenshots/en/11-active.png" alt="Importers on Sahel" width="260"></p>
+
+<h4>7. Plans</h4>
+<table>
+<tr><th>Plan</th><th>For</th><th>What you get</th><th>Price</th></tr>
+<tr><td><b>Free</b></td><td>importers and exporters</td><td>10 AI scans and 10 estimates a day</td><td>free</td></tr>
+<tr><td><b>Sahel Plus</b></td><td>importers and exporters</td><td>100 AI scans a day, unlimited estimates</td><td>99 MAD a month or 999 MAD a year</td></tr>
+<tr><td><b>Sahel Ultimate</b></td><td>importers and exporters</td><td>100 AI scans a day, plus direct support on WhatsApp, 7 days a week, 9:00 to 23:00</td><td>999 MAD a month or 9,999 MAD a year</td></tr>
+<tr><td><b>Broker</b></td><td>customs brokers</td><td>100 AI scans a day, requests from importers</td><td>free</td></tr>
+<tr><td><b>Broker Plus</b></td><td>customs brokers</td><td>unlimited AI scans, 24/7 support, their own brand on quotes, a personal client link with no commission</td><td>on inquiry</td></tr>
+</table>
+<p>Every account is made by the Sahel team: ask with “Request access” on the sign-in page.</p>
+<p align="center"><img src="screenshots/en/10-plan.png" alt="My plan" width="260"></p>
+
 <h4>About Meridian</h4>
 <p>Meridian Z&H Partners is a Moroccan advisory and technology firm founded by two partners, Zedd and Shaheen. We help businesses solve practical problems: getting off paper, saving time with AI, and buying and selling across borders.</p>
 <p>Sahel ADiL is our own product. We built it because working out the real cost of an import took our clients too long.</p>
@@ -128,15 +150,15 @@
 
 <p>Customs brokers, freight forwarders and importers working with Morocco, and the clients they quote.</p>
 
-<h3>🚧 Coming next</h3>
+<h3>🚧 Add-ons</h3>
 
-<p>Four add-ons are planned, built one at a time:</p>
+<p>Live since 17 Dec 2026:</p>
 <ul>
-<li><b>Packing List Reader</b>: first part live: weights, cartons and values to check are read from your lists.</li>
-<li><b>“Can I Import This?” report</b>: first part live: the Ministry of Industry and Trade control lists. Next: the import licence list and a branded PDF report.</li>
-<li><b>Container Alert</b>: a warning about 48 hours before your container reaches the Moroccan port.</li>
-<li><b>China Sourcing Report</b>: a Meridian service requested from the app: 3 checked factory quotes and the landed cost per unit.</li>
+<li><b>Packing List Reader</b>: reads a supplier's Excel or text list, or up to 10 photos, into the quote, with weights, cartons and values to check.</li>
+<li><b>“Can I Import This?” report</b>: a one-page PDF for a code and an origin: duty and taxes, the trade agreement and its proof of origin, every control with its authority and official source.</li>
+<li><b>Container Alert</b>: type your container's arrival date; Sahel warns you 48 hours before, on screen and by email.</li>
 </ul>
+<p>On hold: the China Sourcing Report.</p>
 
 <blockquote>⚠️ Sahel ADiL gives estimates. Always confirm the code, rates and documents on ADiL or with your customs broker before clearance.</blockquote>
 
@@ -168,14 +190,14 @@
 <tr><td width="48" align="center">🤝</td><td><b>يعرف الاتفاقيات التجارية</b><br>ينبّه إلى الأسعار التفضيلية (الاتحاد الأوروبي، المملكة المتحدة، الولايات المتحدة، تركيا، الجامعة العربية) والوثائق المطلوبة عادةً.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>يُعدّ عروض الأسعار</b><br>عروض PDF وExcel باسم شركتك وشعارها، مع إمكانية فتح العروض المحفوظة في أي وقت.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>مصمَّم للفرق</b><br>فرق تضم حتى 10 أشخاص يقودها قائد الفريق. انتقل إلى فريقك من أعلى التطبيق لمشاركة شركاته وعروضه المحفوظة. يحتفظ كل شخص بحدّه اليومي الخاص للذكاء الاصطناعي، ويرى القائد استخدام كل عضو: الذكاء الاصطناعي اليوم والنشاط خلال 7 أيام.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، عميل مميز، مُعشّر، قائد فريق، ومستورد/مصدّر، لكل منها شارتها ومعرّف شخصي (UID) للدعوة إلى فريق. طلبات الذكاء الاصطناعي يومياً: مستورد 30، مُعشّر 50، قائد فريق 50، عميل مميز 100. حتى شركتين لكل حساب في عروض الأسعار، وأكثر عند الطلب.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>أنواع الحسابات</b><br>مسؤول، عميل مميز، مُعشّر، قائد فريق، ومستورد/مصدّر، لكل منها شارتها ومعرّف شخصي (UID) للدعوة إلى فريق. عدد عمليات الذكاء الاصطناعي يومياً حسب الباقة: مستورد مجاني 10، Sahel Plus وUltimate ‏100، مُعشّر 100، Broker Plus بلا حد. حتى شركتين لكل حساب في عروض الأسعار، وأكثر عند الطلب.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>يتحدث لغتك</b><br>الإنجليزية والفرنسية والعربية والإسبانية والصينية، بتصميم داكن، على الحاسوب والهاتف.</td></tr>
 <tr><td width="48" align="center">🔗</td><td><b>بجانب الأدوات الرسمية</b><br>شعارات ADiL وBADR وPortnet أعلى كل صفحة تفتح موقع إدارة الجمارك، ونظام التخليص الجمركي BADR، والمنصة المينائية Portnet.</td></tr>
 </table>
 
 <h3>🧭 كيف يعمل</h3>
 
-<p>تُدخل سلعة واحدة فتحصل على التكلفة الحقيقية للوحدة. مثال: 1000 قميص قطني مشتراة من الصين بسعر 2.50 دولار للوحدة، مشحونة بحراً.</p>
+<p>تُدخل سلعة واحدة فتحصل على التكلفة الحقيقية للوحدة. مثال: 2000 قميص قطني مشتراة من الصين بسعر 24 درهماً للوحدة، مشحونة بحراً.</p>
 
 <h4>الولوج بدعوة</h4>
 <p>ساهل ADiL حالياً في نسخة تجريبية خاصة. ينشئ المسؤول حسابك (هاتف، بريد إلكتروني أو رقم ICE) ويمنحك رمز ولوج. عند أول دخول، يساعدك دليل قصير على اختيار اللغة وملفك مع نوع الحساب الذي حدده المسؤول، وبيانات شركتك. وزر «خذ جولة» يعرّفك بكل جزء من الشاشة.</p>
@@ -234,6 +256,27 @@
 </ul>
 <p align="center"><img src="screenshots/ar/06-dashboard.png" alt="5. للفريق: مساحة المسؤول" width="260">&nbsp;&nbsp;<img src="screenshots/ar/07-connections.png" alt="العلاقات: من يعمل مع من" width="260"></p>
 
+<h4>6. للمُعشّرين: طلبات من المستوردين</h4>
+<ul>
+<li>يضغط المستورد على «تخليص البضاعة» تحت النتيجة. يذهب الطلب إلى <b>مُعشّر واحد موثَّق</b> يغطي ذلك الميناء. يرى المُعشّر البضاعة أولاً، ولا تظهر بيانات الاتصال إلا بعد القبول، ولديه 24 ساعة للقبول قبل أن ينتقل الطلب إلى مُعشّر آخر.</li>
+<li><b>الطلبات</b>: ثلاث تبويبات (للقبول، قيد المعالجة، منتهية). يُظهر كل طلب خطوته التالية فقط، مع زرّي الاتصال والبريد بعد القبول. يأخذ ساهل 10% من الأتعاب التي يفوترها المُعشّر، فقط عند الفوز بالعملية، وليس على الرسوم أو الضرائب أبداً.</li>
+<li><b>مكتبي</b>: أعداد الطلبات، الباقة، أسعار المكتب وآجاله، وملف الشركة.</li>
+<li><b>المستوردون على ساهل</b>: أعداد حقيقية لحسابات المستوردين والمصدّرين النشطة اليوم وهذا الأسبوع وهذا الشهر. دون أسماء ولا بيانات اتصال: تُظهر أن السوق موجود.</li>
+</ul>
+<p align="center"><img src="screenshots/ar/09-leads.png" alt="الطلبات" width="260">&nbsp;&nbsp;<img src="screenshots/ar/13-cabinet.png" alt="مكتبي" width="260">&nbsp;&nbsp;<img src="screenshots/ar/11-active.png" alt="المستوردون على ساهل" width="260"></p>
+
+<h4>7. الباقات</h4>
+<table>
+<tr><th>الباقة</th><th>لمن</th><th>ما تحصل عليه</th><th>السعر</th></tr>
+<tr><td><b>مجانية</b></td><td>المستوردون والمصدّرون</td><td>10 عمليات ذكاء اصطناعي و10 تقديرات يومياً</td><td>مجاناً</td></tr>
+<tr><td><b>Sahel Plus</b></td><td>المستوردون والمصدّرون</td><td>100 عملية ذكاء اصطناعي يومياً، تقديرات بلا حد</td><td>99 درهماً شهرياً أو 999 درهماً سنوياً</td></tr>
+<tr><td><b>Sahel Ultimate</b></td><td>المستوردون والمصدّرون</td><td>100 عملية يومياً، ودعم مباشر على واتساب 7 أيام في الأسبوع من 9:00 إلى 23:00</td><td>999 درهماً شهرياً أو 9999 درهماً سنوياً</td></tr>
+<tr><td><b>مُعشّر</b></td><td>المُعشّرون</td><td>100 عملية يومياً، وطلبات من المستوردين</td><td>مجاناً</td></tr>
+<tr><td><b>Broker Plus</b></td><td>المُعشّرون</td><td>عمليات بلا حد، دعم على مدار الساعة، علامتهم على عروض الأسعار، ورابط شخصي لعملائهم دون عمولة</td><td>عند الطلب</td></tr>
+</table>
+<p>يُنشئ فريق ساهل كل حساب: اطلبه بزر «طلب الولوج» في صفحة الدخول.</p>
+<p align="center"><img src="screenshots/ar/10-plan.png" alt="باقتي" width="260"></p>
+
 <h4>عن ميريديان</h4>
 <p>Meridian Z&H Partners مكتب مغربي للاستشارات والتكنولوجيا أسسه شريكان، Zedd و Shaheen. نساعد الشركات على حل مشاكل عملية: التخلص من الورق، وربح الوقت بالذكاء الاصطناعي، والبيع والشراء عبر الحدود.</p>
 <p>ساهل ADiL منتجنا الخاص. أنشأناه لأن حساب التكلفة الحقيقية للاستيراد كان يأخذ من عملائنا وقتا طويلا.</p>
@@ -251,15 +294,15 @@
 
 <p>المُعشّرون ووكلاء الشحن والمستوردون العاملون مع المغرب، وزبائنهم.</p>
 
-<h3>🚧 قريباً</h3>
+<h3>🚧 الإضافات</h3>
 
-<p>أربع إضافات مخطط لها، تُبنى واحدة تلو الأخرى:</p>
+<p>متاحة منذ 17 دجنبر 2026:</p>
 <ul>
-<li><b>قارئ قائمة التعبئة</b>: الجزء الأول متاح: تُقرأ الأوزان والكراتين والقيم التي تحتاج مراجعة من قوائمك.</li>
-<li><b>تقرير «هل يمكنني استيراد هذا؟»</b>: الجزء الأول متاح: قوائم المراقبة لوزارة الصناعة والتجارة. التالي: قائمة رخص الاستيراد وتقرير PDF بعلامتك.</li>
-<li><b>تنبيه الحاوية</b>: تنبيه قبل نحو 48 ساعة من وصول حاويتك إلى الميناء المغربي.</li>
-<li><b>تقرير التوريد من الصين</b>: خدمة من Meridian تُطلب من التطبيق: 3 عروض من مصانع موثوقة والتكلفة الكاملة للوحدة.</li>
+<li><b>قارئ قائمة التعبئة</b>: يقرأ قائمة المورّد (Excel أو نص) أو حتى 10 صور ويضيفها إلى عرض السعر، مع الأوزان والكراتين والقيم التي تحتاج مراجعة.</li>
+<li><b>تقرير «هل يمكنني استيراد هذا؟»</b>: ملف PDF من صفحة واحدة لرمز وبلد منشأ: الرسوم والضرائب، الاتفاقية وشهادة المنشأ، وكل مراقبة مع الجهة المختصة والمصدر الرسمي.</li>
+<li><b>تنبيه الحاوية</b>: أدخل تاريخ وصول حاويتك فينبهك ساهل قبل 48 ساعة، على الشاشة وبالبريد.</li>
 </ul>
+<p>متوقف مؤقتاً: تقرير التوريد من الصين.</p>
 
 <blockquote>⚠️ يقدّم ساهل ADiL تقديرات فقط. تحقّق دائماً من الرمز والرسوم والوثائق على منصة ADiL أو مع المُعشّر قبل التخليص الجمركي.</blockquote>
 
@@ -294,14 +337,14 @@
 <tr><td width="48" align="center">🤝</td><td><b>Connaît les accords commerciaux</b><br>Signale les taux préférentiels (UE, Royaume-Uni, États-Unis, Turquie, Ligue arabe) et les documents habituels.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Prépare les devis clients</b><br>Devis PDF et Excel à l'en-tête et au logo de votre société. Les devis enregistrés se rouvrent à tout moment.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>Pensé pour les équipes</b><br>Équipes jusqu'à 10 personnes, menées par un chef d'équipe. Passez dans votre équipe en haut de l'application pour partager ses sociétés et ses devis enregistrés. Chacun garde sa propre limite d’IA par jour, et le chef voit l’usage de chaque membre : IA du jour et activité sur 7 jours.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>Types de compte</b><br>Admin, Client spécial, Transitaire, Chef d'équipe et Importateur/Exportateur, chacun avec son badge et un identifiant personnel (UID) pour être invité dans une équipe. Requêtes IA par jour : Importateur 30, Transitaire 50, Chef d’équipe 50, Client spécial 100. Jusqu'à 2 sociétés par compte pour vos devis, davantage sur demande.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Types de compte</b><br>Admin, Client spécial, Transitaire, Chef d'équipe et Importateur/Exportateur, chacun avec son badge et un identifiant personnel (UID) pour être invité dans une équipe. Analyses IA par jour selon la formule : importateur gratuit 10, Sahel Plus et Ultimate 100, transitaire 100, Broker Plus illimité. Jusqu'à 2 sociétés par compte pour vos devis, davantage sur demande.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Parle votre langue</b><br>Anglais, français, arabe, espagnol et chinois, en thème sombre, sur ordinateur et téléphone.</td></tr>
 <tr><td width="48" align="center">🔗</td><td><b>À côté des outils officiels</b><br>Les logos ADiL, BADR et Portnet en haut de chaque page ouvrent le site de l’ADII, le système de dédouanement BADR et la plateforme portuaire Portnet.</td></tr>
 </table>
 
 <h3>🧭 Comment ça marche</h3>
 
-<p>Un produit en entrée, le vrai coût par unité en sortie. Exemple : 1 000 T-shirts en coton achetés en Chine à 2,50 USD pièce, expédiés par mer.</p>
+<p>Un produit en entrée, le vrai coût par unité en sortie. Exemple : 2 000 T-shirts en coton achetés en Chine à 24 MAD pièce, expédiés par mer.</p>
 
 <h4>Accès sur invitation</h4>
 <p>Sahel ADiL est en bêta privée. Un administrateur crée votre identifiant (téléphone, e-mail ou ICE) et vous donne un code d'accès. À la première connexion, un court guide règle votre langue, votre profil, avec le type de compte choisi par l'administrateur, et les coordonnées de votre société. Le bouton « Visite guidée » montre chaque partie de l'écran.</p>
@@ -360,6 +403,27 @@
 </ul>
 <p align="center"><img src="screenshots/fr/06-dashboard.png" alt="5. Pour l'équipe : l'espace admin" width="260">&nbsp;&nbsp;<img src="screenshots/fr/07-connections.png" alt="Relations : qui travaille avec qui" width="260"></p>
 
+<h4>6. Pour les transitaires : des demandes d'importateurs</h4>
+<ul>
+<li>L'importateur appuie sur « Dédouaner la marchandise » sous un résultat. La demande va à <b>un seul transitaire vérifié</b> qui couvre ce port. Il voit d'abord la marchandise, les coordonnées seulement après avoir accepté, et a 24 heures pour accepter avant que la demande passe au suivant.</li>
+<li><b>Demandes</b> : trois onglets (à accepter, en cours, terminées). Chaque demande ne montre que l'étape suivante, avec les boutons appeler et e-mail une fois acceptée. Sahel prend 10 % des honoraires facturés, seulement quand le dossier est gagné, jamais sur les droits ou taxes.</li>
+<li><b>Mon cabinet</b> : les chiffres des demandes, la formule, les prix et délais du cabinet, et sa fiche société.</li>
+<li><b>Importateurs sur Sahel</b> : le nombre réel de comptes importateurs et exportateurs actifs aujourd'hui, cette semaine et ce mois. Ni noms ni coordonnées : cela montre que le marché est là.</li>
+</ul>
+<p align="center"><img src="screenshots/fr/09-leads.png" alt="Demandes" width="260">&nbsp;&nbsp;<img src="screenshots/fr/13-cabinet.png" alt="Mon cabinet" width="260">&nbsp;&nbsp;<img src="screenshots/fr/11-active.png" alt="Importateurs sur Sahel" width="260"></p>
+
+<h4>7. Formules</h4>
+<table>
+<tr><th>Formule</th><th>Pour</th><th>Ce que vous avez</th><th>Prix</th></tr>
+<tr><td><b>Gratuit</b></td><td>importateurs et exportateurs</td><td>10 analyses IA et 10 estimations par jour</td><td>gratuit</td></tr>
+<tr><td><b>Sahel Plus</b></td><td>importateurs et exportateurs</td><td>100 analyses IA par jour, estimations illimitées</td><td>99 MAD par mois ou 999 MAD par an</td></tr>
+<tr><td><b>Sahel Ultimate</b></td><td>importateurs et exportateurs</td><td>100 analyses par jour, plus un support direct sur WhatsApp, 7 j/7, de 9 h à 23 h</td><td>999 MAD par mois ou 9 999 MAD par an</td></tr>
+<tr><td><b>Transitaire</b></td><td>transitaires</td><td>100 analyses IA par jour, demandes d'importateurs</td><td>gratuit</td></tr>
+<tr><td><b>Broker Plus</b></td><td>transitaires</td><td>analyses illimitées, support 24 h/24, votre marque sur les devis, un lien client personnel sans commission</td><td>sur demande</td></tr>
+</table>
+<p>Chaque compte est créé par l'équipe Sahel : demandez-le avec « Demander un accès » sur la page de connexion.</p>
+<p align="center"><img src="screenshots/fr/10-plan.png" alt="Ma formule" width="260"></p>
+
 <h4>À propos de Meridian</h4>
 <p>Meridian Z&H Partners est un cabinet marocain de conseil et de technologie fondé par deux associés, Zedd et Shaheen. Nous aidons les entreprises à régler des problèmes concrets : sortir du papier, gagner du temps avec l'IA, acheter et vendre au-delà des frontières.</p>
 <p>Sahel ADiL est notre propre produit. Nous l'avons créé parce que calculer le vrai coût d'une importation prenait trop de temps à nos clients.</p>
@@ -377,15 +441,15 @@
 
 <p>Transitaires, commissionnaires de transport et importateurs qui travaillent avec le Maroc, et les clients à qui ils envoient des devis.</p>
 
-<h3>🚧 Bientôt</h3>
+<h3>🚧 Modules</h3>
 
-<p>Quatre modules sont prévus, construits un par un :</p>
+<p>En ligne depuis le 17 déc. 2026 :</p>
 <ul>
-<li><b>Lecteur de liste de colisage</b> : première partie en ligne : poids, cartons et valeurs à vérifier sont lus dans vos listes.</li>
-<li><b>Rapport « Puis-je importer ceci ? »</b> : première partie en ligne : les listes de contrôle du Ministère de l'Industrie et du Commerce. Ensuite : la liste des licences d'importation et un rapport PDF à votre marque.</li>
-<li><b>Alerte conteneur</b> : un avertissement environ 48 heures avant l’arrivée de votre conteneur au port marocain.</li>
-<li><b>Rapport sourcing Chine</b> : un service Meridian demandé depuis l’application : 3 devis d’usines vérifiées et le coût rendu par unité.</li>
+<li><b>Lecteur de liste de colisage</b> : lit la liste Excel ou texte d'un fournisseur, ou jusqu'à 10 photos, dans le devis, avec poids, cartons et valeurs à vérifier.</li>
+<li><b>Rapport « Puis-je importer ceci ? »</b> : un PDF d'une page pour un code et une origine : droits et taxes, accord et preuve d'origine, chaque contrôle avec son autorité et sa source officielle.</li>
+<li><b>Alerte conteneur</b> : saisissez la date d'arrivée de votre conteneur ; Sahel vous prévient 48 heures avant, à l'écran et par e-mail.</li>
 </ul>
+<p>En pause : le rapport d'approvisionnement en Chine.</p>
 
 <blockquote>⚠️ Sahel ADiL fournit des estimations. Confirmez toujours le code, les taux et les documents sur ADiL ou auprès de votre transitaire avant le dédouanement.</blockquote>
 
@@ -418,14 +482,14 @@
 <tr><td width="48" align="center">🤝</td><td><b>Conoce los acuerdos comerciales</b><br>Señala los tipos preferenciales (UE, Reino Unido, EE. UU., Turquía, Liga Árabe) y los documentos que suelen pedirse.</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>Prepara presupuestos para clientes</b><br>Presupuestos en PDF y Excel con el nombre y el logotipo de su empresa. Los presupuestos guardados se reabren cuando quiera.</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>Hecho para equipos</b><br>Equipos de hasta 10 personas, dirigidos por un Jefe de equipo. Cambie a su equipo en la parte superior de la aplicación para compartir sus empresas y presupuestos guardados. Cada persona conserva su propio límite diario de IA, y el jefe ve el uso de cada miembro: IA de hoy y actividad de 7 días.</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>Tipos de cuenta</b><br>Administrador, Cliente especial, Agente de aduanas, Jefe de equipo e Importador/Exportador, cada uno con su insignia y un identificador personal (UID) para ser invitado a un equipo. Solicitudes de IA al día: Importador 30, Agente de aduanas 50, Jefe de equipo 50, Cliente especial 100. Hasta 2 empresas por cuenta para sus presupuestos, más si lo solicita.</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>Tipos de cuenta</b><br>Administrador, Cliente especial, Agente de aduanas, Jefe de equipo e Importador/Exportador, cada uno con su insignia y un identificador personal (UID) para ser invitado a un equipo. Análisis de IA al día según el plan: importador gratuito 10, Sahel Plus y Ultimate 100, agente de aduanas 100, Broker Plus ilimitado. Hasta 2 empresas por cuenta para sus presupuestos, más si lo solicita.</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>Habla su idioma</b><br>Inglés, francés, árabe, español y chino, con un diseño oscuro, en ordenador y teléfono.</td></tr>
 <tr><td width="48" align="center">🔗</td><td><b>Junto a las herramientas oficiales</b><br>Los logotipos de ADiL, BADR y Portnet, en la parte superior de cada página, abren el sitio de la ADII, el sistema de despacho aduanero BADR y la plataforma portuaria Portnet.</td></tr>
 </table>
 
 <h3>🧭 Cómo funciona</h3>
 
-<p>Entra un producto, sale el coste real por unidad. Ejemplo: 1.000 camisetas de algodón compradas en China a 2,50 USD cada una, enviadas por mar.</p>
+<p>Entra un producto, sale el coste real por unidad. Ejemplo: 2.000 camisetas de algodón compradas en China a 24 MAD cada una, enviadas por mar.</p>
 
 <h4>Acceso por invitación</h4>
 <p>Sahel ADiL está en beta privada. Un administrador crea su acceso (teléfono, correo electrónico o número ICE) y le da un código de acceso. En el primer inicio de sesión, una guía corta fija su idioma, su perfil, con el tipo de cuenta definido por el administrador, y los datos de su empresa. Un botón «Hacer un recorrido» muestra cada parte de la pantalla.</p>
@@ -484,6 +548,27 @@
 </ul>
 <p align="center"><img src="screenshots/es/06-dashboard.png" alt="5. Para el equipo: el área de administración" width="260">&nbsp;&nbsp;<img src="screenshots/es/07-connections.png" alt="Conexiones: quién trabaja con quién" width="260"></p>
 
+<h4>6. Para agentes de aduanas: solicitudes de importadores</h4>
+<ul>
+<li>El importador pulsa «Despachar la mercancía» bajo un resultado. La solicitud va a <b>un solo agente verificado</b> que cubre ese puerto. Ve primero la mercancía, los datos de contacto solo tras aceptar, y tiene 24 horas para aceptar antes de que pase al siguiente.</li>
+<li><b>Solicitudes</b>: tres pestañas (por aceptar, en curso, terminadas). Cada solicitud muestra solo su siguiente paso, con botones de llamada y correo una vez aceptada. Sahel cobra el 10% de los honorarios facturados, solo cuando se gana el trabajo, nunca sobre derechos o impuestos.</li>
+<li><b>Mi despacho</b>: las cifras de solicitudes, el plan, los precios y plazos del despacho y su ficha de empresa.</li>
+<li><b>Importadores en Sahel</b>: el número real de cuentas de importadores y exportadores activas hoy, esta semana y este mes. Sin nombres ni datos de contacto: muestra que el mercado existe.</li>
+</ul>
+<p align="center"><img src="screenshots/es/09-leads.png" alt="Solicitudes" width="260">&nbsp;&nbsp;<img src="screenshots/es/13-cabinet.png" alt="Mi despacho" width="260">&nbsp;&nbsp;<img src="screenshots/es/11-active.png" alt="Importadores en Sahel" width="260"></p>
+
+<h4>7. Planes</h4>
+<table>
+<tr><th>Plan</th><th>Para</th><th>Qué incluye</th><th>Precio</th></tr>
+<tr><td><b>Gratuito</b></td><td>importadores y exportadores</td><td>10 análisis de IA y 10 estimaciones al día</td><td>gratis</td></tr>
+<tr><td><b>Sahel Plus</b></td><td>importadores y exportadores</td><td>100 análisis de IA al día, estimaciones ilimitadas</td><td>99 MAD al mes o 999 MAD al año</td></tr>
+<tr><td><b>Sahel Ultimate</b></td><td>importadores y exportadores</td><td>100 análisis al día, más soporte directo por WhatsApp, 7 días a la semana, de 9:00 a 23:00</td><td>999 MAD al mes o 9.999 MAD al año</td></tr>
+<tr><td><b>Agente</b></td><td>agentes de aduanas</td><td>100 análisis de IA al día, solicitudes de importadores</td><td>gratis</td></tr>
+<tr><td><b>Broker Plus</b></td><td>agentes de aduanas</td><td>análisis ilimitados, soporte 24/7, su marca en los presupuestos, un enlace personal para clientes sin comisión</td><td>a consultar</td></tr>
+</table>
+<p>Cada cuenta la crea el equipo de Sahel: pídala con «Solicitar acceso» en la página de inicio de sesión.</p>
+<p align="center"><img src="screenshots/es/10-plan.png" alt="Mi plan" width="260"></p>
+
 <h4>Sobre Meridian</h4>
 <p>Meridian Z&H Partners es una firma marroquí de asesoría y tecnología fundada por dos socios, Zedd y Shaheen. Ayudamos a las empresas a resolver problemas prácticos: dejar el papel, ahorrar tiempo con la IA, y comprar y vender más allá de las fronteras.</p>
 <p>Sahel ADiL es nuestro propio producto. Lo creamos porque calcular el coste real de una importación les llevaba demasiado tiempo a nuestros clientes.</p>
@@ -501,15 +586,15 @@
 
 <p>Agentes de aduanas, transitarios e importadores que trabajan con Marruecos, y los clientes a los que presupuestan.</p>
 
-<h3>🚧 Próximamente</h3>
+<h3>🚧 Complementos</h3>
 
-<p>Hay cuatro módulos previstos, construidos uno a uno:</p>
+<p>Disponibles desde el 17 dic. 2026:</p>
 <ul>
-<li><b>Lector de listas de empaque</b>: primera parte en línea: pesos, cajas y valores por revisar se leen de sus listas.</li>
-<li><b>Informe «¿Puedo importar esto?»</b>: primera parte en línea: las listas de control del Ministerio de Industria y Comercio. Después: la lista de licencias de importación y un informe PDF con su marca.</li>
-<li><b>Alerta de contenedor</b>: un aviso unas 48 horas antes de que su contenedor llegue al puerto marroquí.</li>
-<li><b>Informe de compras en China</b>: un servicio de Meridian solicitado desde la aplicación: 3 presupuestos de fábricas verificadas y el coste por unidad puesto en destino.</li>
+<li><b>Lector de listas de empaque</b>: lee la lista Excel o de texto de un proveedor, o hasta 10 fotos, en el presupuesto, con pesos, cajas y valores a revisar.</li>
+<li><b>Informe «¿Puedo importar esto?»</b>: un PDF de una página para un código y un origen: derechos e impuestos, el acuerdo y su prueba de origen, cada control con su autoridad y fuente oficial.</li>
+<li><b>Alerta de contenedor</b>: escriba la fecha de llegada de su contenedor; Sahel le avisa 48 horas antes, en pantalla y por correo.</li>
 </ul>
+<p>En pausa: el informe de abastecimiento en China.</p>
 
 <blockquote>⚠️ Sahel ADiL da estimaciones. Confirme siempre el código, los tipos y los documentos en ADiL o con su agente de aduanas antes del despacho.</blockquote>
 
@@ -542,14 +627,14 @@
 <tr><td width="48" align="center">🤝</td><td><b>熟悉贸易协定</b><br>提示优惠税率（欧盟、英国、美国、土耳其、阿拉伯联盟）及通常所需单证。</td></tr>
 <tr><td width="48" align="center">📄</td><td><b>生成客户报价</b><br>带有贵公司名称和标志的 PDF 与 Excel 报价，已保存的报价随时可重新打开。</td></tr>
 <tr><td width="48" align="center">👥</td><td><b>为团队设计</b><br>团队最多 10 人，由团队负责人管理。在应用顶部切换到您的团队，即可共享团队的公司和已保存报价。每人保留自己的每日 AI 额度，负责人可查看每位成员的使用情况：今日 AI 和最近 7 天的活动。</td></tr>
-<tr><td width="48" align="center">🏷️</td><td><b>账户类型</b><br>管理员、特别客户、报关员、团队负责人和进出口商，各有标识和用于受邀加入团队的个人编号（UID）。每日 AI 请求：进出口商 30，报关员 50，团队负责人 50，特别客户 100。每个账户的报价可使用最多 2 家公司，申请后可增加。</td></tr>
+<tr><td width="48" align="center">🏷️</td><td><b>账户类型</b><br>管理员、特别客户、报关员、团队负责人和进出口商，各有标识和用于受邀加入团队的个人编号（UID）。每日 AI 识别次数取决于套餐：免费进出口商 10 次，Sahel Plus 和 Ultimate 100 次，报关员 100 次，Broker Plus 不限。每个账户的报价可使用最多 2 家公司，申请后可增加。</td></tr>
 <tr><td width="48" align="center">🌍</td><td><b>支持多种语言</b><br>英语、法语、阿拉伯语、西班牙语和中文，深色界面，电脑和手机均可使用。</td></tr>
 <tr><td width="48" align="center">🔗</td><td><b>直达官方工具</b><br>每个页面顶部的 ADiL、BADR 和 Portnet 标志可打开摩洛哥海关（ADII）网站、BADR 清关系统和 Portnet 港口平台。</td></tr>
 </table>
 
 <h3>🧭 使用方法</h3>
 
-<p>输入一件商品，得到真实的单件成本。示例：从中国采购 1,000 件纯棉 T 恤，单价 2.50 美元，海运。</p>
+<p>输入一件商品，得到真实的单件成本。示例：从中国采购 2,000 件纯棉 T 恤，单价 24 迪拉姆，海运。</p>
 
 <h4>凭邀请使用</h4>
 <p>Sahel ADiL 目前为内部测试版。管理员为您创建登录信息（电话、邮箱或 ICE 号码）并给您访问码。首次登录时，简短的引导会帮您设置语言、个人资料（含管理员设定的账户类型）和公司信息。“开始导览”按钮会逐一介绍屏幕的各个部分。</p>
@@ -608,6 +693,27 @@
 </ul>
 <p align="center"><img src="screenshots/zh/06-dashboard.png" alt="5. 面向团队：管理区" width="260">&nbsp;&nbsp;<img src="screenshots/zh/07-connections.png" alt="关系：谁与谁合作" width="260"></p>
 
+<h4>6. 面向报关行：来自进口商的请求</h4>
+<ul>
+<li>进口商在结果下方点击“办理清关”。请求只发给<b>一家经过核实</b>、负责该港口的报关行。报关行先看到货物，接受后才能看到联系方式；24 小时内未接受，请求会转给下一家。</li>
+<li><b>请求</b>：三个标签（待接受、进行中、已完成）。每个请求只显示下一步，接受后显示电话和邮件按钮。Sahel 只在业务成交时收取报关行所开服务费的 10%，从不按关税或税款收取。</li>
+<li><b>我的事务所</b>：请求数量、套餐、事务所自己的价格和时效，以及公司资料。</li>
+<li><b>Sahel 上的进口商</b>：今天、本周和本月活跃的进出口商账户的真实数量。不显示姓名和联系方式：用来证明市场存在。</li>
+</ul>
+<p align="center"><img src="screenshots/zh/09-leads.png" alt="请求" width="260">&nbsp;&nbsp;<img src="screenshots/zh/13-cabinet.png" alt="我的事务所" width="260">&nbsp;&nbsp;<img src="screenshots/zh/11-active.png" alt="Sahel 上的进口商" width="260"></p>
+
+<h4>7. 套餐</h4>
+<table>
+<tr><th>套餐</th><th>适用</th><th>内容</th><th>价格</th></tr>
+<tr><td><b>免费</b></td><td>进出口商</td><td>每天 10 次 AI 识别和 10 次估算</td><td>免费</td></tr>
+<tr><td><b>Sahel Plus</b></td><td>进出口商</td><td>每天 100 次 AI 识别，估算不限</td><td>每月 99 迪拉姆或每年 999 迪拉姆</td></tr>
+<tr><td><b>Sahel Ultimate</b></td><td>进出口商</td><td>每天 100 次识别，另有 WhatsApp 直接支持，每周 7 天，9:00 至 23:00</td><td>每月 999 迪拉姆或每年 9,999 迪拉姆</td></tr>
+<tr><td><b>报关行</b></td><td>报关行</td><td>每天 100 次 AI 识别，接收进口商请求</td><td>免费</td></tr>
+<tr><td><b>Broker Plus</b></td><td>报关行</td><td>识别不限、全天候支持、报价单使用自有品牌、无佣金的个人客户链接</td><td>价格面议</td></tr>
+</table>
+<p>每个账户都由 Sahel 团队创建：在登录页点击“申请使用”。</p>
+<p align="center"><img src="screenshots/zh/10-plan.png" alt="我的套餐" width="260"></p>
+
 <h4>关于 Meridian</h4>
 <p>Meridian Z&H Partners 是一家摩洛哥咨询与技术公司，由两位合伙人 Zedd 和 Shaheen 创立。我们帮助企业解决实际问题：告别纸质办公、用 AI 节省时间、开展跨境买卖。</p>
 <p>Sahel ADiL 是我们自己的产品。我们开发它，是因为计算进口的真实成本占用了客户太多时间。</p>
@@ -625,15 +731,15 @@
 
 <p>与摩洛哥有业务往来的报关行、货代和进口商，以及他们的客户。</p>
 
-<h3>🚧 即将推出</h3>
+<h3>🚧 附加功能</h3>
 
-<p>计划推出四个附加功能，将逐一开发：</p>
+<p>自 2026 年 12 月 17 日起上线：</p>
 <ul>
-<li><b>装箱单读取</b>: 第一部分已上线：从您的清单中读取重量、箱数和需核对的数值。</li>
-<li><b>“我能进口这个吗？”报告</b>: 第一部分已上线：工业和贸易部管制清单。下一步：进口许可证清单和带品牌的 PDF 报告。</li>
-<li><b>集装箱提醒</b>：在集装箱抵达摩洛哥港口前约 48 小时发出提醒。</li>
-<li><b>中国采购报告</b>：在应用内申请的 Meridian 服务：3 份经核实的工厂报价和单位到岸成本。</li>
+<li><b>装箱单读取</b>：将供应商的 Excel 或文本清单，或最多 10 张照片读入报价，包括重量、箱数和需核对的数值。</li>
+<li><b>“我能进口这个吗？”报告</b>：针对一个编码和原产国的一页 PDF：关税和税款、贸易协定及原产地证明、每项管制及其主管机关和官方来源。</li>
+<li><b>集装箱提醒</b>：输入集装箱到港日期，Sahel 会提前 48 小时在屏幕上和通过邮件提醒您。</li>
 </ul>
+<p>暂停：中国采购报告。</p>
 
 <blockquote>⚠️ Sahel ADiL 仅提供估算。清关前请务必在 ADiL 或与您的报关行确认编码、税率和单证。</blockquote>
 
@@ -653,11 +759,12 @@
 - **AI:** Google Gemini, called only from the server. The AI key never reaches the browser. Photos and imported files are not stored; an Excel or text list is read in the browser and only its rows are sent. Each person has a daily AI limit by account type (Importer 30, Customs Agent 50, Team Leader 50, Special Client 100), also inside a team.
 - **Translated tariff lines:** a chosen line is translated once per language by the AI and stored on the server for everyone; the official French wording always stays on screen.
 - **Tariff data:** built from the official ADII tariff PDFs (edition 1 Jan 2022) by a parser, 12,669 lines. Tests check that no line or heading title carries leftover PDF page text.
-- **Security:** sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A content security policy lets only Sahel's own scripts run and lets pages talk only to Sahel's server. Attack tests run before every release (admin pages, other people's quotes, teams, requests from other websites). A security review of the server was done before launch.
-- **Quality:** 186 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
+- **Security:** every page except welcome, sign-in and legal needs an account made by the team; sign-in by invitation, access codes hashed, a device limit per account, limits on wrong codes and on AI use. Team data is checked on the server for every request: only active members see a team's companies and quotes. A content security policy lets only Sahel's own scripts run and lets pages talk only to Sahel's server. Attack tests run before every release (admin pages, other people's quotes, teams, requests from other websites). A security review of the server was done before launch.
+- **Quality:** 196 automatic tests run before every release, including a check that the new version gives the same results as the previous one on the same inputs.
 
 - **Official control lists:** the Ministry of Industry and Trade lists of 20/02/2026 (730 codes controlled at origin, 4,323 on arrival) are read from the official PDFs by a script and shipped with the app; each file is identified by its checksum so a change can be spotted.
-- **Coming next:** the rest of the packing list reader and the “Can I Import This?” report (import licences, branded PDF), a container arrival alert, and a China sourcing report service. Built one at a time.
+- **Add-ons:** the packing list reader, the “Can I Import This?” report and the container alert are live; the China sourcing report is on hold.
+- **Checked on phones:** every screen on iPhone (Safari engine) and Android (Chrome engine) and on desktop, in the 5 languages, as importer, broker and admin.
 
 The source code is private. This repository is the public overview only.
 
